@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-28T23:30:23Z",
+ "atualizadoEm": "2026-11-28T23:45:18Z",
  "noticias": [
   {
    "id": "2026-11-28-preocupacao-no-flamengo-gonzalo-plata-sofre-acid",
@@ -22,6 +22,16 @@
    "capturadoEm": "2026-11-28T22:45:18Z"
   },
   {
+   "id": "2026-11-28-flamengo-chega-a-curitiba-sob-gritos-de-decacamp",
+   "titulo": "Flamengo chega a Curitiba sob gritos de \"decacampeão\" na última viagem de 2026",
+   "resumo": "",
+   "fonte": "ge",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWTZxS2VrVkdzNmZRbmNmTGFCYWVXYnNWeVZhbnNMbEItdkJmeGFGSlBxVkVCckhNUjVuVVZyY2I5ME9BdmgtVkgzWmYwVmNKMHdpNWVfOEVSc0lvMi1kamV3OXhEdWxUeFN1OE9SaWNDbkVPMUd3N2JLeHhZelIxdXEtY0dweXQwaWJNZ2xXUUJDUUs0RlF0djFtWVNJNFdvOGdhMFo3cmtFbDVqeUdBQi02aDdDaUM5YmVmdVllak1IbjJYd3lFNlZhNDNRdHZFMG1VcFdpOVpxeTc3M1HSAewBQVVfeXFMTzhMSnpwYjJsdWRDVmFBOENnYmtrWVVhVTJ0Y2RULW1NMWE4TUZJVS1hTG1aV1gzZm5sWUg2VmgtVDN1SlAzRGw2UElzVTVVWURlZmpOU3VzR0owUnhLMDcyYXNkUkRrQjRKMTFmeG9XZko3ZmlXREVKN2pZbS1MSEszckk1ZEphT21JVXNLYVExemJMSG5qTmlZZ0diWVpWU3VNbDNvRW5aMkVpQ0dIUjYtSmF6Mlk0cnY4Rk1mM25qN0g4RXhWVDRUUDlDbVdBbW43a1JYbzRIakhnZ3AxTjRack5VLVdZVDRndUM?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-11-28T22:17:45Z",
+   "capturadoEm": "2026-11-28T23:45:18Z"
+  },
+  {
    "id": "2026-11-28-palmeiras-conquista-o-segundo-tetra-do-brasil-na",
    "titulo": "Palmeiras conquista o segundo tetra do Brasil na Libertadores e iguala Flamengo; veja ranking por times",
    "resumo": "",
@@ -30,6 +40,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-28T22:12:09Z",
    "capturadoEm": "2026-11-28T22:15:18Z"
+  },
+  {
+   "id": "2026-11-28-ronaldinho-45-anos-relembre-apresentacao-do-craq",
+   "titulo": "Ronaldinho 45 anos: Relembre apresentação do craque no Flamengo",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdjM2MjFMS2hzam1JaGlBcDZTdzdKSVpwVTk5ZkdfWFo5cmNwamhWV0U5UE1kaWpwU3VZY1lkRHFsdnVCWUc5N1FqaXEzR1c1YjZrM2xpeXdzQUJoVV9UTHZJZHYycWtrbThkdl9selZIam9ycjBlRzBnSk1UWWNtaVp0bmN6WGh4WjV5b3FpbnVpUmEtdEtIeDA3cUpwMzhHMHVvX0lwendIUdIBqgFBVV95cUxNdjM2MjFMS2hzam1JaGlBcDZTdzdKSVpwVTk5ZkdfWFo5cmNwamhWV0U5UE1kaWpwU3VZY1lkRHFsdnVCWUc5N1FqaXEzR1c1YjZrM2xpeXdzQUJoVV9UTHZJZHYycWtrbThkdl9selZIam9ycjBlRzBnSk1UWWNtaVp0bmN6WGh4WjV5b3FpbnVpUmEtdEtIeDA3cUpwMzhHMHVvX0lwendIUQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-11-28T22:05:15Z",
+   "capturadoEm": "2026-11-28T23:45:18Z"
   },
   {
    "id": "2026-11-28-river-plate-tem-interesse-em-meia-titular-do-fla",
@@ -5740,16 +5760,6 @@
    "categoria": "jogo",
    "publicadoEm": "2026-11-18T23:49:04Z",
    "capturadoEm": "2026-11-19T00:00:28Z"
-  },
-  {
-   "id": "2026-11-18-mocidade-independente-faz-o-esquenta-do-jogo-fla",
-   "titulo": "Mocidade Independente faz o esquenta do jogo Flamengo x Athletico",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNejdmTzB6YXpWX0RJNi1UM0JTN29xNGV6Y3Z1cUJyclpvVEUxeWI5TDNGMHFOV2lnOEw5dG9OTXQ2YkNrdGxNcWFQeTgxMnhCUjNwMVdXMG42YVpGcHRJbEJuSEZRZndKSHhpMGNVMzZUWVVrUjBnNzFuV2ktUkR1UEtJVWhJSFgtLW1ZUFRoaXl1Q2lJdnEyRlJlcTAzRllvREg2OGFiWm16U25lWkFrTUVaSF9yUFQ2MkpnZExMNHFWUWxKN2N6b0RqU3doRFlLSnRiUlQtMlpEaC1LQUpjTUFDaGRDYTI0R2c?oc=5",
-   "categoria": "jogo",
-   "publicadoEm": "2026-11-18T23:37:00Z",
-   "capturadoEm": "2026-11-18T23:45:17Z"
   }
  ]
 }
