@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-11-29T21:00:25Z",
+ "atualizadoEm": "2026-11-29T21:15:18Z",
  "noticias": [
+  {
+   "id": "2026-11-29-flamengo-e-coritiba-empatam-pelo-brasileirao-ped",
+   "titulo": "Flamengo e Coritiba empatam pelo Brasileirão; Pedro deixa o dele",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbG94d3dNUjdWOVZTa3dud01UMVJ0cFdycFVHSVpYbGRjNzcwTklmVHYzNGszWTdzRExpcmZDXzFocFlSMVY4ak5iS2F1cVhTeW54RXpCb3Y3Y3hpckpHRmZ6b2dxbG5JYWhyMi1yVi1PTGJDd3gwNHMwbjd5ME91eEtLLVZLd0VzNnZkSFhBMkhBNEttcEkyaUZwUW5GdWl6UGY0TVA4eDhaZWsxdFg3azJHd2ZLazdXVl9SU1hVS1lBcEFITzhwR1o5T1pXeUVWM2tBbUc5M1EwdFptTEV1TXM2RndQbzA?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-11-29T21:06:00Z",
+   "capturadoEm": "2026-11-29T21:15:18Z"
+  },
   {
    "id": "2026-11-29-flamengo-fatura-mais-de-135-milhoes-em-2026",
    "titulo": "Flamengo fatura mais de 135 milhões em 2026",
@@ -5200,46 +5210,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-19T22:19:05Z",
    "capturadoEm": "2026-11-19T22:45:29Z"
-  },
-  {
-   "id": "2026-11-19-resultado-do-jogo-flamengo-corinthians",
-   "titulo": "Resultado Do Jogo Flamengo Corinthians",
-   "resumo": "",
-   "fonte": "Defensoria Pública do Rio de Janeiro",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTc4T3R1MWNyYTJoUVdpVHduQlBmb241MUkxcFJZT0VBM0lSMFhLZFNXTHFTNTRvbDZ4M19iYVUzNUpYRFh4c292S3l4b2hDMGtRNlozYWJvaWplcks0QVI3QTYza1E2eHhyX0FLcS0wcW0tdGQzZEFiNmRXcGZxMEFTamkxMFhW?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-19T21:12:20Z",
-   "capturadoEm": "2026-11-20T01:45:17Z"
-  },
-  {
-   "id": "2026-11-19-flamengo-sonda-meio-campista-de-19-anos-do-goias",
-   "titulo": "Flamengo sonda meio-campista de 19 anos do Goiás por €6,5 mi",
-   "resumo": "",
-   "fonte": "Flamengo RJ",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmJLUTZBVXlLa191WWZXUUJaX1RQSEdRUkdyVEM3Mm5NOHRUV3djaTI4UVpsWkVjWlFiSGVRLTIwekdWOXNYLTNaU2NhQktYbzVCUlFsRXg0SVhxR1Eya054WklxaUFHRnEzWEs5Y2Z2TlpEa1VKS1A1RXJRQkk3LXRnY0d6eWxp?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-19T21:12:02Z",
-   "capturadoEm": "2026-11-19T21:30:27Z"
-  },
-  {
-   "id": "2026-11-19-abel-neto-a-tendencia-e-que-cada-vez-mais-o-flam",
-   "titulo": "Abel Neto: 'A tendência é que cada vez mais o Flamengo não use a sua base'",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZnlpZFFOU0J3cFB4VWJFSVhvQ1JRc2tYS1poWEVWc3NSaW9zeWk3MUM3Zzd4UmhHMkY4dnItbGxYOFNONkdMbmx5Rzgzdlc0Rk9fZEptZ0oxaGU0Vlo0RjZMLW9WZXlsVnhLcjBScXhWWHoxUUx6ekxKUTgtNXI5LWVSdGo3R3dBblhuRW5SQW51ZE1LWVdqbUtsVW5ZT3FnTkx1YWF3YjVITnlJZEJxQ1VzeDdXa3F3b3d2ejhESWI4LWwweDhUOVJCcFdpbFJqNmFyNUtWM2Exd0hzeUHSAewBQVVfeXFMTmw1d0xsQTVxU01MYW9vckE3ZmxnVjF5UkVxcmpxNkF2Ui1KUW1TSWdzN2h4QkpLaW9XZnBRWVdTZDQ3VWc5Y0xZSGQ3QkkzcTRaLTFDNDRkSGJNWENlTFlwRG5kbjlvNDNWRW9HZTAtZ0NCTnJQWUVNcG1jYS1qeUxmVjJIamZWQlh5bW9vUzZBTVdGMW8xWElVWHI1dHRKeC1XdUhmRXJQdDQyUFk3SDZLTEJCT1d1R01JUS13RFE1SHpwSUxsWVNuQ2trU2liTFJmZFRiVjY0TUlmbFljX09iWUZZU3JGb0txRGU?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-19T21:10:23Z",
-   "capturadoEm": "2026-11-19T21:45:28Z"
-  },
-  {
-   "id": "2026-11-19-junior-o-flamengo-teve-uma-evolucao-coletiva-e-a",
-   "titulo": "Júnior: 'O Flamengo teve uma evolução coletiva e ainda mais individual'",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUTRnRDY5U185RE5vY3VMbUROY1N3S0s5dldsMUpEY3JvWmh4UC1UMnBqVmVtbkMxQUF5c0VxTEIycWlFSkVGUERpVmw3N1VqczNKemdKT25YX041Q0hlWmNEWUQ0VHdtcjJ1RHdnX2U4akx5ZF9wdnZSdUhMZEFfSjRpc0x6NWRIbjlaa3c3Z1UzazY1dTBHOGg1UEFJNHpHVWZDbU4zcTBXeElMRm82RU5BaE5fVDBuXy15WkY1amp0R3ZPbFhrbWdaQTJveVdCNDBDclJzMEhqUdIB6AFBVV95cUxNb2pNR0drTFk2TXNLZ04xYlZTSGpqZ2ZYQzA2cGEzT1hDcUFmNXFiQ1hqVG9aMWxPSHVOakNHT2YtQzdvekxlZ052bVpjQ1ZVdEVfRkQwbXAybkZQZnpHeFBlRGlhdU1pVVNtUFpfSm0wY2N0em9NTDB1SDBMTVJUcnVrZDRVbjgwUXNoM1JpR0h0QjRWYThaZjBOREh2a1gtREROS1pvdWRYZGxSVHVQZnZvM0QxMzhqd3RnWGhzdWRRSlNyNkZPVWI5ZFcxVlNZZWtZc1dOY1p3akJnM1VtN2xxbS1Eejhu?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-19T21:08:05Z",
-   "capturadoEm": "2026-11-19T21:45:28Z"
   }
  ]
 }
