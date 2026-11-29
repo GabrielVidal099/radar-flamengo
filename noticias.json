@@ -1,6 +1,26 @@
 {
- "atualizadoEm": "2026-11-29T15:00:32Z",
+ "atualizadoEm": "2026-11-29T15:15:18Z",
  "noticias": [
+  {
+   "id": "2026-11-29-vai-assistir-ao-flamengo-hoje-confira-o-horario",
+   "titulo": "Vai assistir ao Flamengo hoje? Confira o horário da partida",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHI2NDBSLW1jVkdwdDVZQ3RqZ2hWWlNJVkFGejlqNjYzMUNiUF9lRk4yM2owOEJuVGRILVM0ZnEzd0MzU1F3bks0Vmo5Q1Y3cnRfMkF0SG9xT1RJdVhVQW1LQWFOR1Y5RVJEMzhXUDdzZlBXVUtmZHBjbjJPWWhUQ1NCWndiQ1U1RS1jOEtTSkZQX1JFY0tXUEI2NnpHQkl0X1REXzd4QmYzZlFVb0M1SlJUUjNKb1R0NTZVSkJEUURGNF9jWkx2UWlDOGlCeDB1R0pOSmQ5dFNCQmNuU1BNWA?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-11-29T15:01:00Z",
+   "capturadoEm": "2026-11-29T15:15:18Z"
+  },
+  {
+   "id": "2026-11-29-nem-tenis-nem-camisa-do-flamengo-ou-do-palmeiras",
+   "titulo": "Nem tênis, nem camisa do Flamengo ou do Palmeiras: vovô pela 1ª vez, Luciano Szafir revela presente já encomendado para o neto, filho de Sasha Meneghel",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNLXN4cWtWQm1OQ2ZhMzdpckdjNk9aVlNTNVpJZGx3bndHZzVqOXJQX3RFYUZ5Q3dPSWJjNUdIaTduRjNGZW9FbjdKbUVOV0N0ZEZIUHRBQ2tsZmpYaTlid0w4QlJGcEItTjZEMWQtSzBKbWtka3RVejAzZUNQQWhRWkx4UTFHOG9FR2N6Wko1ZUY2TFpKdEVSYVFadmJ0Vk1HdFFVNjNGWmtxLW5RQVpsYUtrV2tWaGpRalRPLVVHWC1uTWFaNW9HT0FHYUlDenhOZWUwVGRmb3FmNEhoZEtZYXNydXR2YlgtNE5zaERWSXFMUi13Q182aTdjanJ0V0NXbnVSLWFmRmZuY0pCWVJ6a1VfYnNaSjdfYWdoMFBRZC13V3U4X1VpcGR4OUVoZ290NC1uUWY5OWpiNnN5YUZKcVdWb1FfZ09Odnc4UXBVQW5OUQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-11-29T14:47:00Z",
+   "capturadoEm": "2026-11-29T15:15:18Z"
+  },
   {
    "id": "2026-11-29-voz-do-setorista-torcedor-troca-voo-da-final-da",
    "titulo": "Voz do Setorista: torcedor troca voo da final da Libertadores por Coritiba x Flamengo",
@@ -5390,26 +5410,6 @@
    "categoria": "jogo",
    "publicadoEm": "2026-11-19T15:18:00Z",
    "capturadoEm": "2026-11-19T15:30:22Z"
-  },
-  {
-   "id": "2026-11-19-opiniao-flamengo-esta-com-as-maos-e-pes-na-taca",
-   "titulo": "Opinião | Flamengo está com as mãos e pés na taça do Brasileirão",
-   "resumo": "",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUIwQWxEMERQbncycG5faE54OElZNW9mNTV3OFpqU1FPMXNTVW91TFZvakl6QzNxX19FQk5xQ0JCTl9aSkNBa3BoakZwWXRiSmxxUTAzWW1jV0wzbkJDQldnN3k3YVVyM0xWUGxQRlBCaWtPSmVrV3JVYmg2TE9PLXNWclZpTFA1cldrTDRkQzZvTjNSUjhnMklQQ0JqLXZfY2o5S0h3cUViRGktOHFUSGJB?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-19T15:12:45Z",
-   "capturadoEm": "2026-11-19T15:15:16Z"
-  },
-  {
-   "id": "2026-11-19-rodrigo-mattos-o-que-o-flamengo-pensa-sobre-soco",
-   "titulo": "Rodrigo Mattos: O que o Flamengo pensa sobre socorro do governo pedido por Corinthians",
-   "resumo": "",
-   "fonte": "UOL",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGpqckw5ZGF5dFRwYWR6YXVSZlVoemFlM09YZzVneHUwc25mZHlPcHNUTl9oWDF3MjBLNmFrZTBfNW9ZQkRjaHYwQ1VhV0FhLVkwZDdqZ0ZNUDFmN01wWC1PSy02RG1uaGNVdEhOR0pHbHlGSHhldWU0cFF5SjhBNWszSkU1SE5wQ2dBTXREbHN3NUVUXzMzYlNiZ2Qtb2lRVndfWUdiN0E4Rzg3OHhTMEdPay0zOTNYLUVVSkxXckZpNXE1a0Q0dGZJSExrbHd2SlFFaGcxNVM4WHMyNml2QQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-19T15:09:02Z",
-   "capturadoEm": "2026-11-19T15:15:16Z"
   }
  ]
 }
