@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-30T00:00:25Z",
+ "atualizadoEm": "2026-11-30T00:15:21Z",
  "noticias": [
   {
    "id": "2026-11-29-jardim-rebate-pergunta-sobre-ceni-no-flamengo-e",
@@ -10,6 +10,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-29T22:57:25Z",
    "capturadoEm": "2026-11-29T23:00:29Z"
+  },
+  {
+   "id": "2026-11-29-flamengo-empata-e-cruzeiro-fica-a-uma-vitoria-de",
+   "titulo": "Flamengo empata, e Cruzeiro fica a uma vitória de levar o returno",
+   "resumo": "",
+   "fonte": "brasileirao.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObU52Q05kVU56WHNKdTQ5a1ktY3Z2UktqdUFjZUtlY20wdHN6aDRtU1JPVVJ6VERvb28yLVVfRDlDUU1palNOeU1jNDFZUzVNVmpJMWVKQ2J2blJHSEJ2QVAwNzdZVjJHT05USG9wX24zQ0V0dDJjc04yX25wWW1DMVQzb25LaENCR1B6UEhCYXhndlo4VEpYRjVfeWctMzJTVjRibGZfSXRtUQ?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-11-29T22:48:43Z",
+   "capturadoEm": "2026-11-30T00:15:21Z"
   },
   {
    "id": "2026-11-29-ex-flamengo-tenta-convencer-endrick-a-deixar-o-r",
@@ -5250,26 +5260,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-20T00:19:34Z",
    "capturadoEm": "2026-11-20T06:45:20Z"
-  },
-  {
-   "id": "2026-11-20-palmeiras-recebe-o-lider-flamengo-neste-sabado-n",
-   "titulo": "Palmeiras recebe o líder Flamengo neste sábado no Nubank Parque",
-   "resumo": "",
-   "fonte": "Portal do Holanda",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2hpZ2RUZ3MwX2J6V0tCdG5Ka3A3QkJDYlczMlU3amRYUmhBemlSaHRjUEF0bEU0VzFPVDFCSUJvT3l2NUZiaHM0QldHMTRrSGlYUTg0emdmSlREeEpBYnMyVTFNV01hcUQwaGdCcDE3NDlncThuNjY4LUpBeHFDT3dTR3VvUkVIZDBXUURPWHpZLWhHSEMtSWlrTW9JQ20xdXdHMG1ERG1iZjVONXd5R3pYSQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-20T00:15:00Z",
-   "capturadoEm": "2026-11-20T05:30:21Z"
-  },
-  {
-   "id": "2026-11-20-jogo-flamengo-hoje-transmissao",
-   "titulo": "Jogo Flamengo Hoje Transmissão",
-   "resumo": "",
-   "fonte": "Defensoria Pública do Rio de Janeiro",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10ZFEyMUZSYkN3ZGIxOTk1VXNhUVgxUVdxbGFRcjhRbUpRNWxCc2J6V0VfamZCT2ZyVHkzTFl4Y2pQcVZjREJPYjhubXNRaEt5QUtVV0JBQUhzdEdXaUJHcDJOcVkwcFRNUExsSi1NTmIwMFhLNVV1cA?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-20T00:13:31Z",
-   "capturadoEm": "2026-11-20T11:15:18Z"
   }
  ]
 }
