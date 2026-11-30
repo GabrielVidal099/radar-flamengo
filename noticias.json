@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-11-30T08:30:23Z",
+ "atualizadoEm": "2026-11-30T08:45:18Z",
  "noticias": [
+  {
+   "id": "2026-11-30-flamengo-tera-novos-testes-em-rodada-final-apos",
+   "titulo": "Flamengo terá novos testes em rodada final após 'sinal positivo' de Jardim",
+   "resumo": "",
+   "fonte": "UOL",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcC1vWXJtVi1YenVJZDJieVZUeXRBMzFtZGUyWGM1QzhsVDBkYXZTR0tXeW5NMlpNY0tGbEVSQUxnVlF0cEVYSVZsYWoyNWhsNG9pTEJESTJraXRKLWlReXNhck9vaTJCY243VHY1MXI5Ym9LUzRmeGxOR0k3Y0s1SEhqb1BKQ09Pc0JOOHZjSi1aMzhxejR3YTZiRDkxOHhkV1gtLTNqSm5WYWlJSWN5ckFkaDJYV05BVHd4TzFmc2ZaNFh4clBvT293OVpUeXJnRDQ0emRpS0hSV1VX?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-11-30T08:30:00Z",
+   "capturadoEm": "2026-11-30T08:45:18Z"
+  },
   {
    "id": "2026-11-30-vitao-e-freitas-convencem-mas-luiz-araujo-decepc",
    "titulo": "Vitão e Freitas convencem, mas Luiz Araújo decepciona no teste do Flamengo",
@@ -5240,16 +5250,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-20T11:09:00Z",
    "capturadoEm": "2026-11-20T11:15:18Z"
-  },
-  {
-   "id": "2026-11-20-como-a-passagem-de-carlos-miguel-no-flamengo-foi",
-   "titulo": "Como a passagem de Carlos Miguel no Flamengo foi impactada por corintiano",
-   "resumo": "",
-   "fonte": "UOL",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHVoaGlPVGkyVkhHS0FzbC1WdEJXMjdQOWVRR3RYMkI5bm1rUklOVEphc3N0QzRNYVpEdlFFSjJpMFBzSHAtQzdNdW13N2pCdWw4WEs4aElGd0w2cWJhaUtEUmNqbDVlbTJ2Y1VYenZERG9ldENoeno0eWhoOXVWVVVJYTRwQ1JjNm9VYWpCUDhqNmVYRENNRlRQRFFXMHRMX2ZuQy1iRHYySUVfMEE?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-20T08:36:32Z",
-   "capturadoEm": "2026-11-20T08:45:18Z"
   }
  ]
 }
