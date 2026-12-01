@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-01T01:00:29Z",
+ "atualizadoEm": "2026-12-01T01:30:23Z",
  "noticias": [
   {
    "id": "2026-12-01-com-faixa-de-decacampeao-flamengo-reune-elenco-p",
@@ -10,6 +10,16 @@
    "categoria": "elenco",
    "publicadoEm": "2026-12-01T00:11:00Z",
    "capturadoEm": "2026-12-01T00:30:22Z"
+  },
+  {
+   "id": "2026-11-30-tecnico-cotado-no-flamengo-fez-historia-em-campe",
+   "titulo": "Técnico cotado no Flamengo fez história em campeão da Champions",
+   "resumo": "",
+   "fonte": "iG Esportes",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWhqZ1hyenNOMTBpMmxlYWZUYl9aaHVnYlR2dTZ5T0hqQW1EUTIybHNWZzl1a3VZR3h0NGk3OFFkLUlkamRjOUNhUWxXbXhucVg4YUtKUEhVMW5xS2tQcHdtVFBiR2d3X0E2ZExSSVVRRjEwVk1NZDhwSDdaR1pSNTZqYU9QXzdiRWVWWXVxTWYzUi1WMzNnc2VHWG5OU0FjTEhwV19BejBicXZ0akJrYWZLSdIBuAFBVV95cUxOMm1jal8wMjJaZjFvX1pzY0JNR05yR1puMlBtNGNlYkM2bGhrQlluVXl4Q01rdXR0R3RiaXZjRVZvSjR2VmJRUE12UjNKUnBQaXNkMEpkcE82VUR4UDFQa1VFaVRPMWNDbmNaWEZMNlRzWHpwT2pFODhyNmpHN3RNbExGbzZuWXlKZW5EZTJHWVlaWVVocFN1eE9wRlpZUzNlMjZUVEhWR2pDdS1nVUk5ZGQ1bXFzeXhR?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-11-30T23:49:00Z",
+   "capturadoEm": "2026-12-01T01:30:23Z"
   },
   {
    "id": "2026-11-30-futebol-associativo-do-flamengo-vence-canto-do-r",
@@ -5210,16 +5220,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-21T03:00:00Z",
    "capturadoEm": "2026-11-21T03:30:22Z"
-  },
-  {
-   "id": "2026-11-21-no-primeiro-turno-o-palmeiras-visitou-o-flamengo",
-   "titulo": "No primeiro turno, o Palmeiras visitou o Flamengo no Maracanã e venceu por 3 a 0",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSGRDWV83c3V6YUlwazU3TWZXeV91NmFIN0JHXzJSbGJ5R0F3SnBJSlFCWDJ6MExmOUlxM0lOS3ZtUmJ5azF5U0YwdDV5YlR1V01BZzFDeHVDTzF0dHlRdWlTUUFZUi1XME9GekNvcllXRENPM01nU04wdk5QZDcteWVYcWx6dml4WWgzWmxtZXZUQmNVa2cxc0F4RTVRSEpwYkFrRzRCbEY4WHFpLXdzemFJT2xvT3p3a1Izd3NB0gHMAUFVX3lxTE10NjJuT0phWDVIejhyNmhhbUpLZ2xHNmRFTkdqQUFZUGZyTDZSdWN2NTUtcU53RFFJekJzSHdEYmxNRmR6X2R3WHZyWW9pUHZUS1VQVjZ3dmkyRnlFWVNiejNPbG1QYVdiSmFaaGF1eTg1U04xSzdxWTF2aGlXeGZRNElQMmlYSm0yWUNiOUJ5OWhObFdvc1NlTnI3SXYxeUJqanJsc0FpQll2TUttMGFsQ3pHVHQteXBSMHk4STJNVWlqbm5MbVRnczVrYQ?oc=5",
-   "categoria": "jogo",
-   "publicadoEm": "2026-11-21T01:01:34Z",
-   "capturadoEm": "2026-11-21T01:30:21Z"
   }
  ]
 }
