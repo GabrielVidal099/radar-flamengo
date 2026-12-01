@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-01T20:30:25Z",
+ "atualizadoEm": "2026-12-01T20:45:18Z",
  "noticias": [
   {
    "id": "2026-12-01-ultimo-treino-do-flamengo-tem-clima-de-despedida",
@@ -20,6 +20,16 @@
    "categoria": "mercado",
    "publicadoEm": "2026-12-01T19:56:47Z",
    "capturadoEm": "2026-12-01T20:15:24Z"
+  },
+  {
+   "id": "2026-12-01-enquanto-o-palmeiras-vale-r-5-162-bilhoes-o-flam",
+   "titulo": "Enquanto o Palmeiras vale R$ 5,162 bilhões, o Flamengo vale muito mais",
+   "resumo": "",
+   "fonte": "Jornal Cruzeiro do Sul",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTI0N0ZVSWkyd1p5UUlGamE5QkdhQ2hfbHFtX2JkVDk5LTBqZ3F1NTBJWE9vY3J4ell3eF9iMVloTnd5Ri1tQWwzeWdCTVQwdk9yN0Zfa2dfWGNsQmJ6WjNFeFJ3VkFLNWJqMGtVbVlOMU0wcS02TVltclYyYjhUdXJLSkdlMmZKSmI1bGJqSWdqWE1YLWhkUGZvd1FpaWlRZzZXMW9QRDhwY3JLX3ZQWUVfUkJmQ2hVU05FMFl3TmFlRjctR0NORg?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-01T19:53:00Z",
+   "capturadoEm": "2026-12-01T20:45:18Z"
   },
   {
    "id": "2026-12-01-vitao-celebra-titulos-e-encontra-paz-no-flamengo",
@@ -5331,16 +5341,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-21T21:10:53Z",
    "capturadoEm": "2026-11-21T21:45:17Z"
-  },
-  {
-   "id": "2026-11-21-flamengo-faz-publicacao-direcionada-a-saul",
-   "titulo": "Flamengo faz publicação direcionada a Saul",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX05MaHowTU1FRHlDZ1ppWmt2Ujg1Ymg4VDRiNXR4NlMxazVqbW9XZElxeTBLb05FbUhNYnR5LUxaQWJPaE5LcTlseURvMkFWUnJKeF9tRUM0cER2REdnQmRGb0VCZnY3aGJFTWJWTDJFVm80UEM3cFBnMmdYa25sTXpZYTdmZTJfd1I1OHdxYi1yb3NMbFg0WFpzVWpoRjV1NHNCM19qa0hwZTM1ekZZR29rQ2FZd0k3WEFVeEZzeVVQN2EtUkxKaHh6aw?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-21T20:41:00Z",
-   "capturadoEm": "2026-11-21T21:00:24Z"
   }
  ]
 }
