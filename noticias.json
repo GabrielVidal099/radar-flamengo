@@ -1,6 +1,26 @@
 {
- "atualizadoEm": "2026-12-01T10:45:18Z",
+ "atualizadoEm": "2026-12-01T11:00:29Z",
  "noticias": [
+  {
+   "id": "2026-12-01-tempo-real-flamengo-x-chapecoense",
+   "titulo": "Tempo Real | Flamengo x Chapecoense",
+   "resumo": "",
+   "fonte": "LANCE!",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX05wNEhoM294N2dNN1BIS0Jud0pCYXBCdVVPaFFISWNHUFE3RG9YX19KaHVRRy1XVkpockxrcTNiNzVNc3JWa2hRNzdhRHNndVl5VXc4V2JDQ09YOGd1XzB3NHZOdkk4R2NSaE43dUhMUm5xS1dobExYdF82aHN2WG9waFIzcXhGTFNGZ2dMNjU2N1JNN292MzAtRGFNM1lH?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-12-01T10:56:14Z",
+   "capturadoEm": "2026-12-01T11:00:29Z"
+  },
+  {
+   "id": "2026-12-01-bap-critica-incentivo-fiscal-mas-flamengo-captou",
+   "titulo": "BAP critica incentivo fiscal, mas Flamengo captou R$ 55 milhões",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRERHZlFEZkd3LWoyb0Y4dzNoWnhyc0d4WGExZDA0SDVFLXlKb0tTNXJ1NEdWMG9QSTNEUi1jX0NadTQtaG9vVllwQWpWcTJxVzZLTi1rdDh1RmJfUHViS2ZDNkJDMzNGSzRBLVB4c0hfY1BMQ3JHUUpoZmcxbldUWHBHZWlTSncyYURDcGFjS0ZMWEVCR240V3VrSGppMU1wMFZoVmJlS0JHNlQyckxyMzdseFlnMkVmMk9BWTlSVnVJazNFY1dDWTNzUUlqVFNienJocmlMdU11TlRRWV9nbURWWQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-01T10:50:00Z",
+   "capturadoEm": "2026-12-01T11:00:29Z"
+  },
   {
    "id": "2026-12-01-quem-e-o-marido-jogador-da-mulher-melancia-revel",
    "titulo": "Quem é o marido jogador da Mulher Melancia revelado na base do Flamengo",
@@ -5229,16 +5249,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb2FyMWhpdkdkWU9XUkxSMWl2aEp2aUtZbWUtTWRubUdqZFpwZDRfOEowOXhzN0h3M0gxLTk5UDg2czNWa1BnQlRlaXJGamd1WVlvX1FXSFU3OVZOQ0tOSGN1R29hd2g1RG5HdFZjdXJhVnVaLWQ2aXRnblM0dkhIWkE4SmFpaVNkRktPTUcyTXRTQWJIV3VFRXBhczI5eElMSS0zOGhyY2VGUk5NbnNoVXYzMjRkcjZ2T3BnVGk2cUEyNTBYUDE0NW1uNldIVzFPejM0QVJ6RQ?oc=5",
    "categoria": "bastidores",
    "publicadoEm": "2026-11-21T11:17:00Z",
-   "capturadoEm": "2026-11-21T11:30:22Z"
-  },
-  {
-   "id": "2026-11-21-em-duelo-com-gustavo-gomez-arrascaeta-do-flameng",
-   "titulo": "Em duelo com Gustavo Gómez, Arrascaeta, do Flamengo, pode se isolar como gringo com mais títulos brasileiros",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTUZVTWw3ckh6b2VaOWJvdDZ0bVQyUGpqVDlCa2dlaGJDUnBXYmtHdG1SX0paandnamNPTVdWcFVZM3FlaXdVQ1JGX0tmaDRGeFFETkNnSXl0RFFTVG1VaFdZdy1MWkd0MEZfQXJfVEprWGlPRUhiYWYyTVRwcXJBQy1ZWnBGcWdhc1p4cXIzQnFfYk9LLXl1YjNOR2pac2huendUdzRvaVNmZHpKZDNFQjB6M3F6QWRQZ05VUndkc1QzMTFmZjk5OFVrZ0I4X2VTcXA1ajNQd1hjNC1XM2kxd2hnQjMzQUNqUTd4N1REMmNHaGtVeDFlek83dUNlRWs1SVRDWNIBkwJBVV95cUxOMGpVUWdXVXpMRlhzRTZ3VlFVdlFtUEdKV1Bhal9pUVdiV2hycTYtc2VEeHhDV2Q1dXB6SFpFaVJVd1EyZWxSamhNZjZrbVpDQzJKRHVOLVAtcUhBZjVlSnRLTVlOdi01ZmtLYVRadm9WeXJ5UkFKZ3hfYUNiX09sMVhIVEZlNEMzbU8zWEo3MjVVak03U05ZTUw5M3B0ekhrNjR3LVFQWW9XUGcxMl9zM2ttSUlSeVR5Zmx3Vmh5STRmQVZ6aGowWnp2ZG9ycVpTTE9XLXVhTE9yQXE1eHUtdERXekRGV2NCdTEtd2djaG5sVzZpSkhTcEFKNXFTcklVM2tLUllxaWJzVXBNblZZT2VPVQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-21T11:00:00Z",
    "capturadoEm": "2026-11-21T11:30:22Z"
   }
  ]
