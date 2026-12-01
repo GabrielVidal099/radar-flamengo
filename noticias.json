@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-01T18:00:31Z",
+ "atualizadoEm": "2026-12-01T18:15:21Z",
  "noticias": [
   {
    "id": "2026-12-01-mauro-cezar-pereira-flamengo-nao-costuma-cultuar",
@@ -31,6 +31,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-01T16:17:21Z",
    "capturadoEm": "2026-12-01T17:15:22Z"
+  },
+  {
+   "id": "2026-12-01-samuel-lino-mostra-bastidores-do-seu-celular-de",
+   "titulo": "Samuel Lino mostra bastidores do seu celular de título do Flamengo",
+   "resumo": "",
+   "fonte": "ge",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlA1WXA5Q3M1N1hnVkVzRm1ObkRYNTBqY0dURlAyM29UbjJsUmRHRkNvYk5pZEoyZXNFTFg2dzc2LWI1RHA1VnY2Y1p1SGhRa3dLWE1pVGVPTl9xTWh4YTU4V2tsQlcxRHJFM2IyOGtSMVJueW9sQkotVHBNQ1RUazJrMDEzZWkxY2xaVDBORnFmejIySWotUE12Y1VlMVYwV1pwZ09laTdLOWxQYVE2c2pGeFgyQldEWk5z0gG7AUFVX3lxTE1GUDVZcDlDczU3WGdWRXNGbU5uRFg1MGpjR1RGUDIzb1RuMmxSZEdGQ29iTmlkSjJlc0VMWDZ3NzYtYjVEcDVWdjZjWnVIaFFrd0tYTWlUZU9OX3FNaHhhNThXa2xCVzFEckUzYjI4a1IxUm55b2xCSi1UcE1DVFRrMmswMTNlaTFjbFpUME5GcWZ6MjJJai1QTXZjVWUxVjBXWnBnT2VpN0s5bFBhUTZzakZ4WDJCV0RaTnM?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-01T16:11:10Z",
+   "capturadoEm": "2026-12-01T18:15:21Z"
   },
   {
    "id": "2026-12-01-ex-flamengo-e-corinthians-camacho-e-anunciado-em",
@@ -5341,16 +5351,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-21T19:08:31Z",
    "capturadoEm": "2026-11-21T19:15:17Z"
-  },
-  {
-   "id": "2026-11-21-flamengo-lanca-mengo-estudio-e-torcedor-decide-c",
-   "titulo": "Flamengo lança Mengo Estúdio e torcedor decide como \"vestir\" a história do clube",
-   "resumo": "",
-   "fonte": "Flamengo (site oficial)",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNXzd0eF93YUNWTUl3X3ByLW5CYVZRWWlHenlHZFRWRDVuQ05EbkpLVTg2UTN5QUVxaWdaaEQ4TzNxMXdhYTVyWHRJd1lpRi1pX3N4Q0VPMVd2LVYydExsODU0dFUxYWFTQldONHVieWpDaEpsLXVhalhqUUFISExQSVBMQjRMUlZLbS14Mk52eEhLc1lzVUExbXNmT2ZNVV8yemJRdV9kbnJJUEFmc1RGdFNqdFU3aHlTd2M0XzFKV3pVSVlkeDBlaA?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-21T18:05:00Z",
-   "capturadoEm": "2026-11-21T18:15:18Z"
   }
  ]
 }
