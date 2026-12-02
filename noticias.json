@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-02T15:00:31Z",
+ "atualizadoEm": "2026-12-02T15:15:18Z",
  "noticias": [
+  {
+   "id": "2026-12-02-de-saida-do-flamengo-jose-boto-revela-onde-desej",
+   "titulo": "De saída do Flamengo, José Boto revela onde deseja trabalhar",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUmdpUkNIbXdJMGFWakJFc1BIWERwNUpuZE5uRk4wakhFT3FxUjZkNUVfUXRzdXpsSzBNMENlVHBPUi13TTkxajVMRm9feW9DVzFxZk91YXVPWmE4VU1pY2tpR09EN01fNXFla3dsemFtbE9Ca293eXByV3N0aU5oak44VjVlVHk0b19uUW5VVm9EdmJxc3N6b25TcFcwWXVsd0pnU2pWZTh4c2o0LXgzbWlxbW1aRTRqQWViYUtSMjh4SFJ6UGt2TDB6dXJMdzVkc0hKNXB2ZTIyN2FDWEJGZHpB?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-02T15:01:00Z",
+   "capturadoEm": "2026-12-02T15:15:18Z"
+  },
   {
    "id": "2026-12-02-elenco-do-flamengo-ja-foi-avisado-por-bap-sobre",
    "titulo": "Elenco do Flamengo já foi avisado por BAP sobre mudanças, crava emissora",
@@ -440,6 +450,16 @@
    "categoria": "elenco",
    "publicadoEm": "2026-12-01T20:22:44Z",
    "capturadoEm": "2026-12-01T20:30:25Z"
+  },
+  {
+   "id": "2026-12-01-flamengo-prepara-reformulacao-no-futebol-para-20",
+   "titulo": "Flamengo prepara reformulação no futebol para 2027",
+   "resumo": "",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNzJDdHZBUDFGTmtpbWNSNVUyanZvakt3WmM3ZWRfakktMk85cFVWWUZCNjNJelZqaVVNZm1fOTFqajlHYWJITnQ2RTcyY3lNUVRXNU93TUFfa1F0aUNVbUx5V2txLUJDY3hJaHBtXy1iRXEzY0wtSzNtdXhfTjRlRmJhcWZZZ2RhT1EtV0JSazJTbERkS01XbGFWb3pqRDYwOGhjSW5pSWx2UDQ2MHVzcFFmMFh4NGxiY1d3SThsbVEtNTFVRnplVjdRYjAzU0gybHdJdElVb1FYcWxvU2o5OQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-01T20:11:31Z",
+   "capturadoEm": "2026-12-02T15:15:18Z"
   },
   {
    "id": "2026-12-01-alvo-do-flamengo-alessandro-brito-indica-permane",
@@ -5121,36 +5141,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-22T16:49:50Z",
    "capturadoEm": "2026-11-22T18:45:18Z"
-  },
-  {
-   "id": "2026-11-22-flamengo-levou-taca-escondida-em-bolsa-de-bolas",
-   "titulo": "Flamengo levou taça escondida em bolsa de bolas após exigência de sigilo; entenda",
-   "resumo": "",
-   "fonte": "Super Rádio Tupi",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXRzcDcyMEQ0SXlEeDFQajVkOG9jOTBKSUZ3ZkllZkxJeDlQdDBGRW90S3FSVTNod2lVUTMtLVNaRjZXb1Y0VjVzWkJuNGJIclpxU2pEZ1d0YlBOa1J4ckRDQTZCUkpVSjFGUzM2eEpPc0xXNnVKc0JmM1NDOHQ0U3lTbWRPaXM1aVZNSkpTQWZMRGg4VlEzVG05RzN6RTBYdmU2bUNhTW55QTVKb21z?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-22T15:08:09Z",
-   "capturadoEm": "2026-11-22T15:15:18Z"
-  },
-  {
-   "id": "2026-11-22-flamengo-e-uma-maquina-de-vencer-que-vence-menos",
-   "titulo": "Flamengo é uma máquina de vencer que vence menos do que poderia",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFNvZmotZGRuTDR5VnJrdkdkOWdhaldwbV9PaFR1OHRxMVNrMG1NSjBSYnRjbWhsbEJMTUE3MzBlTUlnZ1hLdmM5TFdOaUx6bkxMU0lNZkhlN3pxR09DeWh4YVVQRlB0Wm5XWmlUQndmeUdONDZZemFOSl9nM0F4bEwtc2thRmNSdEhfUFQ4M2RnMk1xczY1NmhiUzNnWFhjcnRFUFdjYTUyODNTVmpMWHpLeXJNdDIybEMxTzgzX0ltVF9iRUHSAdQBQVVfeXFMT3hnMGdFNjdCYXV2SkJoU0M3T2R4d2FRZUFyaXpET1dSS0d5Z2RocGF4NU9wYWprTjYyZDZCMi1KZmlhakV3dkpKbWlWNmhWVzRtYTIwTVl3RUVETGszN3RQd0pEYUdLNF9Vc3BUbzZuRmdwVnhjWFhEM3RRYXVhZ0lLcmVMOVdLWVgzT1dTbVlzcWMwTVgyWmNHYTBmcHFqQWl4dnBVYmN5U2I1Wlh0MVFPeWtFQWJHa01xUkt4S0pESERscGtaMzlFbzY5c0J2al9GZnM?oc=5",
-   "categoria": "jogo",
-   "publicadoEm": "2026-11-22T15:07:40Z",
-   "capturadoEm": "2026-11-22T15:30:24Z"
-  },
-  {
-   "id": "2026-11-22-zagueiro-do-flamengo-ortiz-fala-em-obrigacao-apo",
-   "titulo": "Zagueiro do Flamengo, Ortiz fala em obrigação após título contra o Palmeiras",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOekNkWHJ2NTZEOVoweFowVVJ4UzN2RWhuUnBwako4RUxTMVJZMjZfSWRoWlZsM2hVRDRlSlFkcVdZQjRrLXdWUUdnaG4yRURXVGVHVUowRFJoYUJQTndsTUdENndjV3V0cm1oME1PdWVpUEhBZzQ0ajhDbTZybVVPaGM2cU9hWlJUMkVBWWc1cG1BcUlEUEFld0g5WmE0eW5uS0FveWRIYVpiMmpQMzJDZ2tsZkZLUUFnMFVBclRDTWdvNm1yR0RPSmlzVWFLalVRSVVheVJYbmJ1N29jcS1USFBCWEJNdlBLczdPMXdRMjlFbVNnd0Jn?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-22T15:05:00Z",
-   "capturadoEm": "2026-11-22T16:30:24Z"
   }
  ]
 }
