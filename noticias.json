@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-03T04:30:22Z",
+ "atualizadoEm": "2026-12-03T04:45:17Z",
  "noticias": [
   {
    "id": "2026-12-03-campeao-de-novo-com-o-flamengo-bruno-henrique-na",
@@ -60,6 +60,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-03T03:10:00Z",
    "capturadoEm": "2026-12-03T03:15:17Z"
+  },
+  {
+   "id": "2026-12-03-parabens-mengao",
+   "titulo": "Parabéns, Mengão!",
+   "resumo": "",
+   "fonte": "FERJ",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yWFNtMnlhYUlKQVo3VG1CN0NkdEdIRHZ2ZXhFX0xPSXF4X0JreFdnLXRIcnNvbDRwQ0ZGcTNxTnZ2QmJqVjJjM0FrcFhJRmg3OVMyVGdkazZDVjBj?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-03T02:58:00Z",
+   "capturadoEm": "2026-12-03T04:45:17Z"
   },
   {
    "id": "2026-12-03-atuacoes-da-chapecoense-matheus-aurelio-brilha-c",
