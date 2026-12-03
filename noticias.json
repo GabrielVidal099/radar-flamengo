@@ -1,6 +1,36 @@
 {
- "atualizadoEm": "2026-12-03T13:30:25Z",
+ "atualizadoEm": "2026-12-03T13:45:19Z",
  "noticias": [
+  {
+   "id": "2026-12-03-boto-deixa-o-flamengo-apos-gastar-mais-de-r-1-bi",
+   "titulo": "Boto deixa o Flamengo após gastar mais de R$ 1 bilhão em 12 reforços e conquistar 6 títulos",
+   "resumo": "",
+   "fonte": "www.vgnoticias.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ2V1ZWg4X25mYzhvai04M2h4NUFSaTdWQ0Iza3VvXzNqQUZBbUFMUzdZQjc5c1ZJMGROOHRWakdDUnkzVUJtNGJLSl9QVHp1T1BWd2w1SHE3N0R5UlNOdVc3Z0Y1WUNOVG0yNExybmNyWGlOZXpIRDhNYkYyWlRnMG04RGlnRWhpc3VPdVNvNlY0bkM2Zk84RXpNQnRzMFVzRV9Pc1dnQ1VhUVFIbmZ3OWlOVklreGlSSXJVbXdzX3JYZkVBbUpZV1NDalRwVlVwbUE?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-03T13:39:00Z",
+   "capturadoEm": "2026-12-03T13:45:19Z"
+  },
+  {
+   "id": "2026-12-03-flamengo-e-topps-anunciam-parceria-para-lancar-c",
+   "titulo": "Flamengo e Topps anunciam parceria para lançar cards e figurinhas oficiais",
+   "resumo": "",
+   "fonte": "www.flamengo.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSEpQRjNPYUZRdzBLMi1WQ3g5TmdqRXd2WUZJS0hVc0c5cTFTMjcwZHdNS3dfN20zSm9NdWpsaTJ3VFJRMHpiaGtLSXpHQjdKekNrMER1eURxUUxYRFFTUkwyLUQ2dWczRzhpLVhpUk1hZzhMa1NMTGR0Sk9jb2R1V0otVlV4NEg5M3VLRF9NWFJ2TkNzeTNCWGVEb3FEUm91ek9xbU5wbVVmejFGRUJNSTBKdWVwR3hrTW5IdzZadzBOU1U?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-03T13:33:37Z",
+   "capturadoEm": "2026-12-03T13:45:19Z"
+  },
+  {
+   "id": "2026-12-03-boto-se-despede-do-flamengo-voltamos-a-colocar-o",
+   "titulo": "Boto se despede do Flamengo: 'Voltamos a colocar o gigante no topo'",
+   "resumo": "",
+   "fonte": "O Dia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3RiMm1WNm5BY1JYWHE3TVdubWtmWDFlbWZncElONFlmN0FMMjBWQmtBbnl5NzZHME1kOFRYQkNRV1JwTTlFWjEyaW54WVRwV0JwSjJUQjVmQzlERGJfWDFEdDR6UTVsRkhraHBvRm15Wk5WblpfZmtPVEsyY2dGcm1sWkpGTi1PNUEzM05WQi1mR3FVSG0yZGJ3eGl6MEJwTzRzSzMzaGdJazBTTFpkMlM1a3JyM3ZSdlRSQXdTVFgtWHPSAcgBQVVfeXFMTTlhdktlTU04S2xVeHd0bkYzMjJIbjNsdkhMeFc3Z1dYemxxc21RcWhWNm9QMFl2N3cxakVDbjd2RnFqX0lrS1hnbEtQOWMzVVFQV1lqMXluY1BpSnlIaV9uVl9wWFh1bGhGQkdPV2ZyMkFISU91ZVBVTjlXaVZMS0hyU3pLSFljOTdSazJFTmhrZXBsb2Y3bzBaWDhWZWtPR0J3aXNvMjBKaXN4LTJ2QXVJLWd2M0c2aDAySHp5NFJpUDhreHNpM0s?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-03T13:26:46Z",
+   "capturadoEm": "2026-12-03T13:45:19Z"
+  },
   {
    "id": "2026-12-03-luiz-araujo-surpreende-ao-falar-sobre-possivel-s",
    "titulo": "Luiz Araújo surpreende ao falar sobre possível saída do Flamengo após título",
@@ -30,6 +60,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-03T12:19:13Z",
    "capturadoEm": "2026-12-03T13:00:29Z"
+  },
+  {
+   "id": "2026-12-03-cruzeiro-supera-flamengo-e-lidera-returno-veja-c",
+   "titulo": "Cruzeiro supera Flamengo e lidera returno: veja como ficou a classificação",
+   "resumo": "",
+   "fonte": "UOL",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWGdlaUFZTjlLYmE1Si1ubFdoVGxhXzM3d1ZDbWpWRUtabmxQUFlUVkx0b1MxUDdGZDNqeU1OZWJCeUhzT2tyWFNabkFLLWNaMzUzRThCWVY3bkIxSi0xX2lTMVRIWjBkRXFmUVdoM2xzUzRKWWt5MmNiVi13RVB0aGNIZWRtZzFieVBzb2poU0pxTjBCMFZQdDd3N3g4UHV5blI4Z3FkNjhNaW43RkZqd0JSNVd2eUtyUjFDVE1Iank1U3VqeVl0Rl9DU1Fmb0cwM1E?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-12-03T11:50:37Z",
+   "capturadoEm": "2026-12-03T13:45:19Z"
   },
   {
    "id": "2026-12-03-o-que-esperar-do-novo-tecnico-do-flamengo-bap-e",
