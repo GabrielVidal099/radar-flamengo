@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-04T16:00:32Z",
+ "atualizadoEm": "2026-12-04T16:15:20Z",
  "noticias": [
   {
    "id": "2026-12-04-flamengo-avanca-por-eduardo-barroca-e-mira-tres",
@@ -10,6 +10,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-04T15:24:49Z",
    "capturadoEm": "2026-12-04T15:30:23Z"
+  },
+  {
+   "id": "2026-12-04-pedrinho-reage-a-possibilidade-de-interesse-do-f",
+   "titulo": "Pedrinho reage à possibilidade de interesse do Flamengo em Artur Jorge: ‘Tem que pagar’",
+   "resumo": "",
+   "fonte": "No Ataque",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeGd6RUxPelRXMUp6SzF1MEctcTNTZmc2OGZ2OFk3Yjl5ZjRuMjFrLTN6M184ZlQ1aVc0V21LclJBMklQTDRTWFlPaEozY3o0V000SmxWYWNZRF9GeTctVzJrTXJySnM1N2xEVEhNWHdmZmVZN3RtQ0phY3JRQjEzbDQzSjk4Ql85aFFrVTQ4VTh4cVg4emdjbGoySUtmUjFDdjRZME90dlZoZGo5enVLSmRKMlh4VlhKeE8tT0VJWEJ5NU40NmVPN0RWNkoxdWN4X2ZNV1REbVhpQnZQQVRoRGYtVmU?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-04T15:16:53Z",
+   "capturadoEm": "2026-12-04T16:15:20Z"
   },
   {
    "id": "2026-12-04-barroca-levou-no-de-filipe-luis-e-se-tornou-reco",
@@ -50,6 +60,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-04T14:21:07Z",
    "capturadoEm": "2026-12-04T14:45:20Z"
+  },
+  {
+   "id": "2026-12-04-santos-e-athletico-pr-nao-chegam-a-acordo-e-ex-f",
+   "titulo": "Santos e Athletico-PR não chegam a acordo, e ex-Flamengo fica livre no mercado",
+   "resumo": "",
+   "fonte": "Rádio Itatiaia",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOTk1NHdsSFprclBzVktuZ3ZSb0tmNExyQ09VMk01aVJjelBoU1ZsRTZBUXcyYTdwREZsQmM4SkJBM3VLUGgxTkhucVJIS2d2X3otU0hzZ1F2Z0ZLOXlwcF91V19kdFE2b184aGV4Y3RwWjRFRmNqMjZEQ1Q4T1FxYk1feXhxd1lNdFJCSEk2RXJBSjBuRDNMVmNKQTRtN2dqLWpMMkNJcHBNMEY3Z3ZyMEVMOXBLN2JUcUQ2eXhHb1l0bk53QjIyb3FLMk1JbGJWLWdBTG10Y0h3dDJCaFlDVXFLS0UtZmdMZWd2RzVwYldwLTVsMmVsZHBFa3c?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-04T14:06:46Z",
+   "capturadoEm": "2026-12-04T16:15:20Z"
   },
   {
    "id": "2026-12-04-classificacao-geral-dos-pontos-corridos-flamengo",
@@ -5322,26 +5342,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-24T16:47:00Z",
    "capturadoEm": "2026-11-24T17:00:28Z"
-  },
-  {
-   "id": "2026-11-24-jornalista-botafoguense-se-rende-a-torcida-do-fl",
-   "titulo": "Jornalista botafoguense se rende à torcida do Flamengo",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYnRGYTVqLXBPVHdLS2xGMHRwbUJrYjhCQ2lvaWdVcVJxbTluYnlJRVVMNXJ0SVgyUldrLXBGdjJ4b0c1T3VaRWVWaEVrSUR5b0tNMzFJTmxJTkYtT2NWai1aeDFPMHlia01nWWJDandlSlhvcUd4Nno2bzJUR01IVkdhbHNCNkpoM3Q4aWxZOWVPNk5oeVhYQmhYM2pfNXNfWGJZNjNMMUlNQnJJYmRueVRhOEw2a3FERlExVTBvdXZQTUUzYlBKckNqQ2pLYmE5U1RtVFl5NkV5UW8?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-24T16:14:00Z",
-   "capturadoEm": "2026-11-24T16:30:22Z"
-  },
-  {
-   "id": "2026-11-24-filipe-luis-de-volta-ao-flamengo-saiba-bastidore",
-   "titulo": "Filipe Luís de volta ao Flamengo? Saiba bastidores da situação do treinador na França",
-   "resumo": "",
-   "fonte": "ESPN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TZWIzaVQ1RUFCRVFsRkhyWFFEdFlidElpZjNKbUYzLUM1eXN4MDFJcDd5VW1XNzVrdndBU0duNU9BeU5qZWhZWTljd09uWG1uS0psNVdYYVVWM0hzUVE?oc=5",
-   "categoria": "elenco",
-   "publicadoEm": "2026-11-24T16:05:25Z",
-   "capturadoEm": "2026-11-24T17:15:20Z"
   }
  ]
 }
