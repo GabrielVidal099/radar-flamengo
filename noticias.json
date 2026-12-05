@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-05T00:45:19Z",
+ "atualizadoEm": "2026-12-05T01:00:30Z",
  "noticias": [
   {
    "id": "2026-12-04-flamengo-e-jardine-discutem-ate-modelo-de-jogo-e",
@@ -20,6 +20,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-04T22:30:34Z",
    "capturadoEm": "2026-12-04T23:15:18Z"
+  },
+  {
+   "id": "2026-12-04-palmeiras-flamengo-o-time-de-futebol-dos-famosos",
+   "titulo": "Palmeiras, Flamengo? O time de futebol dos famosos",
+   "resumo": "",
+   "fonte": "redeutv.com.br",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZT0R5bWxqTXVvUDlTb25Jcmlzam1ZY2lBYWxzeDdVT3kxOGRQeGFva2FwX2dBMXp0cDU0LXhVbHExRkRLUmk5dzRoSHVhMjVPaHI0T1JyYVpFYXA2WkVCWnRlTUFnbmY1VXVWZ3lqWjc2emk2YzAzUlpRYw?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-04T22:30:00Z",
+   "capturadoEm": "2026-12-05T01:00:30Z"
   },
   {
    "id": "2026-12-04-jorginho-corre-risco-de-ficar-quatro-anos-longe",
@@ -5262,16 +5272,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-25T01:54:55Z",
    "capturadoEm": "2026-11-25T02:15:17Z"
-  },
-  {
-   "id": "2026-11-25-flamengo-gonzalo-plata-quebra-o-silencio-sobre-e",
-   "titulo": "Flamengo: Gonzalo Plata quebra o silêncio sobre estado de saúde",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdk1OV1ppS2FuX2IzT00tSWN4LXIxc3M1Z2xKNHMzLVlQQVM0Nng2THNoNWRnNEd1RWt6aDFkeGJ4QUVJWE1xUWV5Qy16Um05UWlCcC1CcHZOSHpTSWwtdTBidGRhSGZBaUNNa2NDOXhWaENyeWtKUWFNNzJXRDJjeFJqNFBubDVNZWxHME9SRGtXN0JMQWhOcHJ2ZnAydjl2UVVxbVBsbVNxZk1mYkZTUkdmRmEwVlZyQi1LVHpHRVRjcWlnNEM3SWJqZXhvMDlObU9WM21CRHFxWEc1Nk5ONGFEaTBIQQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-25T00:54:00Z",
-   "capturadoEm": "2026-11-25T01:15:19Z"
   }
  ]
 }
