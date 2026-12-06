@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-06T16:30:21Z",
+ "atualizadoEm": "2026-12-06T16:45:18Z",
  "noticias": [
   {
    "id": "2026-12-06-jose-maria-gallego-tem-definicao-sobre-futuro-e",
@@ -72,6 +72,16 @@
    "capturadoEm": "2026-12-06T14:00:36Z"
   },
   {
+   "id": "2026-12-06-adson-diz-o-que-pensa-proposta-do-flamengo-para",
+   "titulo": "Adson diz o que pensa proposta do Flamengo para reduzir acessos e rebaixamentos no Brasileirão",
+   "resumo": "",
+   "fonte": "Mais Goiás",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObWh5VUV2dFpEOGR1ZVlhREZnOWViQVBJSm5xR0N3WjBtRWFTaGZSVHJyNkZVNDN1cFVNTjJjOU5veXlkbDg1RDJGZ2c3d2pnY1YzQWhUYjdZNFkxZUlwZm1jSzF2bHRUTWZjaTlVX2U2bU9hTTYyNXd6akNOQUhOSTFLdzRVT0c0WmpJWFB0R29kSmt4UDI1c0YzOUdJWVF6VU5tWkF3dW5jYk5GSkhMRHpTVWN2VUt3U2FDNGgzSjh3d3EtZkp5UFdIZEZUcXJmXzlvdmVyRzF1NHFHZnZYWDJ5MWJPcTBmMENhTmllQVpoWS1zS2hHcC1jQ2o?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-06T13:52:33Z",
+   "capturadoEm": "2026-12-06T16:45:18Z"
+  },
+  {
    "id": "2026-12-06-opiniao-janja-beija-o-escudo-mas-a-camisa-do-fla",
    "titulo": "OPINIÃO | Janja beija o escudo, mas a camisa do Flamengo não apaga o discurso de Lula",
    "resumo": "",
@@ -140,6 +150,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-06T11:21:00Z",
    "capturadoEm": "2026-12-06T11:30:23Z"
+  },
+  {
+   "id": "2026-12-06-gabigol-revela-sonho-de-pendurar-as-chuteiras-no",
+   "titulo": "Gabigol revela sonho de pendurar as chuteiras no Flamengo",
+   "resumo": "",
+   "fonte": "ogol.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWVXN216dkllNkg1U2w4RjZLNnVWX2IwSzQtMnNWZkRJS1czb1JqTmpQZHAyX2R5NHIzbzF5S0hVRGtTdEZoQWc0VXdIU2RNdFlUTDFQSVR6R1IxWWFvdk00TDg2bUk3cnZ5WERTQmRhMTlyQ3d2LTI2bElPaW50ejUzTzcyOGdBckVTNUdfYlBBT3lEb0Y5bU9xcFpadGF2LWNMVWkyOHRhMkJtTWF2Yzl1a01QMHpWaWRYdVF2TWdBaEE?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-06T10:06:00Z",
+   "capturadoEm": "2026-12-06T16:45:18Z"
   },
   {
    "id": "2026-12-06-gabigol-revela-bastidores-de-briga-com-filipe-lu",
@@ -5002,36 +5022,6 @@
    "categoria": "mercado",
    "publicadoEm": "2026-11-26T16:49:08Z",
    "capturadoEm": "2026-11-26T17:15:17Z"
-  },
-  {
-   "id": "2026-11-26-de-monaco-ao-flamengo-o-padrao-que-marca-a-carre",
-   "titulo": "De Monaco ao Flamengo: o padrão que marca a carreira de Leonardo Jardim",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUjNlemtRa3pqbkpEUmstUDkzM1EtSUhISUR5NjlQODVzc3VaaWNLdmRMZUwzWWRwdEZKb3kxWW1IbVl5MVBMZkNiM01WaTNXS3RCUGhoRncxWTBTMjJOY3Y0anpUVG1UN1A2LS1XQ214WVhsc0EzZV9fZ3VNRldTQk9MY0U1eVRaWF9IRFVRQTM3UF81cHYtNHprblViRXhoandzQUQ3ckFwbWI0YWxpTmR0QjROUVhrak56UmY5dUgtMG9vbHdydWFnOUtmb2ZiS2tJZzhQTjdpdFpma2JSTGxyREpCM2tOeWZPaW0tTFo?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-26T16:44:00Z",
-   "capturadoEm": "2026-11-27T02:15:18Z"
-  },
-  {
-   "id": "2026-11-26-flamengo-anuncia-rescisao-de-jogador-antes-de-de",
-   "titulo": "Flamengo anuncia rescisão de jogador antes de decisão continental",
-   "resumo": "",
-   "fonte": "LANCE!",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa3oyV1YwSXN4dEktN01UUm5DSzNVUVE1ZWY1LWNkMVVQMTlNNU5jMkxIYmZDb1lWbDJmcFVzUXNudzl5WDVELUpFY2RlamNWcENPS0xFUXJQWERzSFN1aE9IMDhIcHpWSDV3MWJYN0kybFdPQUF5UmlaeXNXUVFSTllJZFJtaU4zLWNCNlJ1M1dOWk5zV2tNX1NmVzVoZUJW?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-26T16:36:00Z",
-   "capturadoEm": "2026-11-26T17:45:17Z"
-  },
-  {
-   "id": "2026-11-26-flamengo-define-prazo-para-resolver-situacao-de",
-   "titulo": "Flamengo define prazo para resolver situação de José Boto",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbWdhVmpJT2VJcVVkLTNfUzFzcmQxWVc5MUQwcVZfMkFWVkpZN3NhOWlDWUFXTmVRRkJ1ZVdFcjZ1WXh3ci1LM09sUlI4aUg3RXJkQWlGRjBQZ29HQ3p3RlhmbWEyOE5BbEZIdUpxZVFIaTFZeHRCZ29vSlczZDlyR0VMMUlzU0h2eU1UQUgtN0VZMDZhNTFNNzF1Rk1PaGlITFlENlN5dXFIemZUOTRGMWZDMGNzNWlIX1BYMFkwMjUtdUZLMngzUV95Z2g5WnJCT09VT3JOMTJLc0FtVG5n?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-26T16:32:00Z",
-   "capturadoEm": "2026-11-26T16:45:18Z"
   }
  ]
 }
