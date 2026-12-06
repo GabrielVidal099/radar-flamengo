@@ -1,6 +1,26 @@
 {
- "atualizadoEm": "2026-12-06T18:30:23Z",
+ "atualizadoEm": "2026-12-06T18:45:18Z",
  "noticias": [
+  {
+   "id": "2026-12-06-atacante-do-flamengo-vira-alvo-de-atletico-mg-cr",
+   "titulo": "Atacante do Flamengo vira alvo de Atlético-MG, Cruzeiro e Bahia",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3hEUWJLVkhxSWdJaUxaQzB6TVBwZTcweFI2SVhpVXlRN09XVTlPdzJBOEtzbDhxQ0R5cHBsNXJCdldUT0JseUQzVURWa01xbEFncWxlSEVTdEwxYXVXa0pMRktMM25YZUR5dWtlU3dma2ZyX3hmMWdqN3Z4cnc0SUdfWHFHLWQ3cU9WNWNEVDlRUDlvT0FzRk5jdHVidE9vSjdQWVBKcTd3YlFvemZFUWs2MHA0T3lnTVVzQ0MzN3Z5SHZKTFljWFU2NDN4eUdUT29Mc21TMVNMZHg4OTdpcjktTzVCZw?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-06T18:39:00Z",
+   "capturadoEm": "2026-12-06T18:45:18Z"
+  },
+  {
+   "id": "2026-12-06-de-la-cruz-vive-incerteza-no-flamengo-e-pode-ser",
+   "titulo": "De La Cruz vive incerteza no Flamengo e pode ser negociado na janela de transferências",
+   "resumo": "",
+   "fonte": "Rádio Itatiaia",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQemtVM2NuTkxEWFlFSjhWbUlEUmRsLVFfQ0l0YjNHNXFuQk84a3JjaHNsT3VDcmwyRGJ3SE90SzZwTzJORTZ3aDZZUUVYaXUzeTRvNXJVeU42MXdtSHpReUx5UnFSZnEtSm9YRzFXN2tmRUNjWWw5UnlOdUl4QUd3Qk5BRHlXSmVSQS15UUktVmtCSXh6dExLcHVnTVUxTTh5cHJjaExjWWRxUXhtUjRuZGtWZjhrSWxpRWlWNEh2UmZlZ29UenJ5eHNWY3Z1ZWhWeHlVN0pNMm1HQnJzZVJnUy1lRy1FZG8yRGlGQ2hVbU1MeFdwa2UyYTFMLUo2QmxheHNySw?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-06T18:32:05Z",
+   "capturadoEm": "2026-12-06T18:45:18Z"
+  },
   {
    "id": "2026-12-06-cannabis-medicinal-inclusao-de-torcedores-autist",
    "titulo": "Cannabis medicinal: inclusão de torcedores autistas do Flamengo",
@@ -60,6 +80,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-06T15:18:00Z",
    "capturadoEm": "2026-12-06T15:30:24Z"
+  },
+  {
+   "id": "2026-12-06-confronto-flamengo-x-river-podera-ser-visto-por",
+   "titulo": "Confronto Flamengo x River poderá ser visto por até 5 bilhões de pessoas",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1ZZNEFnUXpWWmZpbC11S1NlU1k0cmRseFhzcEcwZEdaT1N1ZzF4WjU2OXRtRWdXeURrZ3NzcEdMZGh6MkUwNUFzcWo0MTdKVmJEZnUwT0ZSZ3k4RWM2QlhvR2otRnpLZmVYTGM5Z25iRWREVmsxWWpQQmQ1Q3JqTXdIUkxJSFgzbDJJazNsN1Q1cmRMUWZMdGE4eGw2RmlVMlNna19VRm5ZRXM2cDVFUC11c3FEZXfSAbcBQVVfeXFMUF9WWTRBZ1F6VlpmaWwtdUtTZVNZNHJkbHhYc3BHMGRHWk9TdWcxeFo1Njl0bUVnV3lEa2dzc3BHTGRoejJFMDVBc3FqNDE3SlZiRGZ1ME9GUmd5OEVjNkJYb0dqLUZ6S2ZlWExjOWduYkVkRFZrMVlqUEJkNUNyak13SFJMSUhYM2wySWszbDdUNXJkTFFmTHRhOHhsNkZpVTJTZ2tfVUZuWUVzNnA1RVAtdXNxRGV3?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-12-06T15:17:27Z",
+   "capturadoEm": "2026-12-06T18:45:18Z"
   },
   {
    "id": "2026-12-06-gabigol-fala-em-voltar-ao-cruzeiro-e-cita-futuro",
@@ -5012,16 +5042,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-26T18:45:35Z",
    "capturadoEm": "2026-11-26T19:00:26Z"
-  },
-  {
-   "id": "2026-11-26-com-permanencia-em-pauta-jardim-e-boto-aparecem",
-   "titulo": "Com permanência em pauta, Jardim e Boto aparecem com camisa do deca do Flamengo",
-   "resumo": "",
-   "fonte": "LANCE!",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSF9pcENINV9mXy1qWnlGdUcwUGRKanRIRFd0eEZPcjdtN1o5VFYzX2Z6eVB2MTFhV0oyRThmUm1Rc2dfTTlXOGVXUDd2dl9FMER4c05iUEJ4QVhjMVU3VXJvUzR4SnRUM0phTjdXWHNRQ003MzVtLXV3YW9uMEJDdjlYX1BzYVBjRjFJaDl3aE90UnJzamtlb1VpbnBJNlJDZ1BUaGFfMC1HQlNyS3lQVDZkRUVub0hN?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-26T18:39:04Z",
-   "capturadoEm": "2026-11-26T22:45:19Z"
   }
  ]
 }
