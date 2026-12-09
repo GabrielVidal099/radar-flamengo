@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-09T20:30:23Z",
+ "atualizadoEm": "2026-12-09T20:45:18Z",
  "noticias": [
   {
    "id": "2026-12-09-vasco-negocia-com-meia-que-o-flamengo-pagou-r-11",
@@ -30,6 +30,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-09T19:00:00Z",
    "capturadoEm": "2026-12-09T19:15:19Z"
+  },
+  {
+   "id": "2026-12-09-vasco-busca-informacoes-para-contratar-meia-arge",
+   "titulo": "Vasco busca informações para contratar meia argentino ex-Flamengo",
+   "resumo": "",
+   "fonte": "Rádio Itatiaia",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY0o2UTdXZkhuUDBUa1k1Mk9Gei1lMkZnYUxfRlZLRFZuNmh2eVN0bzdxV2xjdzFXODhpY2stTTR2YmhydGx2emxDSTU4Y0N6T0pvNEp0VU9Db2hjRDZqMU1RU0hwS0k3cjFKNU1UR19NWVh1dkJteWpDWXlKdFVoNklIbS1Vd25PRjdDdlNYUlZUcndkNDMyMVJQTDN1M3pSMlNqVDBoT2FlMHVaZGxfVGJaUUJseG9vWEhIdW03U0NFbWo3WE5ZOVRBbW96U3VxeW9YdWQyLV96dEF5VEloUFEtd2s?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-09T18:37:55Z",
+   "capturadoEm": "2026-12-09T20:45:18Z"
   },
   {
    "id": "2026-12-09-flamengo-proposta-recusada-por-jardine-era-nivel",
@@ -5132,16 +5142,6 @@
    "categoria": "jogo",
    "publicadoEm": "2026-11-29T21:06:00Z",
    "capturadoEm": "2026-11-29T21:15:18Z"
-  },
-  {
-   "id": "2026-11-29-flamengo-fatura-mais-de-135-milhoes-em-2026",
-   "titulo": "Flamengo fatura mais de 135 milhões em 2026",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcWhzYjIxb0lpNnFVZ3RFcmFVYXJTMEhiVnJ6TGV3dWpMNkN5aTYwM3ZJVjRhWHNuWXRzTVFhc2t5aTZoRlo4TVdhYWVvQm5FX1hUX3BBeTlhZ2RmMVhuWGtVVmliRUpZd0lGWVc5SzRZc240QkNqMFZYWjlySG1UMW1raXJaWXY2SnFvWFJrWVVWaFppcTRIbm9ZUEs2aWgwRFdtRUk2aUg3MDRxcGxKZ0oxcWY4SVZXeF93Z0V2U1JubkwzSTR4My11cm4?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-29T20:36:00Z",
-   "capturadoEm": "2026-11-29T20:45:18Z"
   }
  ]
 }
