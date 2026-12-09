@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-09T22:30:23Z",
+ "atualizadoEm": "2026-12-09T22:45:19Z",
  "noticias": [
+  {
+   "id": "2026-12-09-titular-do-flamengo-pode-parar-no-mexico",
+   "titulo": "Titular do Flamengo pode parar no México",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWQzcG01VzY1YlRneE4xU2pQMXdJTUlPZHRkMGdabHpab2kwMUNKYlFzNmNZQVg2Y3R5ZXFmSzlCazZaZG9HTzFDRkpMTnpxbVRGWG45UnZnbmFPZnBWRGZ3dmpYTUNLUThSWEJDblpJZlA3RnhJd2M4UFBPUWtGcjRfNUwzM2g4cjFxSE9sTl83dk03OGZVc254SFVidVhpNzhLd0l4TXF5MFBSemJwUGZELTBad045c2poOXpwY3J2ZjgtX2RRQQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-09T22:39:00Z",
+   "capturadoEm": "2026-12-09T22:45:19Z"
+  },
   {
    "id": "2026-12-09-vasco-faz-contatos-por-alcaraz-ex-flamengo-mas-p",
    "titulo": "Vasco faz contatos por Alcaraz, ex-Flamengo, mas possível negócio tem empecilhos",
@@ -40,6 +50,16 @@
    "categoria": "mercado",
    "publicadoEm": "2026-12-09T19:23:00Z",
    "capturadoEm": "2026-12-09T19:45:21Z"
+  },
+  {
+   "id": "2026-12-09-fernando-penna-x-demetrius-ferracciu-o-duelo-de",
+   "titulo": "Fernando Penna x Demétrius Ferracciú: o duelo de estratégias por trás de Mogi Basquete x Flamengo",
+   "resumo": "",
+   "fonte": "Liga Nacional de Basquete",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMGplMG5BQUZrQV9XNy1FaUUwODRxT3RTSV9ES2R1NFI1c3Y5djVnaFBMVDFrWU5rc0hVaGJrM29QZUlYNWJwLU5rVEtWZUNWZ1NzaU5TM05uNDFKUTd1c0VFbVRSUERWWHE3OXN1Tk5hY2ttcWl6a1JMQ05HX09wUW5ULUZFZHdPZE10TEJJY252enYzNEVyc1BJUWVJUXlDZHZBUEVUZ3NBcm5RcGVWOHhQTllLWTJiakdGQWxGY09MSVU?oc=5",
+   "categoria": "outros",
+   "publicadoEm": "2026-12-09T19:06:00Z",
+   "capturadoEm": "2026-12-09T22:45:19Z"
   },
   {
    "id": "2026-12-09-torcida-do-flamengo-reage-a-vitoria-do-palmeiras",
@@ -5062,46 +5082,6 @@
    "categoria": "jogo",
    "publicadoEm": "2026-11-29T22:48:43Z",
    "capturadoEm": "2026-11-30T00:15:21Z"
-  },
-  {
-   "id": "2026-11-29-ex-flamengo-tenta-convencer-endrick-a-deixar-o-r",
-   "titulo": "Ex-Flamengo tenta convencer Endrick a deixar o Real Madrid",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTWNxR09yeGtOOTV2dzZacS1yekRjNlJoeWl3YllKbWswYlN0VnhiTjNWeE41eTlUcm9ZVlNxSUJEYXlhTmo3NnBOV3dnWTRMdFd6T2FWY2xYNjVfbThhNzRFV2wwdDBPRGs1alp3Wm01ZHRnSFo1Z3EzdmNwNUlBWllpcFB1WUxzT0N0aXQ5UElfNVhSLTNsaEw3dTZZbUZ0S0ZnNDFTMlZYR2FhNFBpSHN6QXZYd3l1UTU1N2czR01waUtZZFRvRHNzVFRyTzZlWXl1c05CLXlnNUdaeEVJ?oc=5",
-   "categoria": "jogo",
-   "publicadoEm": "2026-11-29T22:45:00Z",
-   "capturadoEm": "2026-11-29T23:15:18Z"
-  },
-  {
-   "id": "2026-11-29-jardim-esconde-o-jogo-sobre-futuro-e-reforca-org",
-   "titulo": "Jardim esconde o jogo sobre futuro e reforça orgulho de comandar o Flamengo",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNE91dHNZdmowdGw5M3lQdUR3VzFWa2Z2cHpsWXNBMTlUSjFuR0dNQVRvd1NVZS12V0Z0cklHSXNPQXJqTFpsWlE5a29BN3d6OGd6T09KZTRBdGlVSGwtOVdtT3hJQmJvNTdheExRbWlFdXdoYVgwanM0QzM2MjA2ODNZQ2RNekJNTDd0QXFDR2IyRk9jOS01NEl5R0JHTGlFRE1aVE0wYlQ3ZWRfZ3BfcU84MUJNa09nY193elllQ0p0RjBNZWRDSWZCQ0Z1RFBNZHJkYm1hSi1sdGdQSjRLUFR4YnNzc1FmTVIzdDhOd28zWjVhR1Rj?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-29T22:43:00Z",
-   "capturadoEm": "2026-11-29T23:15:18Z"
-  },
-  {
-   "id": "2026-11-29-leonardo-jardim-evita-revelar-futuro-no-flamengo",
-   "titulo": "Leonardo Jardim evita revelar futuro no Flamengo e destaca diálogo com a diretoria",
-   "resumo": "",
-   "fonte": "Gazeta Esportiva",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNmpQRGJFb3pnOFh1QkUySV9VTHlVVGNpV3Z0RUZaR05PbHhONkdUSUc1NHdqZ2VZZVR3U0VneHFRamdLUWxjR1M3cy02T3o1ZUM5MGJoZWZXbVNPQ1VpOTZod1VXcDdrME1XbUFKX3NSMkYxYzBwM0FXREU3ZFhDbnFVb0Y2Zm9iN0tXYmZCTnJYS1ctbUVYaVZlY3pXWWVMREg4a2dIdC1VV2xuNFVDUFlkSUM3bmd2LUdGTmQwUWhhSFJKbS1QVy04S1Znd9IB0wFBVV95cUxPZ2EwR2xTcFQ0VmpEcnkzRHphSWRiZkVSTmJVblZ0TTJ2SGNqY2l3X1RUT3lkYTVERUdrOGE1b21sOTdXbUFFa25WTFhWSEpuaEYyZ0lHWVB1WW55d0FhNXhJZ3A2bUpjaVVBUlVhcDRTU09UTUpRT1FndjdmdkYzRWFQRDZaVUFNZlBQbU10M2NWMDY1MjFLUGFraDlHRGdGN3c2c1g2R0hKWGIyUFdDWGhMLThhWG01MkdSMFl4XzFLTlk1Z0NkUFBDcHN0R2Q0TWpV?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-29T22:42:00Z",
-   "capturadoEm": "2026-11-29T23:00:29Z"
-  },
-  {
-   "id": "2026-11-29-joaquin-freitas-pede-mais-espaco-apos-estreia-co",
-   "titulo": "Joaquín Freitas pede mais espaço após estreia como titular no Flamengo",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVDBVQndUbWx6QjNXOEVONl9oREhrWEVPRFFZS25laFFuaHI2TGRENlZaaVVrQldmVjJ4cFRwQkZqUTZYU2lCLUNwMUhOcTlRVzNVY25rREMtZEpGVHlrZWl2aklDMVdiTk0wSEVIY0dPaW9DdGd2dkxCbkF5SmJWS3BUVDhDWTU0ci1CcDRtV1ZVSzBfbEhJQjVyWDVyWTREc1dSUDJsVVg0U2lZVjJ4VzFUUnlIYzcxLUpSWmpZb1g1cTdHcUNERXB6S182b2dQam9hSWI3WFBQblRDMkpybzdZbUltMkhOLTZxb2lOTW0?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-29T22:31:00Z",
-   "capturadoEm": "2026-11-29T22:45:24Z"
   }
  ]
 }
