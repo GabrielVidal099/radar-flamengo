@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-09T08:15:17Z",
+ "atualizadoEm": "2026-12-09T08:30:23Z",
  "noticias": [
   {
    "id": "2026-12-09-entenda-o-que-flamengo-vai-fazer-para-cortar-na",
@@ -40,6 +40,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-09T02:46:00Z",
    "capturadoEm": "2026-12-09T03:00:27Z"
+  },
+  {
+   "id": "2026-12-09-rioluz-inicia-a-restauracao-de-poste-monumental",
+   "titulo": "RioLuz inicia a restauração de poste monumental no Aterro do Flamengo",
+   "resumo": "",
+   "fonte": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkhfYTZxOGQySXhpZzVvemVITnV1Q1hQOThhcmNRYTZfQnQ0M3JXeFhkOHAxSjNsLTNQUnVCd0pYUXJFQ21YRE1NYzFRMUNKaVE5LXkxSV9TcFQtaXAtNldqZ2g0TkQ5YlU2X2lWcjI0VlhOeGMwZXNNOExkZ2RDclFRU1BDSnU2QjRmVlI2dVhJUm9TVGRRYy00NHVzWUxNb3ZzeFdFUUlpTEtOdlJEWUY1SG1hWVo3TFJTSFFZdnlXdw?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-09T02:09:27Z",
+   "capturadoEm": "2026-12-09T08:30:23Z"
   },
   {
    "id": "2026-12-09-minas-tem-apagao-em-bh-e-perde-para-flamengo-que",
@@ -5042,16 +5052,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-11-29T09:40:00Z",
    "capturadoEm": "2026-11-29T10:00:25Z"
-  },
-  {
-   "id": "2026-11-29-flamengo-enfrenta-o-coritiba-antes-do-jogo-da-fe",
-   "titulo": "Flamengo enfrenta o Coritiba antes do 'jogo da festa' no Maracanã",
-   "resumo": "",
-   "fonte": "UOL",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMjRlakFtY3lyNW1lVWszNlVCeF9PeWMxakdvUnBKN0VaNXpTdG43dFhjOXdvY1J1V0gwS2xPLU9ZLUUxVEEyMTF4RFA1VEZlNUpqNnVncDItMWlVZ3labWV1SnVMN2wwX1JmTnl1R2J2VzZKX2txLVZQb01PdFUzeTdQbHVENWt2ajhsTG5xRFRKdzdXZXo0Ykh0aE9fNUM4WW1sWnRUMXI4Z2NSSjdjaEFSeVRxSGs1blgyRVc5SWV4WDhNWWtnTFViNTlmems?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-11-29T08:30:00Z",
-   "capturadoEm": "2026-11-29T08:45:17Z"
   }
  ]
 }
