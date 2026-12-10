@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-10T04:30:22Z",
+ "atualizadoEm": "2026-12-10T04:45:18Z",
  "noticias": [
   {
    "id": "2026-12-10-veja-gols-de-carrascal-pelo-flamengo",
@@ -10,6 +10,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-10T02:16:32Z",
    "capturadoEm": "2026-12-10T02:30:22Z"
+  },
+  {
+   "id": "2026-12-10-sesc-rj-flamengo-invicto-vitoria-sobre-o-minas-a",
+   "titulo": "Sesc RJ Flamengo invicto: vitória sobre o Minas amplia liderança",
+   "resumo": "",
+   "fonte": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTM2TnVPWHNpTDEzRTV3SVBxMkk4bGJDRm9tMmhrUlM1RERpY1VpNjBfZEJFa2xQckprNEhmWUVUc1R6ekVQazBLdWhxTTZ6alJFVEJwbDNXNHBoZllrQlhnMnpqVXlpWUc1X0tiVFZNemVvVEFTMjlFY2VFOHRSTjg3NC13R2s?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-12-10T01:19:16Z",
+   "capturadoEm": "2026-12-10T04:45:18Z"
   },
   {
    "id": "2026-12-10-emerson-royal-do-flamengo-luta-boxe-com-seguidor",
@@ -5072,16 +5082,6 @@
    "categoria": "jogo",
    "publicadoEm": "2026-11-30T07:00:00Z",
    "capturadoEm": "2026-11-30T07:30:22Z"
-  },
-  {
-   "id": "2026-11-30-flamengo-vive-clima-de-despedida-com-leonardo-ja",
-   "titulo": "Flamengo vive clima de despedida com Leonardo Jardim e já mapeia opções no mercado",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDlTMXhEVWlhcno5N0NZSDctNjF4M0pwZHNwTGhZb19rcjZzeFd6ZGVWZThtZ0RLbTM4Q1UzNGxMaHZtTlc4WTk4NUJzNFhNTWo5NWNtUGRlMmVOSlNCVC1mY1czWVhrT2Y1SUI3azZFUERMMHotdjFmZVpMLUNQdl9Eb1VURGppM3I4dGFGV09qeFFKQmVJNnc4MFBsdEN6Y0gwNEhza0EySjYza21RbEpzNFdMNFJuOV92c0p2RTcxcTVvQmVlUWtrcFlKUTM4cWQ0SEVfS1Byd9IB6AFBVV95cUxPQU9FSEd1TExLeEtSbWdTckJsNERtNkdsZzRtTXVNZHpxNF9CU3FPVER0NHNpQzVuWC05M2lmRDVuaE5RMi04S1plenBiR1FMaGtNZlFGUEZ6NFNqNHk0Z1hwRWdFS3Ftak5YR1NaTHN6THNTVTRUeFFHeVFqRHE2MHJVMFJQaDRhN3ZIbTNvSHhyczZOejFHcGRjbmxhR2lsd1R5ZzQ2aDRLMm13eS03TzJNbjJWdkhQN2xHWmZmMDZMVi1ialBLSl92b1NkNmctM0UtZDdsN01DaE4xT0pwNGVLeU8ySHZG?oc=5",
-   "categoria": "mercado",
-   "publicadoEm": "2026-11-30T04:33:22Z",
-   "capturadoEm": "2026-11-30T04:45:17Z"
   }
  ]
 }
