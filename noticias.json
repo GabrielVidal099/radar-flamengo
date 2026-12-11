@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-11T16:00:25Z",
+ "atualizadoEm": "2026-12-11T16:15:22Z",
  "noticias": [
+  {
+   "id": "2026-12-11-flamengo-nao-pretende-investir-para-comprar-joga",
+   "titulo": "Flamengo não pretende investir para comprar jogadores em 2027",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU0w5UnI1VUZuMDF0OHFILUlmdkpCSGMtem5veVdTcFZpbDVxZzJNX0czR0w1cnkza0huUUV0SXU2UUYzRHdvTzlSSXRDazdTRWFDdTZVcUhrZlpDWWZQelhYZmMzVjk0bUIwci1BTFFVZHRPLUpvUm1hR0JER2ctTnlTaTc0eUVIVF9wVGtoNWJlMHRrSzRXeGxDVFVPOHh2alJxcHVIclh6WmV1S0NBc0pEcHM5Tlp1MTFYZEtvVGxrVUw5Vm1pYUxHRXZMZnpSU2J0N0IyUHZ4WUlTbm1kZlJLNlQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-11T15:53:00Z",
+   "capturadoEm": "2026-12-11T16:15:22Z"
+  },
   {
    "id": "2026-12-11-atacante-que-estava-no-flamengo-vai-deixar-o-clu",
    "titulo": "Atacante que estava no Flamengo vai deixar o clube",
@@ -5103,36 +5113,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-01T16:17:21Z",
    "capturadoEm": "2026-12-01T17:15:22Z"
-  },
-  {
-   "id": "2026-12-01-samuel-lino-mostra-bastidores-do-seu-celular-de",
-   "titulo": "Samuel Lino mostra bastidores do seu celular de título do Flamengo",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlA1WXA5Q3M1N1hnVkVzRm1ObkRYNTBqY0dURlAyM29UbjJsUmRHRkNvYk5pZEoyZXNFTFg2dzc2LWI1RHA1VnY2Y1p1SGhRa3dLWE1pVGVPTl9xTWh4YTU4V2tsQlcxRHJFM2IyOGtSMVJueW9sQkotVHBNQ1RUazJrMDEzZWkxY2xaVDBORnFmejIySWotUE12Y1VlMVYwV1pwZ09laTdLOWxQYVE2c2pGeFgyQldEWk5z0gG7AUFVX3lxTE1GUDVZcDlDczU3WGdWRXNGbU5uRFg1MGpjR1RGUDIzb1RuMmxSZEdGQ29iTmlkSjJlc0VMWDZ3NzYtYjVEcDVWdjZjWnVIaFFrd0tYTWlUZU9OX3FNaHhhNThXa2xCVzFEckUzYjI4a1IxUm55b2xCSi1UcE1DVFRrMmswMTNlaTFjbFpUME5GcWZ6MjJJai1QTXZjVWUxVjBXWnBnT2VpN0s5bFBhUTZzakZ4WDJCV0RaTnM?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-01T16:11:10Z",
-   "capturadoEm": "2026-12-01T18:15:21Z"
-  },
-  {
-   "id": "2026-12-01-ex-flamengo-e-corinthians-camacho-e-anunciado-em",
-   "titulo": "Ex-Flamengo e Corinthians, Camacho é anunciado em novo clube para a temporada de 2027",
-   "resumo": "",
-   "fonte": "NSC Total",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakxIUGwtZzUwdndjZDdQeW8yZ2tfV0pDWTBMbVZxQjBjMUxPMGZzd1d5eE9YQVJRR0dINDhzSGtoMUZHX1RBNG1yNXgwcm41ZzhTMEtCTzNYSE56M0VrVjd3bW5ZM041QUl6VGhWRW5odWtrR1Y4UWdndTh0OWVZeVY2TXJYQUNsOEw0emJqbEJZOHk3MVlKMWRfb0tPcnNEUnJ5Z29BT01WS3BMd1NOakNSX1BsOGVDSUFBQzRR?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-01T16:09:58Z",
-   "capturadoEm": "2026-12-01T16:30:23Z"
-  },
-  {
-   "id": "2026-12-01-ayrton-lucas-reforca-duvidas-sobre-jardim-no-fla",
-   "titulo": "Ayrton Lucas reforça dúvidas sobre Jardim no Flamengo: 'Não sabemos'",
-   "resumo": "",
-   "fonte": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOalRlQWxNVVZTMWFWQmRhS2Q5TzEzWHAzdTFiTkpHMUduVkwwN2tobWJYem9zSFhSVTNtUGN5N2pRaXNjWkVDSDZNOURpLWtYVXZBOHFKUWxnVkJhbmRxeFZNdXBaX1pVR0xyNjJQaHNzUjFpYkV0V1hvZ2M4UkR1M0RDNUdUUFdJMEVHbVo5ejJtcnNKN3l5ZE44R0pWaEFrTk02XzlLQ1pGaHg2ZmNnZkVPWTJDQUxkcHR5NDlzd3V5RHpI0gHKAUFVX3lxTE52akVrWlRRSjRaejluM3Q1SFZMZkk1NjE0S1FKQ2M0WlcyQ1oydEtYYmdGSG1TS0xKQ3ptZzhFRDloaGFZMXhFSzRUVmcyV0FLUElwMnhCMUxPcHo2V0V5dTJQekVFMFNSYjU3S1VYcmN4UVVFS1EzcjZYZWFFUWIzVkNtaW9BVDdaWXNyUHhXTUNqTFFMaE5qZk95QWppSnFVNV9lUHFfbE8tUzBaLW5ER2tJMHNSdWlYSjdxbl9WTktvbzh1ZjRKMmc?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-01T16:00:26Z",
-   "capturadoEm": "2026-12-01T16:15:20Z"
   }
  ]
 }
