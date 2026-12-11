@@ -1,6 +1,26 @@
 {
- "atualizadoEm": "2026-12-11T12:45:18Z",
+ "atualizadoEm": "2026-12-11T13:00:27Z",
  "noticias": [
+  {
+   "id": "2026-12-11-inspiracao-em-bielsa-e-estilo-ofensivo-conheca-j",
+   "titulo": "Inspiração em Bielsa e estilo ofensivo: conheça Joaquín Papa, alvo do Flamengo",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOb0VMdkZHUktzUThhWmdyZC1JOXgwNGxmSElRSFBxcXZzTHN2ZmY5YUJ0bzVFYnRxTXZDVXZaQXNwNzZPU1c3TDF5RFNBODRYVE1yM0FsSm44V1h3dDZrVHJRSk9ZS1RoQ0V0bGphRzZlVnB5UFB0MkgyMjdiTW5sNGM0c2M1eV8zYjQzZHIwRV9UbzFHdXVMWmo2cThleTh1cXhaRU5wRTV5RGZJUXBBVDdBVUdwb01TWW5TLW94RUJWbS1ZRjZoR252R0I5X3dSS3R5Q1ZSdWxGR183VE5vbUM0SFl6bWdmdWNoWFhMcmNUbFd5S2dWNQ?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-11T12:55:00Z",
+   "capturadoEm": "2026-12-11T13:00:27Z"
+  },
+  {
+   "id": "2026-12-11-flamengo-joaquin-papa-foi-auxiliar-de-tecnico-ca",
+   "titulo": "Flamengo: Joaquín Papa foi auxiliar de técnico campeão pelo Cruzeiro",
+   "resumo": "",
+   "fonte": "No Ataque",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa05YR3pXZ2dpWERBVFhrUHktR0dvMHhWeTZMZ2pfa0tZNUViVTNEX2Z0ZEc1UWd2eTlaNTlZWEN1UTBFUHZINkVqWFJtTkFxN2JhN0ZmLVFuNERELW1IRWkxUnRMOE9RSUJLLUZIcU9iaXkwQkxsUEZxOExiSThyMi1NbjBlbmFuQmV0a0drQUwxeWJPREFydFJwVF9SOWVjN0FuVEJnZWJ5TV9wd0xCWg?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-11T12:28:34Z",
+   "capturadoEm": "2026-12-11T13:00:27Z"
+  },
   {
    "id": "2026-12-11-jose-boto-conta-o-que-incomodava-leonardo-jardim",
    "titulo": "José Boto conta o que incomodava Leonardo Jardim nos bastidores do Flamengo",
@@ -20,6 +40,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-11T12:15:31Z",
    "capturadoEm": "2026-12-11T12:30:24Z"
+  },
+  {
+   "id": "2026-12-11-alexey-borges-celebra-retorno-as-quadras-e-comec",
+   "titulo": "Alexey Borges celebra retorno às quadras e começa a reencontrar seu espaço no Flamengo",
+   "resumo": "",
+   "fonte": "Liga Nacional de Basquete",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmlFeU9uN1JraDJhWmllQldqV1U5M3BjVk8tQ2QxN1cwMDlzY3A1X2tlc3dDM2NCREktSUplOWpQNlVGemcxRndOd2lQa2ZhUnRTZVpxWGJzSVZkTG1jTUpzUEgzR3hseXl5eVQ4WnRJbDJOXzhvbklXbEVfN3B4elBrSVFCUkZwUEpSczFCQVVQTU5qOXU5YVNQS2U2UkJZR3ZBbU5XTlVyNHI3NnJrbW5lRTBPQQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-11T11:13:00Z",
+   "capturadoEm": "2026-12-11T13:00:27Z"
   },
   {
    "id": "2026-12-11-boto-nega-pega-com-jogadores-no-flamengo-e-revel",
@@ -5122,16 +5152,6 @@
    "categoria": "jogo",
    "publicadoEm": "2026-12-01T13:05:02Z",
    "capturadoEm": "2026-12-01T14:00:30Z"
-  },
-  {
-   "id": "2026-12-01-samuel-lino-hoje-e-inegociavel-no-flamengo-podca",
-   "titulo": "Samuel Lino hoje é inegociável no Flamengo? Podcast ge Flamengo debate",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWM1U3hRR0VPYjIzU0hKdXRDaUM3LW9wUjVCVHJsTXdSVnhCTmU5Z0xRa0xwODMyVXFGZ3dsWGtTZ1JBbjlSd2RjNTZQOWVQaDMydjY0R19OdDZRWGRrYzU2aG9WMmdFRFBWS09Pb1ZOYzJmd0ROdllUWU9LamhGXy1FTTNUZGtzQl8tSjZLV1NMOFpnaFlBY2xicDM4ZTBaMGZYRTkxRjlUMXhibVNpSW85VFlCWllYWFBiSdIBywFBVV95cUxPV1o5aTlvY0ZhVE9fWFlkdl9xUU1DYUplY3RqZXlReEtibXd5M0o2MmFLM05JTlBUdDl0YXllMG9WYVZ3WXhOQ21vSE9qTm9qbG5nZHNXU0VOZmZTX3MxYjk4aXo2ak83b2pzWFgyTHFoakZDMUVva3Nnd08wTzlLa3VOUEhxV2YwSkduVDJ0YWxFOUg5cUtadFoxWm5ZU01Rdjg3c2xGTEJ4X1luZ05pRGdBYkFWMDd3NXByenlwSUZUT245THlPeS1hWQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-01T12:45:40Z",
-   "capturadoEm": "2026-12-01T14:30:23Z"
   }
  ]
 }
