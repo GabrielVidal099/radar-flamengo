@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-11T15:45:19Z",
+ "atualizadoEm": "2026-12-11T16:00:25Z",
  "noticias": [
+  {
+   "id": "2026-12-11-atacante-que-estava-no-flamengo-vai-deixar-o-clu",
+   "titulo": "Atacante que estava no Flamengo vai deixar o clube",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYUwzenp3N0RDNDdDN1p1VU1lQklxNTRYR0dlNXlnZ2lOLUFsRVVvR2dsanlLNXBnUDFfZEMzX1h3YzhuN3ZsUkk4V1M5blJWVVFCNE1IeWxOSUdzM1JURkxERjFORTZLZ3R1QXNlYTdBVVhwRGpSd3ZkRVRaQ21JSWVaRGswbXMzMl9VbmQ0ZnhHQ1NZZ0N1c3o2UjN0R2lQV09haXBwZUo2NVdtZFF5dHN1UWs4UnJzYWFFU0JDQlpldXhWeDRWMFJQT2hXLTFrMGhsTXZn?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-11T15:48:00Z",
+   "capturadoEm": "2026-12-11T16:00:25Z"
+  },
   {
    "id": "2026-12-11-fagner-comenta-rotulo-de-violento-e-diz-que-fama",
    "titulo": "Fagner comenta 'rótulo de violento' e diz que fama veio em lance contra o Flamengo",
@@ -10,6 +20,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-11T15:26:47Z",
    "capturadoEm": "2026-12-11T15:30:23Z"
+  },
+  {
+   "id": "2026-12-11-ayrton-lucas-descarta-status-de-idolo-mas-se-dec",
+   "titulo": "Ayrton Lucas descarta status de ídolo, mas se declara ao Flamengo: 'Realizei meu maior sonho'",
+   "resumo": "",
+   "fonte": "O Tempo",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcEFxRFJheFoyLVVGZ1JFeVdKTm42XzA1WVdVLVZReFpZZDRlLUNRLURQbC1RSHFJbDMtSzd1cDdtaFdadUViQWJkRjg1T2JXNFJxREdfTnNXTTRGWUsyZ0h2WW9iSjBjZG5QZGlPakZoTlZmRFd4dGJoQkZxUVRtQkVya3FfaGRZQ1VVbGVEMUFHaDJ6RnhiTWxRdmsyeGJLN2FlN2dSaF94Uk1UaVh0WC1SX3RoaGlUZmNiYlRUM3h2b0ZNMThvOFhNUmROTnZUQ01vWm5yOUNfT2RTSmo1ODVtZWtweU1BUzN5UGJGSHU?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-11T15:15:48Z",
+   "capturadoEm": "2026-12-11T16:00:25Z"
   },
   {
    "id": "2026-12-11-boca-juniors-consulta-situacao-de-gonzalo-plata",
@@ -5113,26 +5133,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-01T16:00:26Z",
    "capturadoEm": "2026-12-01T16:15:20Z"
-  },
-  {
-   "id": "2026-12-01-nome-questionado-pela-torcida-do-flamengo-pode-a",
-   "titulo": "Nome questionado pela torcida do Flamengo pode assinar com o Manchester United",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMUoxNlMwbnl5eXBuVGp6ZGFDV191Ynp3OURqUi1SSkNuOFF5R2VyaldZVUtRSUxsRTIxMF9NalFSSW5ZYjhmZksyNmo4Um82RjVvNmxYMGtsdTdpNFlUdlJvcVl0ci1wQ19uLUF1bldCcDN4OU9BTWVmeFlOQkNHWnB6QmI3cWlEWURMSmd4NktzQUVPMi1RU0Zpam9sZi1TUUszQmFtRC1CZjU2LU1FME03eXpJSXpxSmUtQndhbVNfY0xRQi00MzNXLTFSVVlSNzFLSkgwT0FzRlJnS2VfZkpwNUFKM09PRVM5Y0dJZ1YtNnVvWDZjN0hVQQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-01T15:56:00Z",
-   "capturadoEm": "2026-12-01T16:15:20Z"
-  },
-  {
-   "id": "2026-12-01-al-hilal-procura-gonzalo-plata-e-flamengo-esta-a",
-   "titulo": "Al-Hilal procura Gonzalo Plata e Flamengo está aberto a negociar",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNczJtdXZwbHRaNHlxbnFKWWxxRkR6SXRhUmQ2YXZQRmJYMXhXU1h0ZFJKaXlHVmdNYmhGNE0tT190UXpKYlFQTEtHUzhsR3NpQW9XZUlIWkRUWjdpbDdKaFpLWVZvQlBNS1RaRDczTVY0VTZwMVR6ZTExUkpIc2JHeW95U2VZeENLOUJ4QTBmT3pvMnR1Tm5mby1JREwtOVE1NVhUSnlDTkRZT0RNQi04c3lOTUU5Nl9hWlh4MTdNRHpWZFdheGtIRXpnV1V6aU01TWZCMFpaZ2IzWVZaVDkyTG9PN3plV0xz?oc=5",
-   "categoria": "mercado",
-   "publicadoEm": "2026-12-01T15:52:00Z",
-   "capturadoEm": "2026-12-01T16:00:37Z"
   }
  ]
 }
