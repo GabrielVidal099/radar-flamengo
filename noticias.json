@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-12T19:00:31Z",
+ "atualizadoEm": "2026-12-12T19:15:18Z",
  "noticias": [
+  {
+   "id": "2026-12-12-flamengo-no-es-rubro-negro-pode-jogar-no-kleber",
+   "titulo": "Flamengo no ES? Rubro-negro pode jogar no Kleber Andrade em 2027",
+   "resumo": "",
+   "fonte": "Sim Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkZEUlJfZzhYbEVfa1BFdUUtOUhqZEpxSlNhZHYtQmVydmpLU3R2b1JpeWV6MFY4ZjNmVWlBQUIyZmwySm1fSk1ueS1nNHF6UWtfLXVwQ1U2TW9wdHI2WjhnZDAzZDJpcHo2ZjczbFJ4SVBtcXloOTJJODFYclgwbWNxeW92Qk9KNFF1dlJac1M5czVfR0FfcjlIeFM4S2R5WXc?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-12T19:02:00Z",
+   "capturadoEm": "2026-12-12T19:15:18Z"
+  },
   {
    "id": "2026-12-12-o-impacto-milionario-do-flamengo-no-mercado-bras",
    "titulo": "O impacto milionário do Flamengo no mercado brasileiro de transferências desde 2019",
@@ -4813,36 +4823,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-02T19:15:26Z",
    "capturadoEm": "2026-12-02T20:00:32Z"
-  },
-  {
-   "id": "2026-12-02-doping-de-jorginho-perguntas-e-respostas-para-en",
-   "titulo": "Doping de Jorginho: perguntas e respostas para entender caso de volante do Flamengo, julgamento e possível punição",
-   "resumo": "",
-   "fonte": "ESPN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaDJJQURlVzZuVVpJWmpzRzlKd2s3X0Z5a1FfREM0RTE2Z2V6MlJfVFpPNjNsb0c4VHBISGNlOHZTYWlfa2wyQVJzdFU1ZVpqT2pzdGJCZXFfdnp2d0NWRlpGSWdnSGhObmlKSE1CNi0zMVJkTDBGMHlXWHpMWGNEblRsSDdZSk5uNE1OX1ZCSlh0TVFTXzVrY1UtUmwzc2NWRkRLZ2FXSjFKSmNuSmZ4V0UwU0JLOE1QcEx6aEpvenk4Q3VtRXlWZFVjSE5SaTEybTAxUDBZdEpIcHVEemJOag?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-02T19:12:34Z",
-   "capturadoEm": "2026-12-02T19:15:20Z"
-  },
-  {
-   "id": "2026-12-02-sao-paulo-cruzeiro-gremio-e-flamengo-se-despedem",
-   "titulo": "São Paulo, Cruzeiro, Grêmio e Flamengo se despedem de Palhinha; veja mensagens",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcnM2dld6RDlfMUhWczFaeUpUT2NnczdvUGN4TFdLbWVmTGEyTXktY0tOYlZ4MG9vNFBkMEVmZzB6OUgybDlSU21Pbkc4OWpnaTI2Y2tOa2hCYWhDQ3lVLVNUZUttVlBMWHp5eEpZb1hzVS1VZ1VJbWIxOEI1RlZKbmhLbC1aOE1CM1BydFdxdWl1aHN1WDdSY3JwZVhlWWQzYWw2SWZSbDROMkFRZUd6a194NndnR3V2cnFZcW5NbzlMaTdXb0dVWGlLbXNreFY5VWfSAeABQVVfeXFMTTVkMDNtLW95T0htSTJROWZuZ0Jqb1NrUFRySGZYVGhBZE8ybTBoSEw2Y1RUSlFaRmI2ZVVfYWh6UUhwTGNUZlBlZnMta3NubUdYc0tEM3MwQ0dCT3Q5ODRTNmU1R1dlOVhJVUdPNjZkUUpzbXBkVWtyM2dOamZmeWxMME5QWjNSUlBqekkyZkxDRVdYbExaNWM4eE5YYmdGVHY5RFZWRkdDVkhKOXE0UUJWN2dBdEtkXzZrVTFVclNHM1N6dDNOSVRCS2hQektWLV9nQ082UGQyV0RSOWpRZ2E?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-02T19:09:47Z",
-   "capturadoEm": "2026-12-02T23:00:29Z"
-  },
-  {
-   "id": "2026-12-02-rubro-negro-s-eighth-win-within-reach-as-pinheir",
-   "titulo": "Rubro-Negro's eighth win within reach as Pinheiros visit Tijuca",
-   "resumo": "",
-   "fonte": "www.flamengo.com.br",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdklCRzJKTFlNbWlHWlFYek53cGtPck5NLVFxN3Y5VVVkYlVCRUpILV91T1VjclZTYUg2UmlpTzVwbEdXRERSMGlQTFljSWRoMThtbWVBTl9HSDZfQkRCS1RCMThKRHVsck1LdThiWTZpVEVuUmhKTmZSeDdYLWNOcEZXRXlVS05yalRuUmgxSXpmN0M0WXdCUg?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-02T19:09:00Z",
-   "capturadoEm": "2026-12-02T19:30:27Z"
   }
  ]
 }
