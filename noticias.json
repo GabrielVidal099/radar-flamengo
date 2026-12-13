@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-13T14:00:27Z",
+ "atualizadoEm": "2026-12-13T14:15:17Z",
  "noticias": [
   {
    "id": "2026-12-13-flamengo-fecha-a-torneira-e-projeta-superavit-em",
@@ -10,6 +10,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-13T12:35:00Z",
    "capturadoEm": "2026-12-13T12:45:16Z"
+  },
+  {
+   "id": "2026-12-13-vem-todo-mundo-flamengo-muda-planejamento-e-conf",
+   "titulo": "Vem todo mundo! Flamengo muda planejamento e confirma titulares em Belém",
+   "resumo": "",
+   "fonte": "Diário do Pará",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTkwyNnc2TnNtLXRoOGFwd292U0FYajNIeUctWkFLeGMyQnhwa0hiSXQwU1h6c2JCYUZXLUJMeEpmTUdUYzI4Rkl6SW4zbkNsT0tHaWUxM24tcnZSSGpjVFlBajk0NzVwZnBrZ0FEVXZ1WFBtbzJ4ZHZYenVQOTNYYV9ZOHE3dmdlRTJvVEpJQnBZSUd3akZCR1hUWDRiQ0RhY3MwaEpWaFA?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-13T12:30:00Z",
+   "capturadoEm": "2026-12-13T14:15:17Z"
   },
   {
    "id": "2026-12-13-mauro-cezar-pereira-vitoria-do-mamelodi-escancar",
@@ -4643,16 +4653,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-03T14:15:45Z",
    "capturadoEm": "2026-12-03T14:30:30Z"
-  },
-  {
-   "id": "2026-12-03-arnaldo-ribeiro-nenhum-nomezinho-serve-para-ser",
-   "titulo": "Arnaldo Ribeiro: Nenhum 'nomezinho' serve para ser técnico do Flamengo",
-   "resumo": "",
-   "fonte": "UOL",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVWxwdDhPdXlTOW82alhlUUZCV3prYzBjTVA3UWJBX0pMV3lhcmFnVUlVNmd3M2I2NXUyQ1JUT1Z3OTlMWGlQcFNza1VUYXp0OEEyMVFQeFljREVGc3lyRkRYVHFnMW5xOVFJS0RIT2I1N3VGQ2dGSEdQWVd6RDhYQlpHakNrcXhZeDJUTXVrdU9lcnZOdWRTQXk0Qk83TzEwdTA0NXZEOVJ5N3JZeUxQNWtCOWVDdG8yTnFmWHowUzgtQ3p6c1dkRXJnWQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-03T14:00:55Z",
-   "capturadoEm": "2026-12-03T14:15:20Z"
   }
  ]
 }
