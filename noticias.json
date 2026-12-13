@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-13T02:15:27Z",
+ "atualizadoEm": "2026-12-13T02:30:23Z",
  "noticias": [
   {
    "id": "2026-12-12-flamengo-se-reapresenta-apos-empate-com-gremio",
@@ -4823,46 +4823,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-03T02:50:58Z",
    "capturadoEm": "2026-12-03T03:00:29Z"
-  },
-  {
-   "id": "2026-12-03-flamengo-termina-brasileirao-com-3-melhor-campan",
-   "titulo": "Flamengo termina Brasileirão com 3ª melhor campanha do formato na história",
-   "resumo": "",
-   "fonte": "Revista PLACAR",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOEd3UUNRQXpYel9ucGQtVTV2T3dwdkY2WTdiaHVyeEY4NUtLeENCWEhBMjQ5QllGbV9FRHVYTXhGZHpOazBJZGZXSE4yZm9YOXNtYl92QmJTRnpROFFrTEtSVlZaclBHX0lLbDg3dUc5cGlVSi1xY3QxNXpNQktiUXN3NkhYOEN3Y19VcVJONnNjalRqbGJrTUlPNUZkUURnTUg3STdHSklsWWZUUmc?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-03T02:29:48Z",
-   "capturadoEm": "2026-12-03T02:45:17Z"
-  },
-  {
-   "id": "2026-12-03-flamengo-festeja-decacampeonato-no-maracana-apos",
-   "titulo": "Flamengo festeja decacampeonato no Maracanã após 0 a 0 com o lanterna",
-   "resumo": "",
-   "fonte": "Extra online",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSm9qbVJoS3R3QkVzVnZRTzlGbDh0WEtKVUdSaEZ0ZzlMWkcwcnNCUjZhUWpoUUhvTHViYlJtT1puaEs2TTVIQ3dGaW5uZE1zbFoxQVN1VVpETVlXcVJGRHpxTmV6R2FfYkNnTTk5OV9IY1JBaXNjdll3dV9LN2VhQTBtRnpCaDgtUnh3cFhHSW9lSHlWZHVseVdBUjM0MGttUHN3OS13cUR6aVJmc2lnbUxrQmRfczg4dUg1S0UxcllsQURKWTAyaUJHM3XSAdsBQVVfeXFMTkc2SkJNQzJHSWluYUVkbTJCaEVoOE9wQ3VSUHQ1OU9JUUJRS185X1BkZ0wtRzBwTmJkSTRxYkZCQUFzU25zMldtdWdDNDM0UUx5S3hwWWh0NWxZTTRhQkp0dUJGajZkVXVxYm4wSWNfTWMwR1NpZDEyREpjV19rZjVSN0ZLUkpmdlp2aW94bnBsVGNlcWxPRnpJT2ZFMDVrMXJpZUs5eFM1QjR6RHJpMVkxOGNrTjYxa2hnQkFHa1pGUDh4UnpRZmhQaXJYNmJNZ2M2Y0NWZUtZR3V3?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-03T02:29:10Z",
-   "capturadoEm": "2026-12-03T02:45:17Z"
-  },
-  {
-   "id": "2026-12-03-sem-gols-flamengo-e-chapecoense-empatam",
-   "titulo": "Sem gols, Flamengo e Chapecoense empatam",
-   "resumo": "",
-   "fonte": "Jovem Pan",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTR2UEtadTVuOXczRmJBTjB4Zm8yM21aaW4wS3U1M01pY3VCcDZiM003eDE2MzFIb3FlWTRuMFJodk1zVFhPcnJPb2FEZFF1RWF6WUlRNk9jZmE3UFdmWHhSUGpTc25leEpyaWZiUzgzcGtydGJTSGZzU3VadjJYQWU5ZC1FOGpHd1RPazQ0ZFNObVBRTERn?oc=5",
-   "categoria": "jogo",
-   "publicadoEm": "2026-12-03T02:26:52Z",
-   "capturadoEm": "2026-12-03T02:30:23Z"
-  },
-  {
-   "id": "2026-12-03-selecao-da-libertadores-tem-quatro-nomes-de-flam",
-   "titulo": "Seleção da Libertadores tem quatro nomes de Flamengo e Fluminense",
-   "resumo": "",
-   "fonte": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcHpPdFBfWWZ3aElmU2lGUzg3REtkTE5QTUhzTzZRX2M0elFuRHZ0WC1WcnQxWFdqUGg3YWtONDVMdzNoUGM3OVA0X19qLUFKVEZjQi0wMEhMSXlYRzFzc25xNi1DTTZuZGJLRWx4b3E3b2RPLUZ4X1hNSUVYMjdqOUZGUlZtZWtsYmJLaFBtUGxKYlhlLWg4OVF2SlMtQnlVZUZpRGszQUNLMW9Rc1N6dEpLSjA0R1lf0gG-AUFVX3lxTE1GZXpMWWJKbmpBSGMwOXgwUThhbFZCbjk1MEFyMGhqVmZlOWNQT201QjFMVk1za2tZcVpSOFRmMm9QSlFqS3o0ZnJWekhocmRiVFhuaExEMm1jOC1wU3h2QW5hNTQ0Zlh2SGJsU0RwU1FNOHVCbEY2ZFNaSXk3VUNOS2xiNlhmRmw2X1FlQ0UwSW0tdTF2Zm4tU2tmeEw3eXNVVlhNX2Z6Q1Z3Z2VqMktOd0tZbm1UdXY0ekhqWVE?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-03T02:16:25Z",
-   "capturadoEm": "2026-12-03T02:30:23Z"
   }
  ]
 }
