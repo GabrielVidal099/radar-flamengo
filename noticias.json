@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-13T19:30:28Z",
+ "atualizadoEm": "2026-12-13T19:45:16Z",
  "noticias": [
   {
    "id": "2026-12-13-jose-boto-explica-modelo-de-gestao-adotado-no-fl",
@@ -40,6 +40,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-13T16:35:40Z",
    "capturadoEm": "2026-12-13T16:45:16Z"
+  },
+  {
+   "id": "2026-12-13-emerson-royal-aprova-chegada-de-joaquin-papa-no",
+   "titulo": "Emerson Royal aprova chegada de Joaquín Papa no Flamengo",
+   "resumo": "",
+   "fonte": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaMXZYRXlveGRqdzNuZml5RnAzbnl4eDREVzJiSElFMWdvYUlrVV9lcUtVUU1BbVZOVDEtajZqS0lTZkNwNXVfVXAxRXRUbUJ2eVZn?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-13T15:23:45Z",
+   "capturadoEm": "2026-12-13T19:45:16Z"
   },
   {
    "id": "2026-12-13-flamengo-quer-jogador-do-corinthians-jogador-do",
@@ -4473,16 +4483,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-03T20:47:14Z",
    "capturadoEm": "2026-12-03T21:00:28Z"
-  },
-  {
-   "id": "2026-12-03-flamengo-leo-pereira-e-sincero-ao-falar-sobre-o",
-   "titulo": "Flamengo: Léo Pereira é sincero ao falar sobre o seu futuro",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSV8zQzFxVFR0WmZhRzNMaGEzRlNTQTJwNWkwVWFPSkpkeGk0SUtHUTdMXzAydWlDQ2NnMzY1VjlKYVRTYTNPZW5KY1h5RWpLSVdOWEJ0Mi1ldWdVWlcwbTdIVGpSazlnSDVFNjBhRmM5bWtKLUkzQ3lyd0JvTEotZFdJTGdNM2UzT0RYM2t4Qkt6b2dIRDZIV21LTGdmdnNacHFHUFhBcUVORXYtUkNGR3g0ZVZ4Y2dFT0F0ZTYzQW8xeERHQmdlY1dPb1MwQk9kSVBLZll3b1MzNjdjTzZKNA?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-03T19:41:00Z",
-   "capturadoEm": "2026-12-03T20:00:29Z"
   }
  ]
 }
