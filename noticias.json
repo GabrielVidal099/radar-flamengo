@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-13T13:45:16Z",
+ "atualizadoEm": "2026-12-13T14:00:27Z",
  "noticias": [
   {
    "id": "2026-12-13-flamengo-fecha-a-torneira-e-projeta-superavit-em",
@@ -121,6 +121,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-13T02:59:25Z",
    "capturadoEm": "2026-12-13T03:00:29Z"
+  },
+  {
+   "id": "2026-12-13-flamengo-e-atletico-mg-elogio-de-landim-a-luiz-c",
+   "titulo": "Flamengo e Atlético-MG: elogio de Landim a Luiz Carlos Azevedo repercute",
+   "resumo": "",
+   "fonte": "brasileirao.com.br",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GVTlkUUV3Mkxoa1lOUzJoMFctaG1kb0dZRTJoLUF1Nmg1RGhVZjFkcXRnTzNFY0hSakFFQUhVNGdvdlJyY2NWNUZRX0VZcFhlSnlOTlNzai16dmZIQlJZM3ZQZml1MjRVdjRmVkNnUklLbUpxYU96T0xIZTJNSG8?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-13T01:39:25Z",
+   "capturadoEm": "2026-12-13T14:00:27Z"
   },
   {
    "id": "2026-12-12-flamengo-se-reapresenta-apos-empate-com-gremio",
@@ -4643,16 +4653,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-03T14:00:55Z",
    "capturadoEm": "2026-12-03T14:15:20Z"
-  },
-  {
-   "id": "2026-12-03-luiz-araujo-e-direto-sobre-futuro-no-flamengo-se",
-   "titulo": "Luiz Araújo é direto sobre futuro no Flamengo: 'Se não me quiser, eu saio'",
-   "resumo": "",
-   "fonte": "LANCE!",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVEFCVnVFZ2h3eGY1R25WWDR5T0RYTUEwT0ZrdktDQVV3SXlFRzZralFJcVp3T2dVNFh4NzB3V0dqeEI5MERvRTJaV0NEVlFBZHJLaTcwM1VFeXZDUElIT3hpaHlyVV94TVVfZ01FbjBkSnpDNDdxY2k1Q2RTUlJQc0FnZlA2U2lIcHRBSTRsRFVlWnA3MTFnLVNiNEQ0ZFY0UHNXQ3gyWmllSl94Sm00OTRn?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-03T14:00:00Z",
-   "capturadoEm": "2026-12-03T14:30:30Z"
   }
  ]
 }
