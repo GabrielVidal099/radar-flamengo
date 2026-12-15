@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-15T07:15:16Z",
+ "atualizadoEm": "2026-12-15T07:30:23Z",
  "noticias": [
   {
    "id": "2026-12-15-fabio-santos-avalia-chegada-de-papa-ao-flamengo",
@@ -40,6 +40,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-15T02:12:00Z",
    "capturadoEm": "2026-12-15T02:30:23Z"
+  },
+  {
+   "id": "2026-12-15-elenco-flamengo",
+   "titulo": "Elenco - Flamengo",
+   "resumo": "",
+   "fonte": "ESPN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRkoweWE0ZjNpYUZKdjF0a2E0X1k3d0FXQTYxVGJjTGJNbUJEVFhDVEd2R3JrZU5zNUVNeUdHU0dhSjVEVUZqZ0hBa3g0aGo2UU9wVU1ZUjdWRG5GcXFfZG5ySm9ReHl5ck15SzF2ajhvbGRYYTZvdWNCM19wcm5sSkJNakdEUQ?oc=5",
+   "categoria": "elenco",
+   "publicadoEm": "2026-12-15T01:42:03Z",
+   "capturadoEm": "2026-12-15T07:30:23Z"
   },
   {
    "id": "2026-12-15-bap-exalta-barroca-no-flamengo-profissional-de-f",
