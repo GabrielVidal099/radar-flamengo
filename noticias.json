@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-15T11:00:29Z",
+ "atualizadoEm": "2026-12-15T11:15:20Z",
  "noticias": [
   {
    "id": "2026-12-15-zagueiro-do-flamengo-danilo-influencia-mudancas",
@@ -70,6 +70,16 @@
    "categoria": "mercado",
    "publicadoEm": "2026-12-15T08:30:00Z",
    "capturadoEm": "2026-12-15T08:45:18Z"
+  },
+  {
+   "id": "2026-12-15-flamengo-elenco-year",
+   "titulo": "Flamengo - Elenco %{year}",
+   "resumo": "",
+   "fonte": "ESPN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNalk4LUlYdkJ0S09nbDJyMEprOG1Ob3N5V0xxdkpzWEhxeDFhVk5vZHFVYzFUVmJEd21uLUE0azlWcmZtRFVfQ3ZGOTRJMXY3M241OWpxSG1nLWVVM0JpTUdEc2Z4YmJyQ2Y1Nmp1d0Y3ME05ejhtZTFYWUlZLTl1OXN6VDVVeExqeEtUQ2VyMFdGOFl0S1E?oc=5",
+   "categoria": "elenco",
+   "publicadoEm": "2026-12-15T06:25:20Z",
+   "capturadoEm": "2026-12-15T11:15:20Z"
   },
   {
    "id": "2026-12-15-fabio-santos-avalia-chegada-de-papa-ao-flamengo",
