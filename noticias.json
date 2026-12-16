@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-16T14:15:18Z",
+ "atualizadoEm": "2026-12-16T14:30:30Z",
  "noticias": [
+  {
+   "id": "2026-12-16-campanha-de-natal-do-flamengo-beneficia-188-cria",
+   "titulo": "Campanha de Natal do Flamengo beneficia 188 crianças do Instituto DARA",
+   "resumo": "",
+   "fonte": "Flamengo (site oficial)",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZmdUblg5VUFTU0VfSXhfQnJJLXoyRmxUYmFjZlpMeDRwX3YzcGYwSW5DUGExTVRiNW1DM1ZnVVhKYW1BR1ZZVzJLRGZIYWxjNm83ZEJTYllIMUlJcURycE03X3RSLTRYMHZqOGNZbkd1aWFrR2huLUMzMzBZWHpSSXVEN3I1WXVZdVVYN2VPbTEyMGRfSmtoWkpSWjN4dmFpYXZHYk8wYi1HcmlxbGM5aDByNTNPSnpMblNKOWlB?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-16T14:12:00Z",
+   "capturadoEm": "2026-12-16T14:30:30Z"
+  },
   {
    "id": "2026-12-16-flamengo-adere-ao-movimento-violencia-sexual-zer",
    "titulo": "Flamengo adere ao Movimento Violência Sexual Zero e amplia mobilização pela proteção de crianças e adolescentes",
@@ -141,6 +151,16 @@
    "categoria": "jogo",
    "publicadoEm": "2026-12-16T08:38:20Z",
    "capturadoEm": "2026-12-16T11:45:17Z"
+  },
+  {
+   "id": "2026-12-16-flamengo-faz-ultimo-treino-antes-da-viagem-para",
+   "titulo": "Flamengo faz último treino antes da viagem para a Copa Flórida",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXZOeFdYZXhEOHd6bVVnWnc4UExwcWhmTjNFMkVNanV2Q25RSXhaend0OGQ1T2xzWkh6b1BKVTl0dUI0aFZHS2ZyeHFNRHE3d21xM1F4VTRzZ1BUSmc2ZjMxd1F4NUFaTnhOOFd5d1V6d3NCUlZtakVoek5JWTNsYndtck1BQ0dDeVB2b3NkTUVhYkNFYkNfdlVvb3dyVVpnV2YzUHF5cmHSAagBQVVfeXFMTnl2TnhXWGV4RDh3em1VZ1p3OFBMcHFoZk4zRTJFTWp1dkNuUUl4Wnp3dDhkNU9sc1pIem9QSlU5dHVCNGhWR0tmcnhxTURxN3dtcTNReFU0c2dQVEpnNmYzMXdReDVBWk54TjhXeXdVendzQlJWbWpFaHpOSVkzbGJ3bXJNQUNHQ3lQdm9zZE1FYWJDRWJDX3ZVb293clVaZ1dmM1BxeXJh?oc=5",
+   "categoria": "elenco",
+   "publicadoEm": "2026-12-16T08:36:05Z",
+   "capturadoEm": "2026-12-16T14:30:30Z"
   },
   {
    "id": "2026-12-16-diretoria-do-flamengo-nao-ha-pressa-em-contratar",
@@ -4894,26 +4914,6 @@
    "categoria": "jogo",
    "publicadoEm": "2026-12-06T15:17:27Z",
    "capturadoEm": "2026-12-06T18:45:18Z"
-  },
-  {
-   "id": "2026-12-06-gabigol-fala-em-voltar-ao-cruzeiro-e-cita-futuro",
-   "titulo": "Gabigol fala em voltar ao Cruzeiro e cita futuro no Flamengo",
-   "resumo": "",
-   "fonte": "TV Sim Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeVYzTUwyZjBlMEo4UGdHMmxZTDZTb0JhaU9HOWZodGF3dVhXZG95Q21LQURYaUQ5QzlzRG80aFcxbXNWYTl4Tm9BN0hTc2NsSW5WSjNLUHR0Tk5RMWNXWkFiMzEwSkhaSWNDSHFORzZQTjFjWjNpdm8tYWszeF9rdy1QOUJUQ2xYS0JyZndRMDhiWUZLRm0xR1lKUEZBazVNUXhoNnQxdFFrdw?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-06T14:19:45Z",
-   "capturadoEm": "2026-12-06T14:45:19Z"
-  },
-  {
-   "id": "2026-12-06-paulo-bento-elogia-e-analisa-sucesso-de-jorge-je",
-   "titulo": "Paulo Bento elogia e analisa sucesso de Jorge Jesus no Flamengo",
-   "resumo": "",
-   "fonte": "Gazeta Esportiva",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYlRfWlFSWGVENGM5dnRndm1pRE83QlZJMVczN09yZERSSDgtODU3Ni1uT0hYM041dnZlV2hHN05aSzFtRWhmRWI3aUcyb3otRW83dEJfSkZMYlZ3RHNiMVpRYTc1S3FWcEJSd3NDTEMyRGRwVnQ5X0l5UXRYYkJDU1hkSF9lbThubWtiT3hzUUJNLW5rMkZrUC1UY1dlSHQ1akZUQ2F0Zm5JN1HSAasBQVVfeXFMTmJUX1pRUlhlRDRjOXZ0Z3ZtaURPN0JWSTFXMzdPcmREUkg4LTg1NzYtbk9IWDNONXZ2ZVdoRzdOWksxbUVoZkViN2lHMm96LUVvN3RCX0pGTGJWd0RzYjFaUWE3NUtxVnBCUndzQ0xDMkRkcFZ0OV9JeVF0WGJCQ1NYZEhfZW04bm1rYk94c1FCTS1uazJGa1AtVGNXZUh0NWpGVENhdGZuSTdR?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-06T14:17:56Z",
-   "capturadoEm": "2026-12-06T19:15:24Z"
   }
  ]
 }
