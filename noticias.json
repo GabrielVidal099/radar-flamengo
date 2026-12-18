@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-18T08:15:23Z",
+ "atualizadoEm": "2026-12-18T08:30:52Z",
  "noticias": [
   {
    "id": "2026-12-18-campeoes-juntos-na-base-do-flamengo-thiago-ennes",
@@ -370,6 +370,16 @@
    "categoria": "jogo",
    "publicadoEm": "2026-12-17T13:19:25Z",
    "capturadoEm": "2026-12-17T16:15:31Z"
+  },
+  {
+   "id": "2026-12-17-nbb-caixa-2026-27-flamengo-88-x-70-paulistano-li",
+   "titulo": "NBB CAIXA 2026/27 | Flamengo 88 x 70 Paulistano – Liga Nacional de Basquete",
+   "resumo": "",
+   "fonte": "Liga Nacional de Basquete",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SSVdCQlZyZVJSOG5peloyVEhjNzl6QmdNREVfZVBvY1VYaEdZaGhpX3NSUXJsSDhqZm5LRHFZcmhHSmVqenY1d0V6cmFqQjRQQWI0QUxvamVWYm1rVGM1MTNHa3gwbGFveVFKc0FqR0JYYjlwUXhPWUJjQkNjajA?oc=5",
+   "categoria": "outros",
+   "publicadoEm": "2026-12-17T12:49:00Z",
+   "capturadoEm": "2026-12-18T08:30:52Z"
   },
   {
    "id": "2026-12-17-vondrousova-e-o-exemplo-do-que-pode-viver-jorgin",
@@ -5014,16 +5024,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-08T10:15:31Z",
    "capturadoEm": "2026-12-08T16:15:19Z"
-  },
-  {
-   "id": "2026-12-08-orcamento-acirra-briga-politica-e-opoe-bap-e-lan",
-   "titulo": "Orçamento acirra briga política e opõe Bap e Landim em reunião no Flamengo",
-   "resumo": "",
-   "fonte": "UOL",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT015S0pLbXNfRnpWUWM5R1VYY0hUNldWemxheXNkajY1U08yeUd5YnNYY1Q5V0V3UWNFMmRsbmlEZXIxSmlzaDl5MnZ5X3FSblZSM0pBdHpPbkVYTkZERzFnc0ZhYkwxbnNtdTRUdHZsWW0xSE1BbEtMSllBcmhERzJLQW91ODZiYVpsSlN4V3R2cy11d0g5Qm5rNFFlOXc1SjlkNWJqeHBOQm4wX2JFbkVReEFSSDdCa2JDS0REQ0ZBa09iLVdjS2FsdEM0WDFmYnY3WQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-08T08:30:00Z",
-   "capturadoEm": "2026-12-08T08:45:19Z"
   }
  ]
 }
