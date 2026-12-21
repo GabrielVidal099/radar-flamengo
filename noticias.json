@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-21T00:30:31Z",
+ "atualizadoEm": "2026-12-21T00:45:40Z",
  "noticias": [
   {
    "id": "2026-12-21-luiz-henrique-admite-interesse-do-flamengo-e-exp",
@@ -80,6 +80,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-20T18:10:00Z",
    "capturadoEm": "2026-12-20T18:45:22Z"
+  },
+  {
+   "id": "2026-12-20-flamengo-vence-benfica-nos-penaltis-e-e-bicampea",
+   "titulo": "Flamengo vence Benfica nos pênaltis e é bicampeão de torneio de base no Japão",
+   "resumo": "",
+   "fonte": "O Fluminense",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdkdDbTF3N3ZJT0labzJJZmF0RHJGN0ZTNVc4OHFBR29ZUkI2UWY0Y1dJZUVrelBsYjNkNUh1aFhyakw0QUlUaDgyZER6ZnBHWk9qWlpacGU0dE1vMGhaSUNEUUxVUUlDV2xZaGhPZGFTaHJXeWc0aVZjRlhLZVE0NFJqOXJtaGxrdHJGX19CY1c?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-12-20T18:06:00Z",
+   "capturadoEm": "2026-12-21T00:45:40Z"
   },
   {
    "id": "2026-12-20-gabriel-rodrigues-jovem-de-gurupi-participa-de-a",
@@ -4694,16 +4704,6 @@
    "categoria": "outros",
    "publicadoEm": "2026-12-11T01:14:06Z",
    "capturadoEm": "2026-12-11T01:30:23Z"
-  },
-  {
-   "id": "2026-12-11-flamengo-nao-deve-facilitar-saida-de-carrascal-a",
-   "titulo": "Flamengo não deve facilitar saída de Carrascal após fala de agente",
-   "resumo": "",
-   "fonte": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ19KMXBBaEFuZzkyU3VhWi0xMzgzLVF1RGdtd3cxUlgwM0NkMVFnSE91cGFPZTFIS0dlWnE4ckYxRkFyTkNUSG91Q3hXcnlfZUEtLXpDdTJSNEJXLWN3U3hmam1SNUdUY3EySTZZbUhEVzVoRFdSajVWSnNqSTNPZUlFbmVjNjM0Q21FeTlzeUVDcjdpbnY5UFBzcjFXal9UdjBtdzN4aWxOY3ZyR3lTa0VmMGkySmlkOTAzb0NHOFJJczVDQ0HSAcsBQVVfeXFMTk11NVJqczZkTkVMUWtyZ1hZcDNHZ1pLb2hueXlQOFlwcHBuT3JobktKMU1ibHdYaFNzdnc1ZDJMMUJwUlRVMUpiWmQ3eldkTXNyUzVXRXA4TWlVZ1c4WjFoWDhaRUo3U19TdVhpajBBb3k1dGRYVENPMWg0U0h0R3JYN3pJTU5tQWY4NzVNbERTdmQ3anFpZnU2d0doMGkxQXd6ZGRhTXVWeGtiOHUtSmsxLTlqVTlhUnNLUlBubzRUX3JDTExndmVuS1E?oc=5",
-   "categoria": "mercado",
-   "publicadoEm": "2026-12-11T00:38:18Z",
-   "capturadoEm": "2026-12-11T01:15:25Z"
   }
  ]
 }
