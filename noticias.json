@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-21T17:15:23Z",
+ "atualizadoEm": "2026-12-21T17:30:27Z",
  "noticias": [
+  {
+   "id": "2026-12-21-flamengo-pode-ter-que-aumentar-proposta-para-gar",
+   "titulo": "Flamengo pode ter que aumentar proposta para garantir seu primeiro reforço",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPektSTjJVMGNMV00yZmpBdGtLenE5YWRSOGZya2hWR3p4Z2tOUHhBZVF4Y0JvWjBSaGRVM3V5bng4Zi1lSkZ3WFpfT2lDRlNJVGJBS2VpeFNMSkx3QnMzbURjZTRqdzJyQ2F6bkNtektHMHBnSjlBWmVqMXhtZDA2bWFPN2M5dFJHRmNrUUJldkpueGJyTHFTTUZGN2F5UHRxZ25Ca1JNcEJBUmJLUV96UEhIMHZUTl9vcFJ2YnI3dnFDMGhiWXBtNjBKQWV2eG9CYUItN1V5MWRpZEJhOHVScGV4Q3JPYVJUc0pWVVZBbTRwdWgzT0E?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-21T17:16:00Z",
+   "capturadoEm": "2026-12-21T17:30:27Z"
+  },
   {
    "id": "2026-12-21-flamengo-pode-passar-mais-tempo-fora-do-rio-de-j",
    "titulo": "Flamengo pode passar mais tempo fora do Rio de Janeiro do que o previsto",
@@ -4742,26 +4752,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-11T17:48:29Z",
    "capturadoEm": "2026-12-11T19:30:22Z"
-  },
-  {
-   "id": "2026-12-11-flamengo-pi-contrata-lateral-direito-alessandro",
-   "titulo": "Flamengo-PI contrata lateral-direito Alessandro Maranhão, ex-Mossoró, para o Piauiense 2027",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVmJQLWdkdXJrZ1JwRUpHeHNhVUxzckZoWHl4Y0pacFBsZjBaWmpDUkVRNklvY3ItNmphUENPclNuZk1Rb2stWlF1WGVtSVhGTHpxRkZ0bEhfMU5vcGhrQWVvUTJlZk1TYVNHYW5oU1NRMHVmb3R6UEpXWlk4N0duTEo2WlpXZmFMSGkwM2NhQS0zbGlfNGVuc0lvWTRNeThLajFSMHhYNERjQ0NYTWFnMnNkZWU5V1R4VUNKWlpwLWlOODFrTE5zOXBPZDNrTW15aWZRQmRNOTRrNU5Sc2VR0gHuAUFVX3lxTE0tUFc3YTRnVVhWbjZ5MHlPZThFSXFhVjdjQ3pqcl91V2NaMmtyNVJ5cEFFczBvS0lPWDA4LURNZlM2cWJRc0xTNlJkVThJa2YxRElnbHJZOV8yRDUwa1pTdGJPb2ducUttdW1NUHVEREpPc256Ui1GWGtRTHVneEJZTU1QSFRSVXh1WjgxeHJheUJ3Y2pPZW10TlEwRGFSdzc5X0NfN2tFT1hjSWNQTTRLVkVfcENNa1NtVjV6ODViZHU3Q1ZBcXhIN2NwVk5BM2ExU3hfOUVfNUxwQlJoQUE3bHh2bHA2TkJYdVJXT3c?oc=5",
-   "categoria": "mercado",
-   "publicadoEm": "2026-12-11T17:24:39Z",
-   "capturadoEm": "2026-12-11T17:45:18Z"
-  },
-  {
-   "id": "2026-12-11-ex-jogadores-de-cruzeiro-e-flamengo-fazem-jogo-b",
-   "titulo": "Ex-jogadores de Cruzeiro e Flamengo fazem jogo beneficente em Montes Claros",
-   "resumo": "",
-   "fonte": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMXluNDc3ajFtQ2huRi1DZ3dxVTkwS1FRV2FwdC13UzFwejROTlpkUG82VzlXQTNHTlR3NFY0emVRZm1fdDFQeUlIR3p4eTdvOFY1c2xOYnZXUmR5SXlENHczc1d3MVdrVjB4MDRRUEMtSjhrUVAyRlB6TlZWUm1KdTN2WmlkYmk2dnhTOGh5Mm5pTUNhUUxOMGE3VWI0aGN6dmJzZUhGVTJYc3dfeDhscGZYZDFTck5uMS0teHZENEx1TnR5ek5LV19kUm8wTjhaTmx3UnRHem9jWWFIUjRGbHJR0gHwAUFVX3lxTE1pWTB5UHd2VDd4RU5jaHo3RTFkWnhNdDRFNmdiNzVFVVkxU05od3JhS05DbGo5X3ZCMDFBdGhGVFJLTE5wSV9JTmNyZU8wWndzYU9zWUlSUm1qRkxveWRCQ3JaaGV3NlYxVTBTYlJXcU5BeXd5NlBNRHNxZk9MRkxmU2c0aDBmblhyeFRJWlA5WU9IcXBVVWNtME1DLW9iQjdLR0tRYzNha0d5RHdIQ0NvazJiSXNocUtjN2JvcEZFN3lzQVRiWHNxX0U0LWtkc0haMi1JUHVBWi1qMHdQVk42c0p0V3g2bHRjSjhONGlYVQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-11T17:20:09Z",
-   "capturadoEm": "2026-12-11T18:15:19Z"
   }
  ]
 }
