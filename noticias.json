@@ -1,6 +1,36 @@
 {
- "atualizadoEm": "2026-12-24T15:00:33Z",
+ "atualizadoEm": "2026-12-24T15:15:24Z",
  "noticias": [
+  {
+   "id": "2026-12-24-andre-balada-relembra-a-ligacao-que-trocou-o-fla",
+   "titulo": "André Balada relembra a ligação que trocou o Flamengo pelo Atlético-MG em 2011",
+   "resumo": "",
+   "fonte": "brasileirao.com.br",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sNWY4a19PVjFTdk5tNlk3TFk3ZTRjeWQ3YlRtMjJZckxpMVM3SU54dlVWamU1OFR0eXRnMWVKTzZHOG0zVWswbHRnX0JGX2VCRUFEMGxEa3RUNkw3VVlrandEUzByZWNpbTVQZ0ZnTjVlZw?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-24T15:05:59Z",
+   "capturadoEm": "2026-12-24T15:15:24Z"
+  },
+  {
+   "id": "2026-12-24-cobranca-abusiva-torcedores-criticam-valores-de",
+   "titulo": "‘Cobrança abusiva’: torcedores criticam valores de ingressos para jogo do Flamengo em Manaus",
+   "resumo": "",
+   "fonte": "Portal - Rios de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeEdHLVNJSERlcEVKU1hNWTVfelFhSTN6dnJNSFVTWnVOVUJaTnM5TzhwZjR3eTlBNWRaRm5wRVljWmdUQjE0Vnp4dVNGRFl2Zk9UN3ZsWmxmYVd6Y2VuTzh6aHBqZUVHOU1qYV9mUkJ4X1lLak0xSm9mTzRKc2tzaVBZRmwzRlU3SnB4MTFpOFFaTGJGbWdnb3N2VzNiRHhxRmxqRWdNd2o2VVFUeWhsT0JRaUdRcERoRVVUVk5DVlpfRDc1Zm9v?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-12-24T14:58:45Z",
+   "capturadoEm": "2026-12-24T15:15:24Z"
+  },
+  {
+   "id": "2026-12-24-lucas-paqueta-volta-ao-flamengo-e-bate-o-recorde",
+   "titulo": "Lucas Paquetá volta ao Flamengo e bate o recorde de Samuel Lino com uma contratação que passa de R$ 316 milhões",
+   "resumo": "",
+   "fonte": "www.brasileirao.com.br",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ucU5jLVZFRFN5VS1weEw1cUE5NUVraFZUMTF6ZGhmV2RudUMwUVp4N3JDUlhlUDFOVXBMUXVuaHR5bno3QUtlelBRSU1JNWUwUk1CSXkxZktPb0QwU19vN2p6YXJNTUs5SUtnaUNlWURybktlbGhIM3NESWE?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-24T14:56:01Z",
+   "capturadoEm": "2026-12-24T15:15:24Z"
+  },
   {
    "id": "2026-12-24-com-dois-jogos-em-28h-flamengo-define-estrategia",
    "titulo": "Com dois jogos em 28h, Flamengo define estratégia para Supercopa e Carioca",
@@ -10,6 +40,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-24T14:49:00Z",
    "capturadoEm": "2026-12-24T15:00:33Z"
+  },
+  {
+   "id": "2026-12-24-filipe-luis-incomodou-sampaoli-ao-orientar-coleg",
+   "titulo": "Filipe Luís incomodou Sampaoli ao orientar colegas no Flamengo, diz Landim",
+   "resumo": "",
+   "fonte": "www.brasileirao.com.br",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lSVZjaWJfVGF4RnNOdkZrZ2xYN2VLVFRjZnN3cFhpOVhDTEh0bEw0RWpLMlh3R2ZTMWhKU2FRWUE2bzR5U1NHTTVyMDNBY0pUdVg3TmJGTEU0VF91c1ZGemVrMkJkbzNlVnFNSk8taEN3b0ROUWc?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-24T14:48:02Z",
+   "capturadoEm": "2026-12-24T15:15:24Z"
   },
   {
    "id": "2026-12-24-river-plate-sonda-gonzalo-plata-do-flamengo-para",
@@ -30,6 +70,16 @@
    "categoria": "jogo",
    "publicadoEm": "2026-12-24T14:18:12Z",
    "capturadoEm": "2026-12-24T14:45:23Z"
+  },
+  {
+   "id": "2026-12-24-de-la-cruz-completa-tres-anos-no-flamengo-com-oi",
+   "titulo": "De La Cruz completa três anos no Flamengo com oito títulos",
+   "resumo": "",
+   "fonte": "O Fluminense",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjU3THZ3bWpzNzZOUFBHSkc3QkRlVDk2TkRST3hjZ2c0OHY4bFBwdGgzbmE3dXdWd2lxbEhrRWxMNXY4eGRlWXlhLS13TWI5TU5JU0U4ZnpaZHhpOFlhX1RLeDNLWDdGek5oWExRWWhPbXFMTWNRR19uZEppMmxaLW81cHNPVDA?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-24T14:16:00Z",
+   "capturadoEm": "2026-12-24T15:15:24Z"
   },
   {
    "id": "2026-12-24-chapeu-do-atletico-no-flamengo-por-multicampeao",
@@ -4912,16 +4962,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-14T15:23:00Z",
    "capturadoEm": "2026-12-14T15:30:33Z"
-  },
-  {
-   "id": "2026-12-14-jose-boto-revela-que-ja-tentou-levar-titular-do",
-   "titulo": "José Boto revela que já tentou levar titular do Flamengo para a Europa",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmVsY3ZsMDZLR1M0Q1ZvRkg5dTVWSmUxRlFUdnJ2c0g2Y3JES2U2Z1lBTDlqc25SaktXSHUxNnZWLWRValhQc1V0dVBndmVTYldTbHgzcDVVUG93VVFZWEJpMUQxcU1TN0xFVG5pUy04ZWh6eVI4ZjJTRllNcEY2ZXhBOGEybjU4Z3pUVXo3cVlweXllZWgtWmxjdWR6WGhNV0hOamxkcGM0Q3B3QXNMQWlfOVVTVlJDNXdfTFpLYW5PQWVDU0xJeUFiWDEwbFBXYXExVnZ1aTMyQS1HLVhmdldGczl1R2stS0l1Z3ZSZUk?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-14T15:05:00Z",
-   "capturadoEm": "2026-12-14T15:15:20Z"
   }
  ]
 }
