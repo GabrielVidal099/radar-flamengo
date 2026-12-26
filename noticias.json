@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26T20:30:31Z",
+ "atualizadoEm": "2026-12-26T20:45:32Z",
  "noticias": [
   {
    "id": "2026-12-26-flamengo-tera-2-jogos-em-dias-seguidos-em-janeir",
@@ -150,6 +150,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-26T13:25:38Z",
    "capturadoEm": "2026-12-26T16:30:28Z"
+  },
+  {
+   "id": "2026-12-26-jogo-flamengo-vs-ec-vitoria-ba",
+   "titulo": "Jogo - Flamengo vs EC Vitoria BA",
+   "resumo": "",
+   "fonte": "Sport TV",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVGJaZTRCdEVVTm5EOWV6Z00taE03VTU5QzZFZVlvVHVLX01ZME9QVXBWX2VuOGV6NE1ENFNTUHNEOHB2Q2h4ZTdMUEF2aDlIN1dLQXBvLUI3aTRoS1R5SVc3a2pFc2hSLXpKQzdlWHY2TkNuSUZXYzNSbGNybzM0OXh4Qmo4YW1Q?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2026-12-26T13:23:50Z",
+   "capturadoEm": "2026-12-26T20:45:32Z"
   },
   {
    "id": "2026-12-26-com-r-6-2-bilhoes-flamengo-mantem-topo-entre-os",
