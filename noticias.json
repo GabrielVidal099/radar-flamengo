@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26T01:00:34Z",
+ "atualizadoEm": "2026-12-26T01:15:23Z",
  "noticias": [
   {
    "id": "2026-12-26-flamengo-vale-r-6-2-bilhoes-e-entra-no-top-20-mu",
@@ -60,6 +60,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-25T21:44:00Z",
    "capturadoEm": "2026-12-25T22:08:38Z"
+  },
+  {
+   "id": "2026-12-25-reapresentacao-dos-clubes-cariocas-vasco-volta-n",
+   "titulo": "Reapresentação dos clubes cariocas: Vasco volta na segunda (28) e Flamengo fecha a lista no dia 4",
+   "resumo": "",
+   "fonte": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2xSX09adUJ1clkybjlXY1hpaldPeUd4RjkwcXdlS2JHRWlIUzBKZ0xjXzRrb0xCcFE2UjA3NE5uNlJFYjljOGFPRElIeW5nNGZQbEhDNzNROHozbWUtNWlzNmpRRkdjdDFqY2lfLTNUNGNERzJVbnU4TEFXdV92dTkzT1E?oc=5",
+   "categoria": "elenco",
+   "publicadoEm": "2026-12-25T21:07:39Z",
+   "capturadoEm": "2026-12-26T01:15:23Z"
   },
   {
    "id": "2026-12-25-tecnico-do-flamengo-admite-limitacoes-financeira",
@@ -4432,16 +4442,6 @@
    "categoria": "mercado",
    "publicadoEm": "2026-12-16T01:20:20Z",
    "capturadoEm": "2026-12-16T02:00:26Z"
-  },
-  {
-   "id": "2026-12-16-flamengo-abre-mao-de-campeonato-e-deixa-caminho",
-   "titulo": "Flamengo abre mão de campeonato e deixa caminho livre para o Cruzeiro",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdlVScXl3eFk1MWN6RnBnWW9QTXNxc0lNTmJKeEw3TnlqRVpiVEI3dU51Y01wYkdzVG9TNDcxUVM0NEVCRzRaS1JWQmd5S0pUOEFjUEx6bnNlVGNiZWFUVW1IOEUxNU80RFdmQ2lNQWU1czU2M0V1XzlKZzYtYm93T052SUZDQjNjeTY2RWszSGlMb0tJSFJ6V0NScHdOSWtwcm53VmRFeTYyeWdrVWgzRzA4alpwVWVqSHlHXzNVVUVJSGZwZFVhaC1OcFNxeGNPcmx3bHY3ZnFPdFVidm9CYThmanBkR3p1RldDZTRMRQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-16T01:03:00Z",
-   "capturadoEm": "2026-12-16T01:15:18Z"
   }
  ]
 }
