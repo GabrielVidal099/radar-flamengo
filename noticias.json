@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26T20:45:32Z",
+ "atualizadoEm": "2026-12-26T21:00:31Z",
  "noticias": [
   {
    "id": "2026-12-26-flamengo-tera-2-jogos-em-dias-seguidos-em-janeir",
@@ -170,6 +170,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-26T13:16:47Z",
    "capturadoEm": "2026-12-26T13:30:29Z"
+  },
+  {
+   "id": "2026-12-26-incendio-assusta-moradores-da-praia-do-flamengo",
+   "titulo": "Incêndio assusta moradores da Praia do Flamengo",
+   "resumo": "",
+   "fonte": "Sociedade ON",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdDlPejdLckhfcUpPaTFGd1dmVUZab3VvU2xNUThQSjhvWG82NHRZNS1fY0RDaUV6MS1WTnllUWxjbV9jX1FyU3dOLXRKa2xubU1KMGtyNEl6UUdPeGxpN1BKV3JIV0xnRnhyejNacHpILVYtbTRIX1lmUUtiekdmZA?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-26T12:59:22Z",
+   "capturadoEm": "2026-12-26T21:00:31Z"
   },
   {
    "id": "2026-12-26-torcida-do-flamengo-leva-cantos-de-arquibancada",
@@ -4211,26 +4221,6 @@
    "categoria": "elenco",
    "publicadoEm": "2026-12-16T21:21:42Z",
    "capturadoEm": "2026-12-16T21:30:26Z"
-  },
-  {
-   "id": "2026-12-16-arrascaeta-revela-reuniao-marcante-entre-jogador",
-   "titulo": "Arrascaeta revela reunião marcante entre jogadores do Flamengo e Leonardo Jardim",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPb1FTWVVXaVdmQVhkaVo5UTBWQlVRT0ZMRGpHTERqanJSeU5rdkdHMXZEcXBUMGF1d19hOGU2UGNWd1FPb0ZPYlFVbk1pY0xleUJZa0I2VjRVVXFXa01nZFJlaFpJV3VKbjB3dTFzODhIcGZsY0FtZ0ItSm1oWFpHdDBUalZjVThRNlhZcWhJak9teDJOaVFQNUpzTlpodjhLdHdUZTVrRXZSdUhkZk1rbVJPS0dkRWdVRldpQnYzUWpRSGNESzFvZ1M0RFI4YjdYUkcteVF1N0RIaGJDOTVKLUh5d9IB8gFBVV95cUxPZC1pdVNLTExHZ05XeFFDU2R6Qm1FOTFoTjVuTFFiZXJJRHJ2eEVaNE5xWTlUN01ualhCZTlQZjBGWWtEMGJldVJFUGlLelotTzR5ejRiRjVqcFM5dTh5QzRkaktaTmppMzhvWGFpMGItX01STk9rWHFENWVnVThxSWxtQk1fZ0V1UXd0eDVoNXlCLVZCdVNpcVBSel93OVd6V21fZFA5b3BnQ2JpbUZFSjhHLXdmQXV6dmhyVVItaW5tWkE5Rmw0aFMtZ0lhWjdrMnlpUl9NWkpDQVVwVFdtS3ptd0hrYmNnWDhzWV9iU2RqQQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-16T20:54:52Z",
-   "capturadoEm": "2026-12-16T21:15:35Z"
-  },
-  {
-   "id": "2026-12-16-ex-flamengo-filipe-luis-e-o-ultimo-tecnico-a-ven",
-   "titulo": "Ex-Flamengo, Filipe Luís é o último técnico a vencer o PSG",
-   "resumo": "",
-   "fonte": "iG Esportes",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjRsbW8xUkxKYWpuNUpubEtiakNxaE9hVDdIdm1qOGVlLTZrWjF4Y3o3RlFTVEUyb3k0QnNHYVZCajBpYmF2X3lHb2FvN3R0REFtdHVRUTlOanBFVk83SWVWUHpKeUZUUklMczZPNWFNcEhoYzh1N2pjclBTTWZiU3d0RWtkdnhFZ29RRDJXZW0zRzdsd3FmR1dyempYYkFo0gGmAUFVX3lxTE8tRVJibkoxSGFxMHl6UjFYTUw4dnFZZHo3bER5b1BoSHFqQkJJbFVocFVidERyVmFYZDVXTTc4LWpFdFNHMG55UlRWM3ZfbkpxYktyamNPd0pwbEl3QmoyemxvcktfUWc4Y19MRkxWQlpoWWdyZDBZZXNEVnBOazRmVWFuc1czbjNvVG92V2lkNTJBb2d3Y0phMENNYy1ONmFtZ1JKcXc?oc=5",
-   "categoria": "jogo",
-   "publicadoEm": "2026-12-16T20:54:00Z",
-   "capturadoEm": "2026-12-16T21:15:35Z"
   }
  ]
 }
