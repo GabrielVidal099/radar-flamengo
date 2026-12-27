@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T16:54:03Z",
+ "atualizadoEm": "2026-12-27T17:00:34Z",
  "noticias": [
   {
    "id": "2026-12-27-jose-boto-deixa-quatro-renovacoes-encaminhadas-a",
@@ -200,6 +200,16 @@
    "categoria": "mercado",
    "publicadoEm": "2026-12-26T21:24:00Z",
    "capturadoEm": "2026-12-26T21:45:29Z"
+  },
+  {
+   "id": "2026-12-26-ultimos-videos-do-flamengo",
+   "titulo": "Últimos vídeos do Flamengo",
+   "resumo": "",
+   "fonte": "ge",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaXZ3RGVNVlZ3Qnd4cVJMalViZWVMbUdQa1RiT0doSTVUSnRaaS1Ob254MmZzbU9YeFB5dm9yUWF2bnVnMmtJbHNVYTVTNExFOFZzOS1RUlYzVFhBSEhWeHFpR0RLeXBUUWd1TXVkRW5IUXpWdWxhT21reEJrUzhZbFpET3FZVDU4Z2Jab1NR?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-26T20:10:00Z",
+   "capturadoEm": "2026-12-27T17:00:34Z"
   },
   {
    "id": "2026-12-26-flamengo-tera-2-jogos-em-dias-seguidos-em-janeir",
