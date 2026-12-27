@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-27T13:15:27Z",
+ "atualizadoEm": "2026-12-27T13:30:29Z",
  "noticias": [
+  {
+   "id": "2026-12-27-bahia-e-atletico-mg-procuram-empresario-de-luiz",
+   "titulo": "Bahia e Atlético-MG procuram empresário de Luiz Araújo, do Flamengo",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPejFUcE1lMzE4QlNfNktQdVVIWUdQMU5MbzdBRGdRalRhcnFETl9zNjdkbUpZTEpaWXlYSmFSTkxVbVJZTWdoTVFsVURwaE9PZGxVcmJyZDdHTDZZM0NCT2xEcTctNHNrZ290YkQ0UkV3RGpGb2NrakJXVnU1V1YtZnlibElpV3A1R25TQVVRZVV1ajZXZlJFSGY1OUNtUEZGcEJValRRTnlYX2I5WC1GX3lqT0JSNDRuTEZndURwQ3FwREJ2LUQ5R0I1SVdZSkpmRUYxM3lJVjFrbW5kUjE3bXJRWm1ESmtwazdGMW9sRVlyQkFiQzR6RlZNclJWdGc?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-27T13:18:00Z",
+   "capturadoEm": "2026-12-27T13:30:29Z"
+  },
   {
    "id": "2026-12-27-confira-quem-mais-jogou-pelo-flamengo-em-2026",
    "titulo": "Confira quem mais jogou pelo Flamengo em 2026",
@@ -4021,26 +4031,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-17T14:00:00Z",
    "capturadoEm": "2026-12-17T14:14:12Z"
-  },
-  {
-   "id": "2026-12-17-antes-da-bola-rolar-palhinha-ex-jogador-com-pass",
-   "titulo": "Antes da bola rolar, Palhinha, ex-jogador com passagem pelo Flamengo, recebeu homenagem",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXIySGhZc0ZCdlk0MmgzWVJlYWc2NVhZY2tWZzB6RjVtbkJlZHMyMFJVSUp0YmJwcmkxbjZEMmtyMWNkRHlET0twY3J6TU9lanpTX1dXU19iSndvYlpOeExLTHFnUGJraHRGTnkwcmlia3FMODhrMXlZdG1nWkNVVDUtMkIxZkUzdEZsalZNN1ZzYU5id3Q0Rm1vOGtlWVBkaW5yR0xZVmxRT1c4OWNoXzdpWnhTWDVtcmp2eVZ2M0tvNG5wb2h0d3FvTnZRbjDSAd4BQVVfeXFMTWtpcGdnYVhzdXIzOWRhNmVrTEd5YUhJWms5LWdoVVZsVTVBSnJYeTBSYlBPUDVCS21IeEkyWHJnMXFoU1FNd04ySC1uR3JBZXRUWi1FY3lBaVRobjdMYW00SGZOSjZ4a29XLUtLeFlncklrLUFXSUMzQzJ1b0Rmc3pEUFVmd29IdS15Z0E2U0ZfTjMxSnoxUUdQNTZaR18yWXViSWxOUjhaS3pCUUtLMHhYVFZjcHVfb3U0OVNCVnl4SndFODl6TDZJRjhIN1JWbncwclpJTEQzU01NOG5B?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-17T13:30:17Z",
-   "capturadoEm": "2026-12-17T20:15:22Z"
-  },
-  {
-   "id": "2026-12-17-diego-souza-vence-desafio-e-ganha-churrasco-de-g",
-   "titulo": "Diego Souza vence desafio e ganha churrasco de goleiro campeão pelo Flamengo; veja vídeo",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMTVxNkVkVExWN1FRRXd0RmVNLTRhQkJHOXpWQ09ZUFB0VUR6TFk1WnowX3pQODVyRjllQldNLUc4d1dFRGUweFFBYko3QVRBck1vc1N4aS11TE5xS1BvaEhGSmV5bFdfSHV3RTBBS0hyZ1dzSTlRaXFaYzloQmt3ZXlXVnk0OGxSc0JRUlJMOW1YSVAtV2dUNTgxbUs0V1FOLVIyX3U2eHM4SmNRYjBlMEFZYldSalZJS1hiLXRTYU5BVVRTbEluVWVxX2RoTXAwcF9SdGMyMHIwVkNMUEZLekl1cEt5UVprcDVtekt3NmpHMHhFd091NzByVU5lM2l2TnY5VWt0eldSUlpENUdxZFJJUdIBogJBVV95cUxQa3VncEFjV1ZWQU5TeXktX0tDdDZBVkpmaGVKR0RoSVF0bnRLaDFyMWhVMGJ4UXZnTWJMejA0N1FwUUZ0S0lZeXlILUZiSHEtYkN6VnZVakhqYXo2S0M2MEVCUVR2Wl9LUm94b3UwVDFtamprdzZqWXZzZWdYMEt5Tk1CcV9YOWpvS3RaV0h2dTVKb0JOSVNZQ2g5aVFuMlNYNmoyWmNkQWdLRTctWmlaR00zaU5Md0xkaFp0UlpwSEJ4bU1rR19ud3pPZENsSExNcC1PY2JwcWhBMG5fdlNsWi1iZmViZ2RMTWpMbGdBa3NidTJ0TUowYU1VMF9sSFdMZncyYS1hUzZmbG5XRmtHbHNMQjlZSE92cm5NX0NXWjFUQQ?oc=5",
-   "categoria": "jogo",
-   "publicadoEm": "2026-12-17T13:19:25Z",
-   "capturadoEm": "2026-12-17T16:15:31Z"
   }
  ]
 }
