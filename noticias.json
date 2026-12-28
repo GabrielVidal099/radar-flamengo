@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-28T20:15:23Z",
+ "atualizadoEm": "2026-12-28T20:45:26Z",
  "noticias": [
+  {
+   "id": "2026-12-28-joaquin-papa-muda-programacao-e-acelera-trabalho",
+   "titulo": "Joaquín Papa muda programação e acelera trabalho no Flamengo",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQWxXN1ZzZUxrOXJQUFVpUmpXUTNIRE44bXBZTWRsdDlNVmRDYTRzeGIwa3NDSVVXRk9pcDlKTHdDdzFYQk5vQ21lVDQ4eUlDd2E5VE5FelZmSUZYeWpxZHZvWTExWndnVVdybDBJVTFNSnd1RENBQ2JmWFVtU3dXOF9jenFyVHVxQkhqYXlnVEFhWUNEOHhOd3A0ZDFxbTlJNnZ2Y2RhU1R0dHYxVGRjR0hlLWUzclhPc1RRWGFQSk9EU3VxN0Fxam5Bd3F4RS1VbUg3bUlhay1Ha3JEcHd5d0RRUQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-28T20:11:00Z",
+   "capturadoEm": "2026-12-28T20:45:26Z"
+  },
   {
    "id": "2026-12-28-multicampeao-pelo-flamengo-escolhe-alagoas-para",
    "titulo": "Multicampeão pelo Flamengo escolhe Alagoas para passar a virada",
@@ -3831,36 +3841,6 @@
    "categoria": "mercado",
    "publicadoEm": "2026-12-18T20:56:00Z",
    "capturadoEm": "2026-12-18T21:15:22Z"
-  },
-  {
-   "id": "2026-12-18-danilo-do-flamengo-surpreende-com-atitude-fora-d",
-   "titulo": "Danilo, do Flamengo, surpreende com atitude fora dos gramados",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMEFYcXpQc3JwbXBvejYyXzZWdFNBU3FUeGZNWHhFZlk4MFpiU2p5NWxrSUhQMXZiZGc0dTNnQW8zemlVSzB3bVEzQnUxYk83RU0xc2JocjMtcXJGQkloYjg0MkVpbW1JSUFERHVPN1hLR2lLTmpvNHc1WklIcUlWNXVyelhVd0pqZGJuV1l1TGRoS0QwWHpsc0V1UjFWNVJycVIyRnlkdDhTblNHRzVrR016ZC1ubC1MQ1VXYmZ2enJBMXNOamhQcDZHLWNpeHpuaDVERGp5NzRnNmxJak1DMzBn?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-18T20:42:00Z",
-   "capturadoEm": "2026-12-18T21:00:31Z"
-  },
-  {
-   "id": "2026-12-18-atacante-do-flamengo-processa-companhia-aerea-ap",
-   "titulo": "Atacante do Flamengo processa companhia aérea após ser 'exposto' no aeroporto",
-   "resumo": "",
-   "fonte": "Exame",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQW1ERmctd2ppd3BhcXpfN09nYlRNNzNwNmVseTZ2U3BLVWFXZjJ2VkV0WTAwNjZpWl9pR2FoY1FjMERkWDMyQUFGaGgwdC1rcnhJTFBfWmg4UjRsSDJDUmVodjVqXzdqZGpRakk0NVV1X0VtRkZEX2xIU3JEeWhjanNMZEQtMHdBOUllR2tEVGcwSVBVNThQbkoxWFdNUFJJWWFQeA?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-18T20:39:53Z",
-   "capturadoEm": "2026-12-18T20:45:25Z"
-  },
-  {
-   "id": "2026-12-18-danilo-do-flamengo-visita-ex-clube-e-gera-ofensa",
-   "titulo": "Danilo, do Flamengo, visita ex-clube e gera ofensas nas redes sociais",
-   "resumo": "",
-   "fonte": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNVN5VFhkMTBhR2wtOEJlQ1pJekFzUk5mYlFPWW9jTlBic21GS3FjVlEtLWtqT1Q3MWotVDJWcWFjWXVLNHBidFlZbzFqR2NUUllSYlhWYTExeUE2cHJRcGFvMmk1RkxrNnhzUTQ0SUg5eklFaWY5RElVY3FmOGFRYlZTSWRrUm1PSGRiQXp0OWdVR2M4WE93eWtUWEp1R0dDcWtwaENfMnYzRlhaNzM1UVRwcHRIUHE5LUZJ0gHAAUFVX3lxTE5VV3JxbVZIakwxOEk2cWtLOXJLV2pnWkF5c29NZW1uQlR3Z3pkWmhoUHJHZERGYzVzRi1qaWNKQ3ZBek1kQzh6YUs5Z1dQcnBoMkJwd1VXN2lnNEs0UE5YQ1F3R3BncG9BbHAtRnM0aW9QS01JN2V6V2xEWWdNamRSTUdOSW9DbXpTMUNRTEJtcC1Gb3l3UFBpbHlDWGh2UzFTempoc0MyYjNocmlVb2VKeHhTdlQta3dKTVR0cU85UQ?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-18T20:16:33Z",
-   "capturadoEm": "2026-12-18T20:30:27Z"
   }
  ]
 }
