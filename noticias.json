@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-29T13:15:23Z",
+ "atualizadoEm": "2026-12-29T13:30:31Z",
  "noticias": [
   {
    "id": "2026-12-29-ex-atletico-flamengo-e-santos-se-junta-a-cicinho",
@@ -10,6 +10,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-29T13:12:30Z",
    "capturadoEm": "2026-12-29T13:15:23Z"
+  },
+  {
+   "id": "2026-12-29-calor-atinge-44-graus-e-lota-praia-do-flamengo-n",
+   "titulo": "Calor atinge 44 graus e lota Praia do Flamengo no Rio de Janeiro",
+   "resumo": "",
+   "fonte": "band.com.br",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlQwcUNhdm51and5QU4wc3ZqMXJmNjIwTFNOUndHT3VTZEhUMG1PUHpNcHVLME81Q3V1dW84UTlvcF9mQW1zemVDd2RBUjVEM1dKclN1cmRFV0lHa2pZZmRUdmwxS0s2RW1ONTNmVExjam5IYzNjQXdXeklzUFBWbTBxQ1FhbWc0SnVyUk1YT19qdjRzRnpzUjdwT0NmdWhwX0tIM1ZTNA?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-29T13:09:10Z",
+   "capturadoEm": "2026-12-29T13:30:31Z"
   },
   {
    "id": "2026-12-29-matheus-goncalves-escolhe-rival-mas-europeu-atra",
@@ -3851,16 +3861,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-19T13:56:00Z",
    "capturadoEm": "2026-12-19T14:30:26Z"
-  },
-  {
-   "id": "2026-12-19-river-plate-se-aproxima-de-campeao-do-mundo-enqu",
-   "titulo": "River Plate se aproxima de campeão do mundo enquanto defensor do Lyon avalia futuro e proposta do Flamengo",
-   "resumo": "",
-   "fonte": "Goal.com",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeU1vTXJ3VGpWcmw1TF9IWjRxeGZOMmp6Smd1ZnVWZjd4dElYQ2Jlb3VYMHFWZzkxYXNUSGpfXzlMMHpzU0oyalVhREtpeDlhajVELXI3V3pDbWJQcXdxNUpud1VCaGJGczRVXzB2XzBOZ1lldHB1R0RtQVZrajFIaFdZUXE0WTltN1B2NnpHRVlZM2M5Z1Uyb1VUY2NkYk1KSkI0R29DOXBhLVd4S1ZvVDVXX04xeldhYXR4OEt3TFVYSVgySlJ2SWFGVkNlRnBzNVZmVGtoTFRPV0RLZk50Q3RQQkIwRUE2TmNUTHJGb0JoVWdoX29J?oc=5",
-   "categoria": "mercado",
-   "publicadoEm": "2026-12-19T13:18:02Z",
-   "capturadoEm": "2026-12-19T13:45:37Z"
   }
  ]
 }
