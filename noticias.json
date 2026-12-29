@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-29T13:45:23Z",
+ "atualizadoEm": "2026-12-29T14:00:39Z",
  "noticias": [
+  {
+   "id": "2026-12-29-primeira-reuniao-de-joaquin-papa-no-flamengo-dei",
+   "titulo": "Primeira reunião de Joaquín Papa no Flamengo deixa boa impressão",
+   "resumo": "",
+   "fonte": "Rádio Itatiaia",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQm9NUGtjcHBjMTFIc1E1Z0dMbFd6WGZaQ3Y5YVhDdVhfLUo4bGhXUXhhclNRRmdUV05HZ1kzNjNPYmlOSnN4YkhhakVYWVg0VWFjbVZWcWlCWFBBX19aVEV1anhfYlZfbTY3WmFRSWpGOWhMREtkQUlHbjdMX29IUHFYTnRVaDNEdWdHaXRIcXBvSm8zeEFCc1Ewd1A1Q0dweUJTcjdOR21MRHpZcmM4Sm5vSjNmbXpxdUlHeWRORW1GQ2dCNE14d2RXbFF4MXE2U3FiVkZLbS1ETU1NRmNmVV90SGo5WjQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-29T13:46:15Z",
+   "capturadoEm": "2026-12-29T14:00:39Z"
+  },
   {
    "id": "2026-12-29-ex-atletico-flamengo-e-santos-se-junta-a-cicinho",
    "titulo": "Ex-Atlético, Flamengo e Santos se junta a Cicinho e Riquelme em clube da Série C",
@@ -30,6 +40,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-29T13:08:00Z",
    "capturadoEm": "2026-12-29T13:15:23Z"
+  },
+  {
+   "id": "2026-12-29-gonzalo-plata-entra-na-mira-do-zenit-flamengo-ne",
+   "titulo": "Gonzalo Plata entra na mira do Zenit; Flamengo nega contato",
+   "resumo": "",
+   "fonte": "GP1",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdEFYNVc4bHZpRFNTSTdDSy1sS05oRGlOcUNHeHlHN291ZElqSURFNnV0M09XblQ3TXhkdU1KaHE4cFowaEVWUUx2WmtJQzVaMkxRSGFvVUkydFZlT005YmFUaEpERTl4RzFORGo5RElrcUpINUNzLTh3MWxDcklyY3dRUEh5cnROTmRFWWRGYTA4S2hfNTFEM3pXUnJobk5zQk83RWJ2a1g0RmJPWHlXSVBCOE0zdDBFRkRvbHNn0gHDAUFVX3lxTFBhRmZFWnNxQzhpR3d0WTlpdkl4WkJCbnFydjVBTjBNZFg4THRkZTN0Q2JyZ05TbjZxVUpPZXZjX25UU0ZKSEowS1RocEp6bUVoZUZjNE56Z2poS0M2UzV2LVZ4OXdvbUlvR2xfVnl6SnI0NFJWbDhfbTBRT01fTzktMlV3S1lNc0tKNDBEck5RYXRXVDhmNGFsOExucVEzd1ZGOUVEX09rSGVrOGZvdE03TFVzTDAwbzdWWEJZMzJSZ3lwQQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-29T13:06:00Z",
+   "capturadoEm": "2026-12-29T14:00:39Z"
   },
   {
    "id": "2026-12-29-interesse-de-corinthians-e-flamengo-a-resposta-d",
@@ -3861,16 +3881,6 @@
    "categoria": "elenco",
    "publicadoEm": "2026-12-19T14:49:49Z",
    "capturadoEm": "2026-12-19T15:00:32Z"
-  },
-  {
-   "id": "2026-12-19-joaquin-papa-visita-ct-do-flamengo-e-comeca-prep",
-   "titulo": "Joaquín Papa visita CT do Flamengo e começa preparação para 2027",
-   "resumo": "",
-   "fonte": "GP1",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYTd6c1g1eTVxRUFIaUlsVmRvT0V2RnJIUTloY1ByenB2ekZGLXktZm1GU0NSY2VZc01NWXl5aC1zbzVfNzFPT1d2MDltUkZFUU9kLWRUcWVyN0c4Q2l2NVZxdUJKbEhITnYyZTlGZU1uR3o0S2VmV2ZaTlFpNVhycjB5YUJoRlFwY1djcHJNU21QZXdUclhubG1HMVc4VHpUWkgtUk1Oc0tia1E0bXc3WFVCMS00S1A3RVZLOHNjTmN2WmRQUHfSAcsBQVVfeXFMTVhoME9ZeFQwYmJRR0gxRmVVODdST0VCZFd5cDZsczktQ2NzZVVXYVZYc2ExdExxdVhqbS1kN2Z3OWM0T1FJNVpoQ3g4elhaTnVkM2FMSmRCWVZ2REN4UW9GZWVsRFh2b1B5YzR4MGxuVldwcGdNWWRoNUlmVHFaNDdhWlpHSGpQZHJjT0UzV2xlcXQ1cG9jN0ZmLWhualZCV0s1MmZkRERpV3FiQ0N1akd4NVNQUXN1NFhMekJDQ3lQU2JRVGNSbVQ0QnM?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-19T13:56:00Z",
-   "capturadoEm": "2026-12-19T14:30:26Z"
   }
  ]
 }
