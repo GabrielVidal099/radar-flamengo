@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T13:15:20Z",
+ "atualizadoEm": "2026-12-31T13:30:31Z",
  "noticias": [
   {
    "id": "2026-12-31-jardim-manda-recado-a-torcida-do-flamengo-26-dia",
@@ -30,6 +30,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-31T12:00:00Z",
    "capturadoEm": "2026-12-31T12:15:24Z"
+  },
+  {
+   "id": "2026-12-31-flamengo-libera-trio-e-quer-r-200-milhoes-em-ven",
+   "titulo": "Flamengo libera trio e quer R$ 200 milhões em vendas",
+   "resumo": "",
+   "fonte": "Portal TN Sul",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS1VLRlFHUWk3VHl5NHVIU2ZjR3pwTmQxQ2lNTGF5NVZSVU13R0F2bk84WUszUDVlUDhvMVlkbC04dkFqN3BUb0JDMkNER1FMNTZWQi14NGZLSV8xRUFoRU1jcXpQYzRMWDdDN1dlOVREYjl3ek9zNEtiWFpNT1RCejNJMEVKLXZL?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2026-12-31T11:30:00Z",
+   "capturadoEm": "2026-12-31T13:30:31Z"
   },
   {
    "id": "2026-12-31-confira-os-horarios-dos-shows-de-reveillon-nos-p",
