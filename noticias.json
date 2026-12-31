@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T19:30:25Z",
+ "atualizadoEm": "2026-12-31T19:45:21Z",
  "noticias": [
   {
    "id": "2026-12-31-em-busca-de-espaco-no-flamengo-freitas-elege-son",
@@ -80,6 +80,16 @@
    "categoria": "jogo",
    "publicadoEm": "2026-12-31T15:33:00Z",
    "capturadoEm": "2026-12-31T16:45:23Z"
+  },
+  {
+   "id": "2026-12-31-entenda-por-que-leo-nannetti-promovido-ao-profis",
+   "titulo": "Entenda por que Léo Nannetti, promovido ao profissional do Flamengo, carrega tanta expectativa para 2027",
+   "resumo": "",
+   "fonte": "ge",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaWxjcVpUWGlJNU0zV0Z0b21sYVdpRm1kZHJSWjJsb2Rjdi1GSmJoUU02SFlCcTlpNm4zSlJYUzJkQ1A4amdzSExQQy1pQmlDLW53cWs2WE9zWXZWbGZyWWtzMXhnYXZNZ3hCRFlIN2lGN1hoOUZpTDQwUFhLdVdwelIzUDktalNtdG1lbWo5MFc0V29jV1dSYktVSXRDdDktTzhvV0JCeW5aV2VYbzBmM1hNeENxdFRNSW1adkxlNUxBVm1YbWtuUktmVy1yX0diZmdSNDR6ME4taVVLZkZla2dOUmY3MUlXLWNDNEhlX1ZFa01WZUZ5aUdIa3NOTTJ10gGPAkFVX3lxTE1fWjBYdTZQZU9jQ3hVQmlUUUF6Nnl4ZnpJVXgxRFRTMmxsOUlUWkxSY1RsSnBCOVJYcWNKeWR4MlNyekVlUTZMcERjTDZ2Qk9MUGtVRWtxbjZhR0VQb2dSUkdTVG1jU3prSWJvZWtEaTM4cmV1dC1JSjdJcVFGMDNYd1FleGRneUYyaUpGOTl3VGotdUNTNGYyZERhQ1BkQnQ4bzZRa0tKMVFpVUFaY0dBOFlxSk5NZU1aQlI0LXlJLWhFZnJNc3BocW9DdGdfSkQtREdEUFBTZnVNaVdsNzMxdWdsQnRVNmxHcUdpZ0ZZNzZCbjVoel9qSUdMMi11UnlvYVQ5aElrckIxdEFwNjg?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-31T14:00:00Z",
+   "capturadoEm": "2026-12-31T19:45:21Z"
   },
   {
    "id": "2026-12-31-presidente-do-flamengo-anuncia-parceria-com-o-br",
@@ -3851,26 +3861,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-21T22:24:00Z",
    "capturadoEm": "2026-12-21T22:45:22Z"
-  },
-  {
-   "id": "2026-12-21-leo-nannetti-enaltece-filipe-luis-e-passagem-pel",
-   "titulo": "Léo Nannetti enaltece Filipe Luís e passagem pelo Flamengo: \"Muito importante\"",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlFtZEtKSFYtYk1aQTd2LVQyTV9zU25pa1puRmE5N1pnY05oNnNUa0dNOGViYnc4bkxuaHJHQTZGUWJZR192aktQRktYbzJWU0FGNnB5djhTWnpMZFZMOTlSVlEtYUZ5WXFQUUlVX2FYU0M3bU9kN1ZXRTdTcWl0UXB4MTJaQVhZeWdtNDl2OWUxOHNTTE5NZldEelNoMm9XczlXZ0pxaHMzRXkzVzVPTW40QjdENU4z0gHHAUFVX3lxTFA0VXl5M2ZqRy0yaFREbGwzeGxDc3FVOHBZSnBUelh0bzBwY29jekdYcUFsZDVXakYwUzhFTFd4WnFVV3NGZEZaWXd6S3lDMlBxLUFSNGIxTmZwVzdYR3VULWFTRF90bGdWVEIydHNFMGRGdHV1R0RGVzY3VUhRQ0gxWVNqQ1ZnVWRfN091S3ExNTBuRVhOUi1BWjZoMHFEVEN3eHVld2t2TXVFUWlpWlNXYnlVNDd6Tzh4am5idm9TQjFlRjlnWWs?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-21T19:38:20Z",
-   "capturadoEm": "2026-12-21T21:00:33Z"
-  },
-  {
-   "id": "2026-12-21-leo-nannetti-elege-maiores-referencias-no-flamen",
-   "titulo": "Léo Nannetti elege maiores referências no Flamengo e no futebol mundial",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDVTekk3OHZmcWU4eHlzeVEzVWM0THpuRGFWbC0yMUtmRU9SS2RyMWRPbThRODdLQ2RXWXAycGxHbTRuZjBfTDg0aXE5VjAtcGhmcEZFd1BkOFVCTXFUQTZOcC1nQmFnaU1qMjVuN2VNcTJGNWVNQ05aXy14YmQ5aXMxeEhTcTNNaFd1X2gwZU9HSDFWajBZTWhYWV82d1hRaTAtLVV1YVpmOHByMmthT2FVQdIBwgFBVV95cUxObXJXbncxc2JaX0szRmJXVHVfZ1NUakN2ajVtTzZZeWhDQmp5OENWRHBEdVJ3NDhvQjJfSnBWSkZhZk83dURqWGw2OF9CcE1BbjVLTUk2YkphaGxNRHlfSTZZOWR3R3lYNHlzNUFDYjdiQmJMbkRnYnhDR2ZqaFpMQlowQ01oUWh6Q2wtcG1uZVBsdGppLUtDWFBQOXh1M004bE9VbDVQWWxQN2dSRjUwWUtXMUJkM2dHV0lEOG84SHE1dw?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-21T19:36:18Z",
-   "capturadoEm": "2026-12-21T20:15:24Z"
   }
  ]
 }
