@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2026-12-31T19:15:21Z",
+ "atualizadoEm": "2026-12-31T19:30:25Z",
  "noticias": [
+  {
+   "id": "2026-12-31-em-busca-de-espaco-no-flamengo-freitas-elege-son",
+   "titulo": "Em busca de espaço no Flamengo, Freitas elege 'sonho' em 2027 e revela inspiração: 'Gênio'",
+   "resumo": "",
+   "fonte": "Rádio Itatiaia",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbm5ZYnFvbENGT3JZX0RyNmQ4US1QY0kyTFVmNmhWQ3U2LVlJZE94V2FWOHViTm9tTlhhSXdJY0ZxZWVQQlFrN1lQSUw0SWVrNGlvc09fZzdRSFZuQ3dtX0lnam1XSkNXNmVrekNFZWo0aFNLalIwclM1cDJqVEhTdFMyX1lfOEdtQWlRLTE4cS1UTWd3UFRVMTJYYnhWMjY1Y3k3a0V1eE9vVk1BdVlJRlRiSnUyaWdLVWxUbUkydk5CRkR6ck1BZFJxVU5NbmJTNnNFQS1NTHI2ZlN3eWVJMzBhYmlNMVMzbVZjVklfcmctX0YwREFDdTNQWVpHLW9uNFE?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-31T19:17:24Z",
+   "capturadoEm": "2026-12-31T19:30:25Z"
+  },
   {
    "id": "2026-12-31-campeao-da-libertadores-pelo-flamengo-renova-com",
    "titulo": "Campeão da Libertadores pelo Flamengo renova com clube que disputará a Sul-Americana",
@@ -3861,36 +3871,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-21T19:36:18Z",
    "capturadoEm": "2026-12-21T20:15:24Z"
-  },
-  {
-   "id": "2026-12-21-apos-integrar-elenco-do-flamengo-pi-para-2027-we",
-   "titulo": "Após integrar elenco do Flamengo-PI para 2027, Weslley Smith deixa clube por impasse salarial",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNDRHTEp6SVdQb3RpWWp6SC12SnJ5NW12b1d3QlJfQjVSOFBoTVowR2NTUTlwSndKZXJjeFFjZFRhRXd1dlYta0w2ZG9sMm1aNWlJbTBuU2FOZTYyX3p0XzFNbk9vZVZuUGRkazBzc3BERkYxNXVrVUNfb0tkTGFUZ3VmS3prM1dodmVDanY3SFNXNXRkUE8zT0Q0aEhjSWRULXNIV1VlNWZ0bHFaWVpvcDZvaS1jTklaMTZMRlhEa1pXa05uQTkwbTR2UGhFc0RwSW80d2VEYzhwcmNmV09QNEpBWdIB8gFBVV95cUxNZ1FzbTcxWnJuWm5qcFBOVG9fQkx0NnhMdDZ0VjJHSk9pdnFwTDN3V3NmZzVmYV9iSFI2M1NsMWoxTnNtNHlwNWRmaEhyRFc1cHB4VFBIVjQ0akFYOThTMk1VNmZrcENncXJrSnpTNmtUbTNNRmR0dWkwNkdUYkR2bV9XYTM4UTZmWEU4SUZIUDNKM1Z1NzQtYW9PQUwyMzFsWTU3dzRJSjdONzhncGFXOEtkczRsZFhGY2NpOGdRRFhQZURsUWF4SnlOZmltZlBKLU9LTmRnVjRPWkRQbEplQU5nQkNqMHplZkd5QnIwZFlvZw?oc=5",
-   "categoria": "elenco",
-   "publicadoEm": "2026-12-21T19:26:24Z",
-   "capturadoEm": "2026-12-21T19:45:25Z"
-  },
-  {
-   "id": "2026-12-21-papa-pode-ser-comparado-a-filipe-luis-quando-ass",
-   "titulo": "Papa pode ser comparado a Filipe Luís quando assumiu o Flamengo? Seleção debate",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONWN2aGNfRFVweDBCaWNnUnptd1U4b3BNZllHckF0YkZ3ZDRzQWhmRXMzaFhKa3pfbV9uUEJ0M0trdzJvNEJfcmExSHRfVVZKQlNnODhVeEtvLUtIT0g2YU4wSnJLbi1Va19Nc3dpMUZlVlQ5bmNtQXQ4NUxFY3VHUFhyOXJMQXhNMDJ6T2tUdmhBR3hkRWlBa2FINDgwYWRlT0ZPcnpEdF93bmFHcVJzVExPOEloUF9vYVY3SVN2aVlZdC1sZDJIbHA2RVJwS25CS3JhWXRJbTdMSlhaenZJa2w4X1NGMFnSAfYBQVVfeXFMT3FZUEZuNGt2aXp5Tm9YN09ZemhSZWpVZG1sYzJBUXlJM1JQc0E5Y0JTSXF4UnFNcElLVXF3VFQ3WGxFbWJOOWNIZzNQNXNmVHVUSlRtb0FyeUJ2TGZ6QS1LdXhSYU9KdU42eldpWkZMeUZXazNOTmp6YVN4NXZLeUhFb1M3ZEZHRUc0Qmw2cDZxUGpJamV1eU5vSmN5OF8ycWZTN255dW10ZFFKcXJwVmhOQm1Ua1ZQZGFGUEY4aEtTNTRIZ00xMExHNWVjdVYyNWpPbUYzZEx0dktrVlpabzljeE14ckdEeUYzVnBaanFNdHJoaUxn?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-21T19:19:30Z",
-   "capturadoEm": "2026-12-21T21:45:24Z"
-  },
-  {
-   "id": "2026-12-21-joia-2027-leo-nannetti-quer-ser-idolo-do-flameng",
-   "titulo": "Joia 2027: Léo Nannetti quer ser ídolo do Flamengo, vibra com experiência na Copa e prega paciência no profissional",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPN25uS1NFU0I3bUNGUWJ4RWpxMHZISDBmWklicTYtWDZkcm1tTWsxMDkyZUxNaUNTNENIYksxZVl1VU5OWDdTekJuTW5rRVk1aHN5VG5OMksyT3RBVURxaUNJNWo3TFB6MFl2M1RTcUswMVJ5ell3UmVSUENydXVNa1UyemJ4Y2lsLWp6OW16Sm5CWHZQbGVDZnZCNWNnM3piUnY0NDFiZHRMbGFJdmJPV083Y0NXLUZ6Xy1CQjAzZmhOUXhJR0VFb0t0WlA4WlltZWV1dnExWERpbDE2dUlRMlJ3MDIyTjlRVTViLS00ZllYbExnSFdTZWpfZUM1S3gxVU9JY2FMMXlwaUtZOHE40gGeAkFVX3lxTE4zSGI3YWVGUHVBS3piLUFKTFZ5QUVOWjNRMmp0T2s3SmxlWUJIUnpYQzkzTEU0clp5RU5Zc2hUZUM3RXM4TGpZMGoyU01vM2VwQmZmLW9hOFdZOUMwTnB0bGF2UlZab3g1VElUVlI3bEswTGFpdW5WcVRNcHRtREptc09KWVcwam01Wm0xcXY3MU9HRXhWODd0Rm8zSURaNE1HVHA5bVRDOUlvblpNMnFKNmk3R3FOeG9tX3dzSlJVckVMUmRscWhpdVlkdFloWlg1TWhQOGxZSzZPcDhRYjV6c2h3Z0tkWWxtWW5GbWVCeGdYd0xEV0xyY3NVdFExcl9NNy1YUktIazdxTFl3TTlfUkc4ZWwyYnVxb1dvYlE?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-21T19:15:57Z",
-   "capturadoEm": "2026-12-21T19:30:27Z"
   }
  ]
 }
