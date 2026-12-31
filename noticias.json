@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T17:15:20Z",
+ "atualizadoEm": "2026-12-31T17:30:26Z",
  "noticias": [
   {
    "id": "2026-12-31-marcelinho-carioca-lembra-inicio-da-carreira-no",
@@ -20,6 +20,16 @@
    "categoria": "jogo",
    "publicadoEm": "2026-12-31T15:33:00Z",
    "capturadoEm": "2026-12-31T16:45:23Z"
+  },
+  {
+   "id": "2026-12-31-presidente-do-flamengo-anuncia-parceria-com-o-br",
+   "titulo": "Presidente do Flamengo anuncia parceria com o BRB",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBWSjJheHVxS1BiMkJ4YzR5WUNpUXE4Q2Z5aHlNaG05Umt0eS1OODJqZE1CNEc0WlJ4TGRJQWxwUTBmQ05fYVRMd1NBZUM4dTFVMDZVYXd0aVhDWlNUXzkyNmtLUHFRTFExUE01NHV2QzQ2Q05tdEJpREpPS095QlRCa0tULWZ2dFR4UjB0U1o5dWFyTG5QadIBmAFBVV95cUxORzBWSjJheHVxS1BiMkJ4YzR5WUNpUXE4Q2Z5aHlNaG05Umt0eS1OODJqZE1CNEc0WlJ4TGRJQWxwUTBmQ05fYVRMd1NBZUM4dTFVMDZVYXd0aVhDWlNUXzkyNmtLUHFRTFExUE01NHV2QzQ2Q05tdEJpREpPS095QlRCa0tULWZ2dFR4UjB0U1o5dWFyTG5QaQ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2026-12-31T13:48:36Z",
+   "capturadoEm": "2026-12-31T17:30:26Z"
   },
   {
    "id": "2026-12-31-rei-da-america-com-atletas-de-palmeiras-e-flamen",
@@ -3921,16 +3931,6 @@
    "categoria": "mercado",
    "publicadoEm": "2026-12-21T17:38:08Z",
    "capturadoEm": "2026-12-21T17:45:23Z"
-  },
-  {
-   "id": "2026-12-21-flamengo-pode-ter-que-aumentar-proposta-para-gar",
-   "titulo": "Flamengo pode ter que aumentar proposta para garantir seu primeiro reforço",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPektSTjJVMGNMV00yZmpBdGtLenE5YWRSOGZya2hWR3p4Z2tOUHhBZVF4Y0JvWjBSaGRVM3V5bng4Zi1lSkZ3WFpfT2lDRlNJVGJBS2VpeFNMSkx3QnMzbURjZTRqdzJyQ2F6bkNtektHMHBnSjlBWmVqMXhtZDA2bWFPN2M5dFJHRmNrUUJldkpueGJyTHFTTUZGN2F5UHRxZ25Ca1JNcEJBUmJLUV96UEhIMHZUTl9vcFJ2YnI3dnFDMGhiWXBtNjBKQWV2eG9CYUItN1V5MWRpZEJhOHVScGV4Q3JPYVJUc0pWVVZBbTRwdWgzT0E?oc=5",
-   "categoria": "mercado",
-   "publicadoEm": "2026-12-21T17:16:00Z",
-   "capturadoEm": "2026-12-21T17:30:27Z"
   }
  ]
 }
