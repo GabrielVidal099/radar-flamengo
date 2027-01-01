@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2027-01-01T20:30:28Z",
+ "atualizadoEm": "2027-01-01T20:45:19Z",
  "noticias": [
+  {
+   "id": "2027-01-01-com-10-jogadores-em-reta-final-de-contrato-flame",
+   "titulo": "Com 10 jogadores em reta final de contrato, Flamengo prioriza renovações",
+   "resumo": "",
+   "fonte": "LANCE!",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSFE0U2tnWVNWdWloRExxcEJoOGhnaFpNVDFDOWY4OTBDZWNqbGx3TGVudkdTZnNROEMzTldhY0dhSm5WRGFFVXBtSW5IZ1lNcElmLUhXTF9BTVZMcFgwWFZQMUotc3V0R3AzNlBKRl81a1k5OU1iYzYxbDBGOHpOeUtBc20yTWZ1QU1hb0xjNXRqNTJvV05OX28zRV9CLTBLWFVqUzN1NFBkeVVEU1NR?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2027-01-01T20:38:52Z",
+   "capturadoEm": "2027-01-01T20:45:19Z"
+  },
   {
    "id": "2027-01-01-faf-altera-tabela-por-jogos-de-vasco-e-flamengo",
    "titulo": "FAF altera tabela por jogos de Vasco e Flamengo em Manaus",
@@ -3791,16 +3801,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-22T20:55:23Z",
    "capturadoEm": "2026-12-22T21:15:25Z"
-  },
-  {
-   "id": "2026-12-22-apos-saida-com-filipe-luis-rodrigo-caio-esta-de",
-   "titulo": "Após saída com Filipe Luís, Rodrigo Caio está de volta ao Flamengo para a temporada de 2027",
-   "resumo": "",
-   "fonte": "Rádio Itatiaia",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUWlDdUhZWlBkQS1XUGdLS0JlNlJESG8wdHBTZVJfNlRoUmZYUEgyQkgzYjVLUzFGblpxOElmdks4UFhGMjdCQjE4bUUxTi11WGFoRjJJWmExNTgzM0g1OFJ3djVyZHZjaXliTm5OVXZScUttZUgzUjIwa2lPZ1RJVGRfM2RZQ1RPcVNXLTQtN3ljYUVlalpDR0NhOFdYRnpsME55VW9tYlNRaE0tSWFZS2U3bS1UZEpxbFBBVWlnemZIWU93ZlRaZ3U5cVpHMW14SXFicVJQa2h4S1B2SlZyRUFlN3JZdjY5NFpnaXlnVVE3b1hwR1lmZ19fRnJsWEo3SGxNSk5QeFdsZw?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-22T20:38:03Z",
-   "capturadoEm": "2026-12-22T20:45:27Z"
   }
  ]
 }
