@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2027-01-01T21:45:19Z",
+ "atualizadoEm": "2027-01-01T22:15:19Z",
  "noticias": [
+  {
+   "id": "2027-01-01-flamengo-confirma-chegada-vinda-do-atletico-mg",
+   "titulo": "Flamengo confirma chegada vinda do Atlético-MG",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTk5MM2VuMlBoa0UzSVJGV0R3dXZPbzRPaFJaQzQta05fLXExZE5ta3J2OWQ1WFZyMlZ6bW9MMENWbTd6RGJENzM1Y25Lb0NiUkp1UmpoOFlpZFlod2RfcjRwM3lEQW54dERfa1A4T3hrYVdxT3pTZjk5bFd4YzVyUC1ZN1JrYy1NbDg2X0pWdm8xdFpfUGhUX2tWb3RqZGNMb09hX0R0UnhfdUg2ZjFENFpwOFpObE8xTzhiX3kwMU0zc1N2YThkTG5MRllvdGRJ?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2027-01-01T21:46:00Z",
+   "capturadoEm": "2027-01-01T22:15:19Z"
+  },
   {
    "id": "2027-01-01-com-10-jogadores-em-reta-final-de-contrato-flame",
    "titulo": "Com 10 jogadores em reta final de contrato, Flamengo prioriza renovações",
@@ -40,6 +50,16 @@
    "categoria": "mercado",
    "publicadoEm": "2027-01-01T18:20:00Z",
    "capturadoEm": "2027-01-01T18:30:25Z"
+  },
+  {
+   "id": "2027-01-01-flamengo-gabigol-nega-cobranca-pessoal-para-faze",
+   "titulo": "Flamengo: Gabigol nega cobrança pessoal para fazer mais gols",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHBZWUlWc2tiREdXTklkWllrNkdUMTMxZFdGQ1hNVy1kc2pXa2ltMEVjcXNqN2JBYUZDVGZORmdVRHJ3U3pEWjFQcTBYeDhDelJyV1ZlY0VWQUEyR09Wbi16bXVDU1oxQV9YeUhHYjVLTERuT3g5eEM2S180NmRVd1hIVUVQQ3pJbEE0MDloa2E3blhubDlDRGxSWUZydGo1S1RXMFhn0gGmAUFVX3lxTE1kcFlZSVZza2JER1dOSWRaWWs2R1QxMzFkV0ZDWE1XLWRzaldraW0wRWNxc2o3YkFhRkNUZk5GZ1VEcndTekRaMVBxMFh4OEN6UnJXVmVjRVZBQTJHT1ZuLXptdUNTWjFBX1h5SEdiNUtMRG5PeDl4QzZLXzQ2ZFV3WEhVRVBDeklsQTQwOWhrYTduWG5sOUNEbFJZRnJ0ajVLVFcwWGc?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2027-01-01T18:13:01Z",
+   "capturadoEm": "2027-01-01T22:15:19Z"
   },
   {
    "id": "2027-01-01-jorge-carrascal-define-futuro-no-flamengo-diante",
@@ -3741,26 +3761,6 @@
    "categoria": "mercado",
    "publicadoEm": "2026-12-22T22:45:54Z",
    "capturadoEm": "2026-12-22T23:15:24Z"
-  },
-  {
-   "id": "2026-12-22-ex-flamengo-se-aposenta-aos-37-anos-para-virar-t",
-   "titulo": "Ex-Flamengo se aposenta aos 37 anos para virar técnico no exterior",
-   "resumo": "",
-   "fonte": "NSC Total",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX1JsZDE1dTlVVXMwdkF6bW1ZUklkcVFmQlBrclZxTS1lelZCcFN1bGREU1p1ZDBwU2pvMHI5LV9YcHpYYlI4clZSY3A3UTBDUVZlekwyU1ZWWDM2a1puUjhPdUZkLUt2Tm8yNFh2SFN4MnRnRmQ3LU9qMFpUaDFxblMwcGRHMW9TcVFpZkkxVDUwQXN2ZHNaU2h6clFnOFAyQ3k2bkZ3?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-22T22:04:00Z",
-   "capturadoEm": "2026-12-22T22:30:29Z"
-  },
-  {
-   "id": "2026-12-22-palmeiras-busca-contratacao-de-lucas-barbosa-e-f",
-   "titulo": "Palmeiras busca contratação de Lucas Barbosa e Flamengo se prepara",
-   "resumo": "",
-   "fonte": "band.com.br",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXlQMUJJaGhPWjMxQ3VqcnZMVFRWTTZfUm8xbTNMYlhkaGdJUkRrekhoWWVCeHpGN3Y3SF84MnFaWlRhTVJDdkk5THR3UnNNVXd3ZUdzbWpiaTExd0J1NjhxQjNwLW5iNnZKQ1JmNUEwTUdaUDRHREg3cnJQWVNjSW5PbTJoOGEyWGdjLUtkNm12c3gwNlJiME44Z3pXQVJWMV9aajNjUnhJZw?oc=5",
-   "categoria": "mercado",
-   "publicadoEm": "2026-12-22T21:52:08Z",
-   "capturadoEm": "2026-12-22T22:30:29Z"
   }
  ]
 }
