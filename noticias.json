@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T18:00:29Z",
+ "atualizadoEm": "2027-01-01T18:15:19Z",
  "noticias": [
   {
    "id": "2027-01-01-jorge-carrascal-define-futuro-no-flamengo-diante",
@@ -70,6 +70,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2027-01-01T11:14:50Z",
    "capturadoEm": "2027-01-01T12:30:48Z"
+  },
+  {
+   "id": "2027-01-01-renato-gaucho-diz-que-apenas-flamengo-e-atletico",
+   "titulo": "Renato Gaúcho diz que apenas Flamengo e Atlético-MG precisam ser cobrados",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdi01TkVsM2dMdG9UT1NRd2xjWEN0blRxQ29idWdmLThYMk5uTlJudzhmZy1aRlIxdFhBT1R5a2lCUjQ3R3JZVkxyR19SM3kwd1cwMVBrN1U0M1h2b20zM1E3UjZpa0ZrVURPRmFVV1V3bXE4bXd6aUtVQ3cwYU94ODBMQzFvRnkxZzlic092c0labWllUTRtZkpVOUVIZDhBRkhpRUtMV3UtU1VjdTFVSUNpNUJFNHlj0gG4AUFVX3lxTE12LTVORWwzZ0x0b1RPU1F3bGNYQ3RuVHFDb2J1Z2YtOFgyTm5OUm53OGZnLVpGUjF0WEFPVHlraUJSNDdHcllWTHJHX1IzeTB3VzAxUGs3VTQzWHZvbTMzUTdSNmlrRmtVRE9GYVVXVXdtcThtd3ppS1VDdzBhT3g4MExDMW9GeTFnOWJzT3ZzSVptaWVRNG1mSlU5RUhkOEFGSGlFS0xXdS1TVWN1MVVJQ2k1QkU0eWM?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2027-01-01T10:58:15Z",
+   "capturadoEm": "2027-01-01T18:15:19Z"
   },
   {
    "id": "2027-01-01-mundial-de-clubes-flamengo-faz-ultimo-treino-ant",
@@ -3781,16 +3791,6 @@
    "categoria": "elenco",
    "publicadoEm": "2026-12-22T18:21:00Z",
    "capturadoEm": "2026-12-22T18:30:34Z"
-  },
-  {
-   "id": "2026-12-22-flamengo-x-pinheiros-no-nbb-horario-e-transmissa",
-   "titulo": "Flamengo x Pinheiros no NBB: horário e transmissão",
-   "resumo": "",
-   "fonte": "O Fluminense",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTG85aURzOTBXZ1lwalhMUFREVm5tMU1STFNUTVk4Z0pOUmctczBGYXVuaTctamNKa1VCb0RzcFpzcWw5cHQtTW5Zd3E0RHJNNHY0YkhBamVjTGxadHFKVlBlOTNIWFNtaS16cnJCSC1zSmltdHRvTG00NDEtTXJwaUtqemhBMXZQ?oc=5",
-   "categoria": "outros",
-   "publicadoEm": "2026-12-22T18:06:00Z",
-   "capturadoEm": "2026-12-22T21:00:36Z"
   }
  ]
 }
