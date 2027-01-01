@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T20:00:29Z",
+ "atualizadoEm": "2027-01-01T20:15:18Z",
  "noticias": [
   {
    "id": "2027-01-01-quem-e-a-joia-do-flamengo-que-chamou-a-atencao-d",
@@ -102,6 +102,16 @@
    "capturadoEm": "2027-01-01T17:00:51Z"
   },
   {
+   "id": "2027-01-01-mancuello-e-matheus-savio-falam-da-vitoria-do-fl",
+   "titulo": "Mancuello e Matheus Savio falam da vitória do Flamengo sobre o Bangu",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdFNjTnoyQmhwdGFTMDVxNER2QVJxY0JxTXVXbHFieW0xMHdYVXNLYXU5U0ZidEQyWGtwd2MyWGtEVmZkNHVzVlBhLXFEQWowenNkTzg4b05aMXdMTmxac25yY2RQNGMzXzNCN21PbVR3LWF1LUdZZm9sWW1sV3V1RFVreXhwNFZxUkMtNFBLWWRvbDZmYUk3OEE2SXlKN0xPMFhnMVVqcDQ2T0RtejZjd2hR0gGyAUFVX3lxTFB0U2NOejJCaHB0YVMwNXE0RHZBUnFjQnFNdVdscWJ5bTEwd1hVc0thdTlTRmJ0RDJYa3B3YzJYa0RWZmQ0dXNWUGEtcURBajB6c2RPODhvTloxd0xObFpzbnJjZFA0YzNfM0I3bU9tVHctYXUtR1lmb2xZbWxXdXVEVWt5eHA0VnFSQy00UEtZZG9sNmZhSTc4QTZJeUo3TE8wWGcxVWpwNDZPRG16NmN3aFE?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2027-01-01T11:28:30Z",
+   "capturadoEm": "2027-01-01T20:15:18Z"
+  },
+  {
    "id": "2027-01-01-todos-os-gols-de-coritiba-vs-flamengo",
    "titulo": "Todos os gols de Coritiba vs Flamengo",
    "resumo": "",
@@ -110,6 +120,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2027-01-01T11:14:50Z",
    "capturadoEm": "2027-01-01T12:30:48Z"
+  },
+  {
+   "id": "2027-01-01-daniel-cabral-comemora-estreia-no-flamengo-e-leo",
+   "titulo": "Daniel Cabral comemora estreia no Flamengo e Léo Pereira fala em jogo de ‘180 minutos’",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONGo0WDNmNTNRQnZHWE82ak1NNFotTTljQXJJTVdnNTZvT0dMaHVFbk5ERHQtQWJtd3JnSWJaMVI4bGZ5NjYwLUs2MnhuUzBfR0JCVFQ0WnljTVJEQmx1VHhnUXloVlAyVV9SbkRlYmxVMkZndHQyblJIWmVmY2s0QjNTVlNfSm9XdGdDNVJSYVN3TVM3NmpWdzY2dG9mcy03ZzQ2TjdyeXh6Y0loV1M0TWRWaTRpOHFMZVljdGpHN3hpdC1sMzc40gHHAUFVX3lxTE40ajRYM2Y1M1FCdkdYTzZqTU00Wi1NOWNBcklNV2c1Nm9PR0xodUVuTkREdC1BYm13cmdJYloxUjhsZnk2NjAtSzYyeG5TMF9HQkJUVDRaeWNNUkRCbHVUeGdReWhWUDJVX1JuRGVibFUyRmd0dDJuUkhaZWZjazRCM1NWU19Kb1d0Z0M1UlJhU3dNUzc2alZ3NjZ0b2ZzLTdnNDZON3J5eHpjSWhXUzRNZFZpNGk4cUxlWWN0akc3eGl0LWwzNzg?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2027-01-01T11:10:24Z",
+   "capturadoEm": "2027-01-01T20:15:18Z"
   },
   {
    "id": "2027-01-01-veja-a-goleada-do-flamengo-sobre-o-ji-parana-por",
@@ -3771,36 +3791,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-22T20:38:03Z",
    "capturadoEm": "2026-12-22T20:45:27Z"
-  },
-  {
-   "id": "2026-12-22-vini-jr-surpreende-ao-comparar-volta-ao-flamengo",
-   "titulo": "Vini Jr. surpreende ao comparar volta ao Flamengo com título da Copa do Mundo",
-   "resumo": "",
-   "fonte": "LANCE!",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnBySmZlNzJGaXJmbzVSTWNHMXJYaEJZdEloTHhDdGQwUk51TzRCdGRFU0ZPd0dFN01CLVdERFlUTDd5cndZQjc2UVlGOXh0dVg1UG5JS19mMW1BVUVfZUdNMWZOVkRGN3dBaDBEOGs1QzNON1E0Y2NDR2M5MTFXczRuenlNMTF6ZkdwYU1TMzc4dlRzOER6Sndrd1JlWXVrdUJNMkoxb1Y1VGNmWW9nMmE4TnU3ZDl0U0R5dnhVQkdCbEZhTDhvbFBkVDY?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-22T20:04:32Z",
-   "capturadoEm": "2026-12-22T20:15:27Z"
-  },
-  {
-   "id": "2026-12-22-flamengo-fara-cinco-jogos-em-quatro-cidades-ante",
-   "titulo": "Flamengo fará cinco jogos em quatro cidades antes de atuar no Rio em 2027",
-   "resumo": "",
-   "fonte": "UOL",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY2FZQ3ZhQXd5eFRFc2J1N1VISS1oX2FjcVY0Uk4xRkJGRU53cEZLSWs2Y3lZbC1WSl9QejFWcjNuZE9KVjBQTGdYcXBvOEU0SlFjSVNSTmZMamExRWNMSXNSUU1jc1otQXpRUmtKU0Jwb2FkVUthdXYyd01UYkV4UTJJYS1ZWVlwTm5VQXhDV19kY1pXNWNvN3pna251clpzcmkwWDM2bE94Z1ZkeEZSSTMwR2I3VXlnN2thOUFBaGtjS2hMQUNxY1NGTHB1VmFMdm5WWjdjZUNlR2dGSlE?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-22T20:01:11Z",
-   "capturadoEm": "2026-12-22T20:15:27Z"
-  },
-  {
-   "id": "2026-12-22-vini-jr-revela-como-quer-ser-lembrado-e-admite-m",
-   "titulo": "Vini Jr revela como quer ser lembrado e admite: \"Meu maior sonho é poder voltar para o Flamengo\"",
-   "resumo": "",
-   "fonte": "ge",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHVMd0JaT1ZSNC1yOS03WENHSDZfbWQ4c0pHam02YnBVM2RObFBrcWZJWUQzSERqUnZLMUttUGl0NFFmTWdqSlNXeVU4VFJvOVhKLXRuR3ZOOU40S1FjcWE0VW1rd2VUZWc2ZzNQMmp5T2RWMW9iYmpEdXpwVERjNURzS2hUQjhtMzBGeFVxR1hDclhQYVJ3RkRaQjE4S1YtcjBid3BwamwySTFQSHpIaEV4aTV2UkxTcUt2aUZRN0RoVHJONXQ5SVpXdjN4VWtOTmk2UFJoWmg3UjJkV1VocDltVHBkSUJ4T0Q5dW5ZYTVaZnlk0gGDAkFVX3lxTE9RUTF6NVJxLVZIMjZYN25xaDFOdktjTmc3T2hubS03b1VXb2pOT3JJM1p6V1hXZlRlOFJqd01ydFBRaFVsMkZuODNlWldvM1JEZG9KZXhxck9URVBCQXNWZFlyU3ItN0U2cENVamNFWlZJd21aM0lNQldIeFgyVWl4Y041UFROcmFWdVRJbTE0bGtPSDB4SWE2UF9DM0dya1BiZE5NMGJJNVBTMUtmTmFtNi1Ja3c4OEJCckJHRXlLTVV3N2JBWXQwRm5qMG9KMFVJelpDR3ZEVWVza194MWNESDZOQjBDc0lZd0dwcEk0eG1Tazl6X29iX0JHYVVPM09QNXc?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-22T20:01:03Z",
-   "capturadoEm": "2026-12-22T20:15:27Z"
   }
  ]
 }
