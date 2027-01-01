@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T17:15:21Z",
+ "atualizadoEm": "2027-01-01T17:30:29Z",
  "noticias": [
   {
    "id": "2027-01-01-jorge-carrascal-define-futuro-no-flamengo-diante",
@@ -90,6 +90,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2027-01-01T10:00:00Z",
    "capturadoEm": "2027-01-01T10:15:42Z"
+  },
+  {
+   "id": "2027-01-01-flamengo-x-palmeiras-sports-hub-assume-venda-de",
+   "titulo": "Flamengo x Palmeiras: Sports Hub assume venda de patrocínios da Supercopa Rei",
+   "resumo": "",
+   "fonte": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSExwclQ3ZU45NWxwVGdVU3FFSXkyRFVhUHktRTB4aVVDeS03akJiWk1rb0xhWEt1dXE2TmhCcDlyay00M2VEYkZnNktrZ1lIVUE1WXZvM2IzeWJzUkJQdEFOa1hxRnV6S2dINFU4a0VWeUFqdzBkdGNZTllKQ25QRjVtanllY1MzelpxMTF5cUJGZ1RxNy1oREJSaXduS2J0NS03aHRtVTJfVW1SZzZscmVkMzBaMUxvbFBJcVdic0pKVnVrc1R0NURCaUNvb2hqTXRNbU53bDNXYnZWOEdidEtMSTVhZGdRSThEb0tzOGN4eWxiOFRr?oc=5",
+   "categoria": "jogo",
+   "publicadoEm": "2027-01-01T09:53:00Z",
+   "capturadoEm": "2027-01-01T17:30:29Z"
   },
   {
    "id": "2027-01-01-confira-como-foi-o-primeiro-dia-de-rafinha-no-fl",
@@ -3771,16 +3781,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-22T17:39:50Z",
    "capturadoEm": "2026-12-22T17:45:24Z"
-  },
-  {
-   "id": "2026-12-22-palmeiras-pode-enfrentar-corinthians-sao-paulo-e",
-   "titulo": "Palmeiras pode enfrentar Corinthians, São Paulo e Flamengo fora do Nubank Parque por conta de shows",
-   "resumo": "",
-   "fonte": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMTV6dG5NZHloaWFlSWVvaWJIbThOR3Q1NkZjVHlqU1daTFBhalVQX3dnOV9Ka1A1eHF0TXRKOU5KbndweWd5VVhkUUJoSHBJcUUyeHdDXzZTT2cxNTJkdGtUbU9Fb1ZVOElWLWlRTzdrRHpOZWdaYmxIYXV4czMzRmk1SUJhdUpWcHg1NnpBZEFZbXllRDlpQ0lPcmZXN3dPMUhlSGhIU0tEYWtqaTUtQ0kyU2RfZXhpZllhR0o2TUFhRkZySV9qc3JqTHBaa0JqUXd4WVprYTBsZFRvVlFFZ2xMUkE3RVc3b1pqNF93ZVZSdzlvNlNxNkl1S3FDeUM2VWRua3hIUTJuZFZ6WDZibWtxUGJBNzg?oc=5",
-   "categoria": "bastidores",
-   "publicadoEm": "2026-12-22T17:27:00Z",
-   "capturadoEm": "2026-12-22T18:00:38Z"
   }
  ]
 }
