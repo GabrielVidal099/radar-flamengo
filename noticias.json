@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-02T11:45:18Z",
+ "atualizadoEm": "2027-01-02T12:00:49Z",
  "noticias": [
   {
    "id": "2027-01-02-flamengo-abre-vantagem-milionaria-no-instagram-e",
@@ -30,6 +30,16 @@
    "categoria": "jogo",
    "publicadoEm": "2027-01-02T09:35:00Z",
    "capturadoEm": "2027-01-02T09:45:21Z"
+  },
+  {
+   "id": "2027-01-02-flamengo-rj",
+   "titulo": "Flamengo - RJ",
+   "resumo": "",
+   "fonte": "CBF",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakMyY0VTcEJRdjBCRXY1cmd2RGhtd0dDLTlFa0dXRU1JeEdsTFBJVENsWVlxZnNBRXRyUVhJd2NraTluTGpEaGZ5XzQ1TTdmcGlXc1BpMHdvR2twRHBSMEpmZE4ybDM4STJmS3J5SXQ5dUwwSDVEZVphWE5ocDdfQlhacE9OVE9WNjRXQlI1RTNTbEd3bmVFNTlwdFU1b3R0dC1pUWhQVWM?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2027-01-02T08:51:18Z",
+   "capturadoEm": "2027-01-02T12:00:49Z"
   },
   {
    "id": "2027-01-02-reforco-do-flamengo-para-2027-foi-comprado-em-ab",
@@ -80,6 +90,16 @@
    "categoria": "outros",
    "publicadoEm": "2027-01-02T05:36:08Z",
    "capturadoEm": "2027-01-02T05:45:19Z"
+  },
+  {
+   "id": "2027-01-02-pedro-rocha-exalta-recepcao-do-elenco-do-flameng",
+   "titulo": "Pedro Rocha exalta recepção do elenco do Flamengo",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOERkMDdwWFl3NWFPdjFQNU5ESTl0ZVR4WVdPYmt1eld4eDN1RUdWN3hBdlBuYUZSTWRiZzdnRVVLN1puR2VIMjB6M0ctN3kxaS0wZ0I5V1MyR2tzc210RmlRUlROQU5OZnN3bHlSbFNXbTBtek5OTU9CMTllYzJoN3ZsNkh1OWI1QU93UzliU0lGOHZSa3hka9IBmAFBVV95cUxOOERkMDdwWFl3NWFPdjFQNU5ESTl0ZVR4WVdPYmt1eld4eDN1RUdWN3hBdlBuYUZSTWRiZzdnRVVLN1puR2VIMjB6M0ctN3kxaS0wZ0I5V1MyR2tzc210RmlRUlROQU5OZnN3bHlSbFNXbTBtek5OTU9CMTllYzJoN3ZsNkh1OWI1QU93UzliU0lGOHZSa3hkaw?oc=5",
+   "categoria": "elenco",
+   "publicadoEm": "2027-01-02T04:50:57Z",
+   "capturadoEm": "2027-01-02T12:00:49Z"
   },
   {
    "id": "2027-01-02-gabigol-revela-desejo-de-jogar-no-flamengo",
@@ -170,6 +190,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2027-01-01T21:46:00Z",
    "capturadoEm": "2027-01-01T22:15:19Z"
+  },
+  {
+   "id": "2027-01-01-dez-jogadores-podem-sair-do-flamengo-a-custo-zer",
+   "titulo": "Dez jogadores podem sair do Flamengo a custo zero",
+   "resumo": "",
+   "fonte": "Torcida Flamengo",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1Zlem5QT0ZLQWhUMm5tVkxRUHFpS2JaYkhUU3B2MnFZaVZkMFRpUVBQcWlhSzk3SWFjdUhKd2Nya3hvS3UyZ1hkdnF4YUlmTWRvcHczYVJkNTJSWUk5ZlE5M040OGh4dVRsWWNib01qX29ubUw1OXA4NUFud1I2YWY3czllYm1FekdkMXdtSy1Rck5aOVM3cFBlWmhJSjdL?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2027-01-01T20:58:00Z",
+   "capturadoEm": "2027-01-02T12:00:49Z"
   },
   {
    "id": "2027-01-01-com-10-jogadores-em-reta-final-de-contrato-flame",
