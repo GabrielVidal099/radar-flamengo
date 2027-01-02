@@ -1,6 +1,16 @@
 {
- "atualizadoEm": "2027-01-02T12:45:19Z",
+ "atualizadoEm": "2027-01-02T13:00:27Z",
  "noticias": [
+  {
+   "id": "2027-01-02-artur-jorge-diz-ter-recebido-oferta-do-flamengo",
+   "titulo": "Artur Jorge diz ter recebido oferta do Flamengo antes de Papa chegar",
+   "resumo": "",
+   "fonte": "O Dia",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZjhUMHVtbzVVeWEyVnhnOERTbjNuUDF2TmxxRDlUX205Znk1Y3pKMlFDZk1rSDJHQmZvdjc1SGdNQWJhTGpTVkM2VjFmbVAxT0Y1Q3VoOUtUS2J3SkYtcm9GOGRsSXM2V1phb05QLU96M1FpNTdLajBWdUJKLUp2YTBabVFYQm12cnVkU0s3RkpiX2ZpMGtBazlRd0tfcFZ6RHVLSHdtUGtsTTBjbUZsV19vM19KRDB1Z0JMMGo1a3BwQUFxMWNGTNIBzgFBVV95cUxOV2tadFdDZ05BUHc2c0YwUERXVFNqZXp5NWVJRW5iYWQwUWtLVmtaTlp1eVo4TFNkSVBtclp1bnBNMlhUcWpCRXJ6Umg2WEFWMU5fXy0zSTE4QXBsQm1mVGI2ZUpVNWQxc1FKcndpay0wMEJtN2lXT2hRbDl4eDJ2b2pYV1NZX2R0eTl0cXZOWXNSemtqamVOZjR6TU1TbER0NmxGZTFrS19odFhUbGE2TUNoSnhwd0U0dldSYlU0ZG5SVjVjVXhDWHl0U3ZTdw?oc=5",
+   "categoria": "mercado",
+   "publicadoEm": "2027-01-02T12:43:11Z",
+   "capturadoEm": "2027-01-02T13:00:27Z"
+  },
   {
    "id": "2027-01-02-dificil-imaginar-que-flamengo-palmeiras-nao-seja",
    "titulo": "Difícil imaginar que Flamengo Palmeiras não sejam destaque em 2027 | Mauro",
@@ -70,6 +80,16 @@
    "categoria": "bastidores",
    "publicadoEm": "2027-01-02T08:26:00Z",
    "capturadoEm": "2027-01-02T11:30:25Z"
+  },
+  {
+   "id": "2027-01-02-basilio-analisa-final-da-copa-do-brasil-entre-fl",
+   "titulo": "Basílio analisa final da Copa do Brasil entre Flamengo e Corinthians",
+   "resumo": "",
+   "fonte": "Gazeta Esportiva",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUJWTFM0VHBCUDdCSVRObUZJVW5xWXVoZk9TZ1A2MUhKb01DNEJzTXdNMEwzUFdKM3FkVXZ5ZVNRMHpEbWQ4Vms4SDJ0Z0NSMEU5Ump5QUl5NVUwZGNxR3UtNWZBZjVfci1KX25OTF9rdXk5anZVVWNQcndFcVdVUmY3MWk4YmtDbjBmaGtCellybXJKMnljcEJmVmN4V3NUODl5UVdBc3l5T2QzNGpBZEdR0gGyAUFVX3lxTFB5QlZMUzRUcEJQN0JJVE5tRklVbnFZdWhmT1NnUDYxSEpvTUM0QnNNd00wTDNQV0ozcWRVdnllU1EwekRtZDhWazhIMnRnQ1IwRTlSanlBSXk1VTBkY3FHdS01ZkFmNV9yLUpfbk5MX2t1eTlqdlVVY1Byd0VxV1VSZjcxaThia0NuMGZoa0J6WXJtckoyeWNwQmZWY3hXc1Q4OXlRV0FzeXlPZDM0akFkR1E?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2027-01-02T07:17:35Z",
+   "capturadoEm": "2027-01-02T13:00:27Z"
   },
   {
    "id": "2027-01-02-paqueta-ganha-chance-de-assumir-a-vaga-deixada-p",
@@ -3850,16 +3870,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-23T14:30:51Z",
    "capturadoEm": "2026-12-23T15:00:37Z"
-  },
-  {
-   "id": "2026-12-23-flamengo-foca-em-renovacoes-e-deixa-reforcos-em",
-   "titulo": "Flamengo foca em renovações e deixa reforços em segundo plano",
-   "resumo": "",
-   "fonte": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONU1HWnV6eXo4bUFnSFFIcWZJRHhTOExjNEJwLTM2MkEyRlRQNEdQWVlIUEtFT2h2N3ZPY1dFWkJLb1VCX1FfcUNyY29nRnB4SGdjamR0VklzdVJBaW81ZXVIZjRfZXAzNmNJdFBhaTBOa3A3S1g2QWdtbjlENi1yV09NWXZZUEJSQ3loYVdBUlF6UXFvcER4RTQ2Y2xvQXBrWHNZTGRONmt4bmxEdnBzZS1XTmNQdXVMQXJfeHNDZ9IBxAFBVV95cUxOSExWRnFwdW5Ta1pVOUVqV09WWEFrS0xRaDdYekhmcFpUUjNnNGdST1VKSVlSSkl6MFMtcVdWd2x5d0NHVnBsUzlJY245WDJ2SlhPQ0VBSFN5NGxLaHU0T0ZOeFh0aE80MFRsU1N5dWRFX1pyX25mNTh5Wm9tNmQ2dS04d1lCWlBvUlpuSE5QQzRZdk1HYlhGLTB3RW1wd1lNblVabUQxb0kwWi1oSmZSbnRqdG9WOWRRYm9IUTg5T3cxRXY4?oc=5",
-   "categoria": "mercado",
-   "publicadoEm": "2026-12-23T12:56:33Z",
-   "capturadoEm": "2026-12-23T13:15:27Z"
   }
  ]
 }
