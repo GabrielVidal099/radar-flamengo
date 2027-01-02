@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-02T11:15:24Z",
+ "atualizadoEm": "2027-01-02T11:30:25Z",
  "noticias": [
   {
    "id": "2027-01-02-flamengo-abre-vantagem-milionaria-no-instagram-e",
@@ -40,6 +40,16 @@
    "categoria": "mercado",
    "publicadoEm": "2027-01-02T08:44:31Z",
    "capturadoEm": "2027-01-02T09:00:27Z"
+  },
+  {
+   "id": "2027-01-02-flamengo-e-a-tradicao-de-revelar-grandes-nomes-p",
+   "titulo": "Flamengo e a tradição de revelar grandes nomes para o futebol",
+   "resumo": "",
+   "fonte": "Torcida Flamengo",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkVwZlU5NWFjY0l3b0E1V2dZekNZUTlZUkNWelFYZEY0cVltYTZNc0trSlBjWk5vWDVTZXF1RERUVWpZdWZ1dTBhcUtlZWhjVXg1UVQ2eW5RYmNaRGt4cFBoU1VRa2ZJZUtXeS1oWHQtOGh0NklUT3hSUWNNYTZIS0hCN1FiVFNuVzFqV3pXbTR0UFJVRlVXeWZzeU1HZ3hzRDlQZmlkb0toVGlOY1MtNw?oc=5",
+   "categoria": "bastidores",
+   "publicadoEm": "2027-01-02T08:26:00Z",
+   "capturadoEm": "2027-01-02T11:30:25Z"
   },
   {
    "id": "2027-01-02-paqueta-ganha-chance-de-assumir-a-vaga-deixada-p",
@@ -3831,16 +3841,6 @@
    "categoria": "bastidores",
    "publicadoEm": "2026-12-23T12:06:20Z",
    "capturadoEm": "2026-12-23T12:15:26Z"
-  },
-  {
-   "id": "2026-12-23-angelina-em-sao-januario-venda-milionaria-no-fla",
-   "titulo": "Angelina em São Januário, venda milionária no Flamengo e 1 milhão de ingressos para a Copa 2027!",
-   "resumo": "",
-   "fonte": "LANCE!",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSWVGWWthVVhaLWdQVGNGR0djUkdFUHZQamtQdUJiR1NNSlg4R0xnVUJ2T2VsY2ZHcUlacHZBT2xhdTlaa245RXcteWxiRnJJNThZRUs4MmhYY3FrQ0hSMUhvT0dXUGpvWk15aldPTG1PaTFZOGZUSUFVa1lDdVQyLW5sTUlISF9uMXZEQjctZUw3NlhuRVVVdGNubFFkbmdfU2dURGdZOGFmWm05ZXplRTR4VnhBREdJMU14amhEQllvaE5L?oc=5",
-   "categoria": "jogo",
-   "publicadoEm": "2026-12-23T11:21:27Z",
-   "capturadoEm": "2026-12-23T11:30:29Z"
   }
  ]
 }
